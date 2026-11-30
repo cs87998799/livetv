@@ -82,6 +82,8 @@ async def inspect_page(browser, url, found):
                 "status": status,
                 "content_type": content_type,
                 "source_page": page.url,
+                "detection_source": "automated_browser_observation",
+                "_observed_this_run": True,
             }
 
     page.on("request", lambda req: save(req.url))
@@ -122,6 +124,19 @@ async def inspect_page(browser, url, found):
         await context.close()
 
 async def main():
+    # Preserve first/last-seen history from the previous report.
+    previous = {}
+    try:
+        with open(OUTPUT_JSON, "r", encoding="utf-8") as source:
+            previous_report = json.load(source)
+        previous = {
+            item["url"]: item
+            for item in previous_report.get("streams", [])
+            if item.get("url")
+        }
+    except (OSError, json.JSONDecodeError):
+        pass
+
     found = {}
     async with async_playwright() as p:
         browser = await p.chromium.launch()
@@ -132,7 +147,23 @@ async def main():
     for item in KNOWN_STREAMS:
         found.setdefault(item["url"], item)
 
-    records = sorted(found.values(), key=lambda item: item["url"])
+    checked_at = datetime.now(timezone.utc).isoformat()
+    records = []
+    for item in found.values():
+        old = previous.get(item["url"], {})
+        observed = item.pop("_observed_this_run", False)
+        item["first_seen_utc"] = old.get("first_seen_utc") or old.get("last_seen_utc") or checked_at
+        if observed:
+            item["last_seen_utc"] = checked_at
+            item["detection_count"] = int(old.get("detection_count", 0)) + 1
+        else:
+            # Retained user-captured entries are not counted as newly observed.
+            item["last_seen_utc"] = old.get("last_seen_utc") or item["first_seen_utc"]
+            item["detection_count"] = int(old.get("detection_count", 1))
+            item["detection_source"] = old.get("detection_source", item.get("detection_source", "user_browser_capture"))
+        records.append(item)
+
+    records = sorted(records, key=lambda item: item["url"])
     manifests = [item for item in records if item["kind"] == "manifest"]
     encrypted_manifests = [
         item for item in records if item["kind"] == "encrypted_dash_manifest"
@@ -144,7 +175,7 @@ async def main():
 
     with open(OUTPUT_JSON, "w", encoding="utf-8") as output:
         json.dump({
-            "checked_at_utc": datetime.now(timezone.utc).isoformat(),
+            "checked_at_utc": checked_at,
             "manifest_count": len(manifests),
             "encrypted_dash_manifest_count": len(encrypted_manifests),
             "segment_count": len(segments),
