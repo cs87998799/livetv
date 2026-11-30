@@ -150,7 +150,7 @@ async def inspect_page(browser, url, found, events):
         # Landing pages often render each running event as a large card whose
         # accessible text includes the event title plus "WATCH LIVE". The old
         # exact-label matcher skipped these cards, so the player never opened.
-        live_control = re.compile(r"\b(watch\\s*live|watch\\s*now|play\\s*live|live\\s*now)\\b", re.I)
+        live_control = re.compile(r"\b(watch\s*live|watch\s*now|play\s*live|live\s*now)\b", re.I)
         controls = page.locator("a, button, [role='button']")
         total = min(await controls.count(), 100)
         opened = 0
