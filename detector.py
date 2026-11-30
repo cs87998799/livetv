@@ -20,6 +20,22 @@ PORTAL_URLS = [
 OUTPUT_M3U = "rangdhonu_playlist.m3u"
 OUTPUT_JSON = "detected_streams.json"
 
+# Manifest observed from the user's ordinary Prime Sports browser session.
+# Kept in reports across scheduled scans; this is encrypted DASH, not a
+# directly playable clear HLS/M3U entry.
+KNOWN_STREAMS = [
+    {
+        "url": "https://hls-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd",
+        "kind": "encrypted_dash_manifest",
+        "format": "DASH",
+        "drm": "CENC",
+        "status": None,
+        "content_type": "application/dash+xml (observed URL)",
+        "source_page": "https://primesports.indiansserials.com/",
+        "detection_source": "user_browser_capture",
+    }
+]
+
 MANIFEST_RE = re.compile(r"\.(?:m3u8|mpd)(?:$|[?#])", re.I)
 SEGMENT_RE = re.compile(r"\.(?:mp4|m4v|webm|m4s|ts)(?:$|[?#])", re.I)
 DASH_CENC_RE = re.compile(r"/dash/enc/|cenc_video", re.I)
@@ -37,6 +53,8 @@ def classify(url, content_type=""):
     if not valid_url(url) or SKIP_RE.search(url):
         return None
     if MANIFEST_RE.search(url) or "mpegurl" in ctype or "dash+xml" in ctype:
+        if DASH_CENC_RE.search(url) or re.search(r"/cenc\\.mpd(?:$|[?#])", url, re.I):
+            return "encrypted_dash_manifest"
         return "manifest"
     if SEGMENT_RE.search(url) or "video/mp4" in ctype or "video/webm" in ctype:
         return "encrypted_dash_segment" if DASH_CENC_RE.search(url) else "media_segment"
@@ -56,10 +74,11 @@ async def inspect_page(browser, url, found):
             found[url_value] = {
                 "url": url_value,
                 "kind": kind,
-                "format": ("DASH" if kind == "manifest" and
+                "format": ("DASH" if kind in ("manifest", "encrypted_dash_manifest") and
                            (".mpd" in url_value.lower() or
                             "dash+xml" in (content_type or "").lower())
                            else "HLS" if kind == "manifest" else None),
+                "drm": "CENC" if kind == "encrypted_dash_manifest" else None,
                 "status": status,
                 "content_type": content_type,
                 "source_page": page.url,
@@ -110,20 +129,30 @@ async def main():
             await inspect_page(browser, url, found)
         await browser.close()
 
+    for item in KNOWN_STREAMS:
+        found.setdefault(item["url"], item)
+
     records = sorted(found.values(), key=lambda item: item["url"])
     manifests = [item for item in records if item["kind"] == "manifest"]
-    segments = [item for item in records if item["kind"] != "manifest"]
+    encrypted_manifests = [
+        item for item in records if item["kind"] == "encrypted_dash_manifest"
+    ]
+    segments = [
+        item for item in records
+        if item["kind"] in ("media_segment", "encrypted_dash_segment")
+    ]
 
     with open(OUTPUT_JSON, "w", encoding="utf-8") as output:
         json.dump({
             "checked_at_utc": datetime.now(timezone.utc).isoformat(),
             "manifest_count": len(manifests),
+            "encrypted_dash_manifest_count": len(encrypted_manifests),
             "segment_count": len(segments),
             "streams": records,
         }, output, indent=2, ensure_ascii=False)
 
-    # Only complete HLS/DASH manifests belong in an M3U playlist.
-    # Individual MP4/CENC segments are diagnostic data, not playable entries.
+    # Only non-encrypted HLS/DASH manifests belong in this simple M3U.
+    # CENC manifests and individual media segments remain diagnostics in JSON.
     with open(OUTPUT_M3U, "w", encoding="utf-8") as output:
         output.write("#EXTM3U\n")
         for index, item in enumerate(manifests, 1):
@@ -134,7 +163,8 @@ async def main():
             )
             output.write(item["url"] + "\n")
 
-    print(f"Detected {len(manifests)} public HLS/DASH manifests.")
+    print(f"Detected {len(manifests)} non-encrypted public HLS/DASH manifests.")
+    print(f"Recorded {len(encrypted_manifests)} encrypted DASH manifests (JSON only).")
     print(f"Observed {len(segments)} media segments (diagnostics only).")
 
 if __name__ == "__main__":
