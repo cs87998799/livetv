@@ -5,7 +5,7 @@ stream manifest/media URLs that the page exposes to a normal browser session.
 
 ## Outputs
 - `rangdhonu_playlist.m3u`
-- `detected_streams.json`
+- `detected_streams.json` (includes per-stream first-seen, last-seen, and detection-count metadata)
 
 ## Setup
 1. Create a **new, empty, public or private GitHub repository** (e.g. `rangdhonu-auto-m3u`).
@@ -16,6 +16,13 @@ stream manifest/media URLs that the page exposes to a normal browser session.
 
 Raw playlist URL:
 `https://raw.githubusercontent.com/YOUR-USERNAME/YOUR-REPOSITORY/main/rangdhonu_playlist.m3u`
+
+## Detection history
+
+Each stream record stores `first_seen_utc`, `last_seen_utc`, and `detection_count`.
+The report-level `checked_at_utc` records when the latest scan finished. A retained
+user-captured URL is kept in the report, but its last-seen time is not falsely refreshed
+unless a scheduled browser scan observes it again.
 
 ## Scope and limitations
 This project only observes requests made by the ordinary public page. It does not log in,
