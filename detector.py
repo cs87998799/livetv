@@ -137,15 +137,15 @@ async def inspect_page(browser, url, found, events):
     try:
         await page.goto(url, wait_until="domcontentloaded", timeout=60000)
         await page.wait_for_timeout(10000)
-        print(f"Loaded page: {page.url}")
+        print(f"Loaded page: {page.url}", flush=True)
         match_meta = await extract_match_metadata(page)
-        print(f"Page event metadata: {match_meta}")
+        print(f"Page event metadata: {match_meta}", flush=True)
         for ev in match_meta.get("events", []):
             events.append({"stream_name": source_name(page.url), "source_page": page.url, **ev})
         for entry in found.values():
             if entry.get("source_page") == page.url:
                 entry["page_title"] = match_meta.get("title")
-        print(f"Frames: {[frame.url for frame in page.frames]}")
+        print(f"Frames: {[frame.url for frame in page.frames]}", flush=True)
 
         labels = re.compile(
             r"^(all|live|live now|upcoming|football|cricket|watch|play|"
@@ -169,13 +169,13 @@ async def inspect_page(browser, url, found, events):
         await page.wait_for_timeout(25000)
         # Re-check after the player and live-event widgets have had time to render.
         match_meta = await extract_match_metadata(page)
-        print(f"Final page event metadata: {match_meta}")
+        print(f"Final page event metadata: {match_meta}", flush=True)
         for ev in match_meta.get("events", []):
             events.append({"stream_name": source_name(page.url), "source_page": page.url, **ev})
         for entry in found.values():
             if entry.get("source_page") == page.url:
                 entry["page_title"] = match_meta.get("title") or entry.get("page_title")
-        print(f"Finished page: {page.url}; frames: {[frame.url for frame in page.frames]}")
+        print(f"Finished page: {page.url}; frames: {[frame.url for frame in page.frames]}", flush=True)
     except Exception as exc:
         print(f"Warning inspecting {url}: {exc}")
     finally:
@@ -199,8 +199,10 @@ async def main():
     events = []
     async with async_playwright() as p:
         browser = await p.chromium.launch()
-        for url in PORTAL_URLS:
+        for index, url in enumerate(PORTAL_URLS, 1):
+            print(f"[{index}/{len(PORTAL_URLS)}] Starting portal scan: {url}", flush=True)
             await inspect_page(browser, url, found, events)
+            print(f"[{index}/{len(PORTAL_URLS)}] Finished portal scan: {url}", flush=True)
         await browser.close()
 
     # Deduplicate event cards by provider + normalized visible match text.
