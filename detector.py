@@ -147,26 +147,41 @@ async def inspect_page(browser, url, found, events):
                 entry["page_title"] = match_meta.get("title")
         print(f"Frames: {[frame.url for frame in page.frames]}", flush=True)
 
-        labels = re.compile(
-            r"^(all|live|live now|upcoming|football|cricket|watch|play|"
-            r"watch now|view|match|event|sony.?liv|willow|prime sports)$", re.I
-        )
-        controls = page.locator("button, a, [role='button']")
-        total = min(await controls.count(), 80)
+        # Landing pages often render each running event as a large card whose
+        # accessible text includes the event title plus "WATCH LIVE". The old
+        # exact-label matcher skipped these cards, so the player never opened.
+        live_control = re.compile(r"\\b(watch\\s*live|watch\\s*now|play\\s*live|live\\s*now)\\b", re.I)
+        controls = page.locator("a, button, [role='button']")
+        total = min(await controls.count(), 100)
+        opened = 0
         for index in range(total):
+            if opened >= 8:
+                break
             try:
                 item = controls.nth(index)
                 if not await item.is_visible(timeout=300):
                     continue
-                label = (await item.inner_text(timeout=500)).strip()
-                if not label or len(label) > 50 or not labels.match(label):
+                label = re.sub(r"\\s+", " ", (await item.inner_text(timeout=500)).strip())
+                if not label or len(label) > 220 or not live_control.search(label):
                     continue
-                await item.click(timeout=1500)
-                await page.wait_for_timeout(2500)
-            except Exception:
+
+                # Associate any manifest observed after this click with the
+                # visible event card, without extracting protected player data.
+                card_text = await item.evaluate("""el => {
+                  const card = el.closest('article, li, [class*="card" i], [class*="event" i], [class*="match" i]');
+                  return (card?.innerText || el.innerText || '').replace(/\\s+/g, ' ').trim().slice(0, 240);
+                }""")
+                print(f"Opening public live event control: {card_text or label}", flush=True)
+                await item.click(timeout=2500, no_wait_after=True)
+                opened += 1
+                await page.wait_for_timeout(5000)
+                print(f"Observed after live control {opened}: {page.url}; frames: {[frame.url for frame in page.frames]}", flush=True)
+            except Exception as exc:
+                print(f"Skipping live control {index}: {exc}", flush=True)
                 continue
 
-        await page.wait_for_timeout(25000)
+        # Allow player bootstrap/network requests to settle after opening cards.
+        await page.wait_for_timeout(8000)
         # Re-check after the player and live-event widgets have had time to render.
         match_meta = await extract_match_metadata(page)
         print(f"Final page event metadata: {match_meta}", flush=True)
