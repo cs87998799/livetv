@@ -28,6 +28,24 @@ SOURCE_NAMES = {
     "sports.indiansserials.com": "Sports",
 }
 
+def extract_match_metadata(page):
+    """Read match labels exposed in the public page DOM; no API/auth bypass."""
+    script = r"""() => {
+      const clean = s => (s || '').replace(/\\s+/g, ' ').trim();
+      const title = clean(document.querySelector('meta[property="og:title"]')?.content || document.title);
+      const nodes = [...document.querySelectorAll('h1,h2,h3,[class*="match" i],[class*="event" i],[class*="fixture" i],[class*="title" i]')];
+      const labels = nodes.map(n => clean(n.innerText || n.textContent)).filter(s => s && s.length < 140);
+      const body = clean(document.body?.innerText || '').slice(0, 30000);
+      const candidates = [...labels, ...body.split(/\\n+/).map(clean).filter(s => s.length < 120), title];
+      const match = candidates.find(s => /\\b(vs\\.?|versus)\\b/i.test(s) && /[a-z]{2}/i.test(s));
+      const live = /\\blive\\b|\\bnow playing\\b|\\bin progress\\b/i.test(body);
+      return { title, match_name: match || null, status: match && live ? 'LIVE' : null };
+    }""";
+    try:
+        return page.evaluate(script)
+    except Exception:
+        return {"title": None, "match_name": None, "status": None}
+
 def source_name(url):
     host = (urlparse(url).hostname or "").lower()
     return SOURCE_NAMES.get(host, host or "Unknown stream")
@@ -111,16 +129,15 @@ async def inspect_page(browser, url, found):
         await page.goto(url, wait_until="domcontentloaded", timeout=60000)
         await page.wait_for_timeout(10000)
         print(f"Loaded page: {page.url}")
-        try:
-            page_title = (await page.title()).strip()
-            if page_title:
-                for entry in found.values():
-                    if entry.get("source_page") == page.url:
-                        entry["page_title"] = page_title
-                        # Keep the known portal label as stream_name; page_title
-                        # is additional context, not necessarily a channel name.
-        except Exception:
-            pass
+        match_meta = await extract_match_metadata(page)
+        print(f"Page match metadata: {match_meta}")
+        for entry in found.values():
+            if entry.get("source_page") == page.url:
+                entry["page_title"] = match_meta.get("title")
+                if match_meta.get("match_name"):
+                    entry["match_name"] = match_meta["match_name"]
+                if match_meta.get("status"):
+                    entry["status"] = match_meta["status"]
         print(f"Frames: {[frame.url for frame in page.frames]}")
 
         labels = re.compile(
@@ -143,6 +160,16 @@ async def inspect_page(browser, url, found):
                 continue
 
         await page.wait_for_timeout(25000)
+        # Re-check after the player and live-event widgets have had time to render.
+        match_meta = await extract_match_metadata(page)
+        print(f"Final page match metadata: {match_meta}")
+        for entry in found.values():
+            if entry.get("source_page") == page.url:
+                entry["page_title"] = match_meta.get("title") or entry.get("page_title")
+                if match_meta.get("match_name"):
+                    entry["match_name"] = match_meta["match_name"]
+                if match_meta.get("status"):
+                    entry["status"] = match_meta["status"]
         print(f"Finished page: {page.url}; frames: {[frame.url for frame in page.frames]}")
     except Exception as exc:
         print(f"Warning inspecting {url}: {exc}")
@@ -177,6 +204,7 @@ async def main():
     for item in found.values():
         item.setdefault("stream_name", source_name(item.get("source_page", "")))
         item.setdefault("page_title", None)
+        item.setdefault("match_name", None)
 
     checked_at = datetime.now(timezone.utc).isoformat()
     records = []
