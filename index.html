@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#08090d">
+<title>Sky TV — Live</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/hls.js@latest"></script>
+<script src="https://cdn.jsdelivr.net/npm/dashjs@latest/dist/dash.all.min.js"></script>
+<style>
+:root{--bg:#08090d;--panel:#11131a;--panel2:#191c25;--muted:#8d93a3;--text:#f7f8fb;--accent:#e8ebf4;--line:rgba(255,255,255,.08);--blue:#8caeff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% -10%,#20283b 0,transparent 38%),var(--bg);color:var(--text);font-family:Inter,system-ui,sans-serif;min-height:100vh}
+button,input{font:inherit}button{cursor:pointer;color:inherit}.app{display:grid;grid-template-columns:238px minmax(0,1fr);min-height:100vh}
+.sidebar{position:sticky;top:0;height:100vh;padding:30px 18px 20px;border-right:1px solid var(--line);background:rgba(8,9,13,.78);backdrop-filter:blur(22px);display:flex;flex-direction:column;z-index:5}
+.brand{display:flex;align-items:center;gap:12px;padding:0 10px 36px}.brand-mark{width:37px;height:37px;border-radius:12px;background:linear-gradient(145deg,#f5f7ff,#7f91ba);display:grid;place-items:center;color:#111827;font-size:19px;font-weight:900;box-shadow:0 8px 28px #9bb3ff25}.brand-name{font-size:17px;font-weight:800;letter-spacing:.4px}.brand-sub{font-size:10px;color:var(--muted);letter-spacing:2px;margin-top:3px}
+.nav-label{font-size:10px;font-weight:700;letter-spacing:1.8px;color:#697080;padding:0 12px 11px}.nav{display:grid;gap:5px}.nav button{border:0;background:transparent;text-align:left;padding:12px;border-radius:11px;color:#aeb4c2;display:flex;align-items:center;gap:12px;font-size:13px;transition:.2s}.nav button:hover,.nav button.active{background:#ffffff12;color:#fff}.nav-icon{width:18px;text-align:center;font-size:16px}.side-bottom{margin-top:auto;padding:16px 11px 4px;color:#626979;font-size:11px;line-height:1.6}
+.main{min-width:0;padding:28px clamp(18px,4vw,56px) 60px}.topbar{display:flex;align-items:center;justify-content:space-between;gap:20px;margin-bottom:26px}.eyebrow{font-size:11px;letter-spacing:2px;color:#9ca6bd;font-weight:700}.top-title{font-size:clamp(25px,3vw,36px);font-weight:800;letter-spacing:-1.2px;margin:7px 0 0}.top-actions{display:flex;align-items:center;gap:10px}.search-wrap{position:relative}.search-wrap span{position:absolute;left:14px;top:11px;color:#8991a3}.search{width:min(280px,38vw);background:#ffffff0b;border:1px solid var(--line);border-radius:12px;padding:11px 14px 11px 39px;color:#fff;outline:none}.search:focus{border-color:#a7b8e866;background:#ffffff10}.pill{border:1px solid var(--line);background:#ffffff0b;border-radius:12px;padding:10px 13px;color:#d8dce7;font-size:12px}
+.player-shell{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(230px,.75fr);gap:18px;margin-bottom:42px}.video-card{background:#050608;border:1px solid #ffffff13;border-radius:20px;overflow:hidden;box-shadow:0 22px 70px #0008;min-width:0}.video-stage{aspect-ratio:16/9;position:relative;background:radial-gradient(ellipse at center,#182033,#050608 70%);display:grid;place-items:center}.video-stage video{width:100%;height:100%;position:absolute;inset:0;object-fit:contain;background:#000}.video-placeholder{display:flex;flex-direction:column;align-items:center;gap:12px;color:#aab1c2;text-align:center;padding:25px}.play-orb{width:62px;height:62px;border:1px solid #ffffff2b;border-radius:50%;display:grid;place-items:center;background:#ffffff0d;font-size:22px;padding-left:4px}.placeholder-title{font-size:16px;font-weight:700;color:#fff}.placeholder-sub{font-size:12px;color:#8991a3}.video-gradient{position:absolute;inset:auto 0 0;height:35%;background:linear-gradient(transparent,#0009);pointer-events:none}.video-meta{display:flex;align-items:center;justify-content:space-between;gap:15px;padding:15px 18px;background:#0e1016}.now-info{min-width:0}.now-label{font-size:9px;color:#8e9ab5;letter-spacing:1.7px;font-weight:800}.now-name{font-size:16px;font-weight:700;margin-top:5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.now-group{font-size:11px;color:#9299a8;margin-top:4px}.video-buttons{display:flex;gap:8px}.icon-btn{width:37px;height:37px;border:1px solid var(--line);border-radius:11px;background:#ffffff09;font-size:16px}.icon-btn:hover{background:#ffffff1c}
+.feature-panel{border:1px solid var(--line);border-radius:20px;padding:22px;background:linear-gradient(155deg,#20283a,#11141c 70%);display:flex;flex-direction:column;justify-content:space-between;min-height:100%}.feature-top{display:flex;align-items:center;justify-content:space-between}.live-dot{display:inline-flex;align-items:center;gap:7px;color:#ff7777;font-size:10px;font-weight:800;letter-spacing:1.4px}.live-dot:before{content:"";width:7px;height:7px;background:#ff6464;border-radius:50%;box-shadow:0 0 12px #ff6464}.feature-kicker{font-size:10px;color:#aab5ce;letter-spacing:1.8px;font-weight:700;margin-top:30px}.feature-title{font-size:clamp(22px,2.4vw,30px);line-height:1.12;font-weight:800;letter-spacing:-.8px;margin:10px 0}.feature-copy{font-size:12px;line-height:1.7;color:#a3aabd}.feature-stat{display:flex;gap:24px;margin-top:22px}.stat strong{display:block;font-size:21px}.stat span{font-size:10px;color:#8e96a8}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:15px;margin:0 0 16px}.section-title{font-size:19px;font-weight:800;letter-spacing:-.5px}.section-sub{font-size:11px;color:#81899a;margin-top:5px}.count{font-size:11px;color:#8e96a8}
+.channel-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(142px,1fr));gap:13px}.channel{position:relative;min-width:0;border:1px solid var(--line);border-radius:15px;background:linear-gradient(145deg,#171a23,#101218);padding:14px 12px 13px;text-align:left;transition:transform .22s,border-color .22s,background .22s;overflow:hidden}.channel:hover{transform:translateY(-3px);border-color:#c5d2f255;background:#202432}.channel.selected{border-color:#b8c9f5a6;background:linear-gradient(145deg,#263149,#171c28);box-shadow:0 0 0 1px #b8c9f522}.logo-box{height:73px;display:grid;place-items:center;margin-bottom:11px}.logo-box img{max-width:90%;max-height:65px;object-fit:contain;filter:drop-shadow(0 5px 12px #0008)}.logo-fallback{width:57px;height:57px;border-radius:18px;background:linear-gradient(145deg,#38445f,#1c2434);display:grid;place-items:center;font-size:21px;font-weight:800;color:#dce5ff}.channel-name{font-size:12px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.channel-group{font-size:10px;color:#8991a2;margin-top:5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.fav{position:absolute;right:9px;top:8px;width:25px;height:25px;border:0;border-radius:8px;background:#0007;color:#aeb6c7;font-size:13px;z-index:2}.fav.on{color:#ffcf72}
+.empty{padding:45px 15px;text-align:center;color:#8f97a7;font-size:13px;border:1px dashed var(--line);border-radius:15px}.loading{padding:35px;text-align:center;color:#a5aec1;font-size:13px}.toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);background:#242a38;border:1px solid #ffffff20;padding:11px 16px;border-radius:12px;font-size:12px;opacity:0;pointer-events:none;transition:.25s;z-index:20}.toast.show{opacity:1}
+.mobile-nav{display:none}
+@media(max-width:900px){.app{grid-template-columns:76px minmax(0,1fr)}.sidebar{padding:25px 10px}.brand{justify-content:center;padding:0 0 34px}.brand-copy,.nav-label,.nav button .nav-text,.side-bottom{display:none}.nav button{justify-content:center;padding:13px}.nav-icon{font-size:19px}.player-shell{grid-template-columns:1fr}.feature-panel{min-height:190px}.feature-kicker{margin-top:15px}}
+@media(max-width:600px){.app{display:block}.sidebar{position:fixed;top:auto;bottom:0;left:0;right:0;width:100%;height:66px;padding:7px 12px;border-right:0;border-top:1px solid var(--line);background:#0c0e14ed;backdrop-filter:blur(20px)}.brand,.nav-label,.side-bottom{display:none}.nav{display:flex;justify-content:space-around;gap:2px}.nav button{flex:1;display:flex;flex-direction:column;gap:2px;padding:5px 2px;font-size:9px}.nav button .nav-text{display:block;font-size:9px}.nav-icon{font-size:17px}.main{padding:23px 15px 95px}.topbar{align-items:flex-start;margin-bottom:19px}.top-title{font-size:27px}.top-actions{gap:6px}.search{width:43vw;padding:10px 9px 10px 32px;font-size:11px}.search-wrap span{left:11px;top:10px}.pill{display:none}.player-shell{gap:11px;margin-bottom:30px}.video-card,.feature-panel{border-radius:15px}.video-meta{padding:12px}.now-name{font-size:13px}.feature-panel{padding:17px}.feature-title{font-size:22px}.channel-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}.channel{padding:10px 8px;border-radius:12px}.logo-box{height:53px;margin-bottom:8px}.logo-box img{max-height:49px}.logo-fallback{width:43px;height:43px;border-radius:13px;font-size:17px}.channel-name{font-size:10px}.channel-group{font-size:9px}.fav{top:5px;right:5px;width:22px;height:22px}.section-title{font-size:17px}}
+@media(min-width:1300px){.channel-grid{grid-template-columns:repeat(auto-fill,minmax(160px,1fr))}}
+</style>
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="brand"><div class="brand-mark">S</div><div class="brand-copy"><div class="brand-name">SKY TV</div><div class="brand-sub">LIVE TELEVISION</div></div></div>
+    <div class="nav-label">LIBRARY</div>
+    <nav class="nav" id="nav">
+      <button class="active" data-filter="all"><span class="nav-icon">⌂</span><span class="nav-text">Discover</span></button>
+      <button data-filter="favorites"><span class="nav-icon">☆</span><span class="nav-text">Favorites</span></button>
+    </nav>
+    <div class="side-bottom">A little cinema feeling,<br>right on your screen.</div>
+  </aside>
+  <main class="main">
+    <header class="topbar">
+      <div><div class="eyebrow">YOUR PERSONAL TV</div><h1 class="top-title">Good evening.</h1></div>
+      <div class="top-actions"><div class="search-wrap"><span>⌕</span><input id="search" class="search" placeholder="Search channels..." autocomplete="off"></div><button class="pill" id="reload">↻ Refresh</button></div>
+    </header>
+    <section class="player-shell">
+      <div class="video-card">
+        <div class="video-stage" id="stage">
+          <div class="video-placeholder" id="placeholder"><div class="play-orb">▶</div><div class="placeholder-title">Choose a channel to start watching</div><div class="placeholder-sub">Your live TV experience starts here</div></div>
+          <video id="video" controls playsinline autoplay></video><div class="video-gradient"></div>
+        </div>
+        <div class="video-meta"><div class="now-info"><div class="now-label">NOW PLAYING</div><div class="now-name" id="nowName">Nothing selected</div><div class="now-group" id="nowGroup">Select a channel below</div></div><div class="video-buttons"><button class="icon-btn" id="mute" title="Mute">◖</button><button class="icon-btn" id="fullscreen" title="Fullscreen">⛶</button></div></div>
+      </div>
+      <aside class="feature-panel">
+        <div class="feature-top"><span class="live-dot">LIVE</span><span style="font-size:11px;color:#9ca7bf">SKY M3U</span></div>
+        <div><div class="feature-kicker">YOUR CHANNEL COLLECTION</div><div class="feature-title">Everything you love.<br>All in one place.</div><div class="feature-copy">Browse your channels, find your favourites and enjoy live television in a clean, Apple TV-inspired space.</div></div>
+        <div class="feature-stat"><div class="stat"><strong id="totalCount">—</strong><span>CHANNELS</span></div><div class="stat"><strong id="categoryCount">—</strong><span>CATEGORIES</span></div></div>
+      </aside>
+    </section>
+    <section>
+      <div class="section-head"><div><div class="section-title" id="listTitle">Explore channels</div><div class="section-sub" id="listSub">Pick something good to watch</div></div><div class="count" id="shownCount"></div></div>
+      <div id="channels" class="channel-grid"><div class="loading">Loading your playlist…</div></div>
+    </section>
+  </main>
+</div>
+<div class="toast" id="toast"></div>
+<script>
+const PLAYLIST_URL = "https://raw.githubusercontent.com/cs87998799/livetv/main/khusbu.m3u";
+const video = document.getElementById("video");
+const placeholder = document.getElementById("placeholder");
+const channelRoot = document.getElementById("channels");
+let channels = [], activeFilter = "all", activeCategory = "", currentChannel = null, hls = null, dash = null;
+let favorites = new Set(JSON.parse(localStorage.getItem("sky-tv-favorites") || "[]"));
+
+function toast(msg){const el=document.getElementById("toast");el.textContent=msg;el.classList.add("show");setTimeout(()=>el.classList.remove("show"),2400)}
+function parseM3U(text){
+  const lines=text.replace(/^\uFEFF/,"").split(/\r?\n/);const out=[];let meta=null;
+  for(const raw of lines){const line=raw.trim();if(!line)continue;
+    if(line.startsWith("#EXTINF:")){meta=line;continue}
+    if(line.startsWith("#")||!meta)continue;
+    const namePart=meta.includes(",")?meta.slice(meta.indexOf(",")+1).trim():"Unnamed channel";
+    const attr=(key)=>{const m=meta.match(new RegExp(key+'="([^"]*)"','i'));return m?m[1]:""};
+    const url=line;
+    if(!/^https?:\/\//i.test(url)){meta=null;continue}
+    out.push({id:out.length,name:namePart||"Unnamed channel",group:attr("group-title")||"Other",logo:attr("tvg-logo"),url});
+    meta=null;
+  }
+  return out;
+}
+function safeText(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function categories(){return [...new Set(channels.map(c=>c.group))].sort((a,b)=>a.localeCompare(b))}
+function renderNav(){
+  const nav=document.getElementById("nav");
+  nav.innerHTML=`<button data-filter="all" class="${activeFilter==="all"&&!activeCategory?"active":""}"><span class="nav-icon">⌂</span><span class="nav-text">Discover</span></button>
+  <button data-filter="favorites" class="${activeFilter==="favorites"?"active":""}"><span class="nav-icon">☆</span><span class="nav-text">Favorites</span></button>
+  <div class="nav-label" style="padding-top:24px">CATEGORIES</div>`+
+  categories().map(c=>`<button data-category="${safeText(c)}" class="${activeCategory===c?"active":""}"><span class="nav-icon">▦</span><span class="nav-text">${safeText(c)}</span></button>`).join("");
+  nav.querySelectorAll("button").forEach(b=>b.addEventListener("click",()=>{activeCategory=b.dataset.category||"";activeFilter=b.dataset.filter||"category";renderNav();renderChannels()}));
+}
+function renderChannels(){
+  const q=document.getElementById("search").value.trim().toLowerCase();
+  let list=channels.filter(c=>(!q||(c.name+" "+c.group).toLowerCase().includes(q))&&
+    (activeFilter!=="favorites"||favorites.has(c.id))&&(!activeCategory||c.group===activeCategory));
+  document.getElementById("listTitle").textContent=activeCategory|| (activeFilter==="favorites"?"Your favorites":q?"Search results":"Explore channels");
+  document.getElementById("listSub").textContent=activeFilter==="favorites"?"Your saved channels":activeCategory?"Browse this category":"Pick something good to watch";
+  document.getElementById("shownCount").textContent=`${list.length} CHANNEL${list.length===1?"":"S"}`;
+  if(!list.length){channelRoot.innerHTML=`<div class="empty" style="grid-column:1/-1">${channels.length?"No channels found here.":"Playlist is empty or could not be loaded."}</div>`;return}
+  channelRoot.innerHTML=list.map(c=>`<article class="channel ${currentChannel&&currentChannel.id===c.id?"selected":""}" data-id="${c.id}" tabindex="0" role="button" aria-label="Play ${safeText(c.name)}">
+    <button class="fav ${favorites.has(c.id)?"on":""}" data-fav="${c.id}" aria-label="Favorite">${favorites.has(c.id)?"★":"☆"}</button>
+    <div class="logo-box">${c.logo?`<img src="${safeText(c.logo)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">`:""}<div class="logo-fallback" style="${c.logo?"display:none":""}">${safeText((c.name.trim()[0]||"T").toUpperCase())}</div></div>
+    <div class="channel-name">${safeText(c.name)}</div><div class="channel-group">${safeText(c.group)}</div></article>`).join("");
+  channelRoot.querySelectorAll(".channel").forEach(el=>{
+    const play=()=>playChannel(channels.find(c=>c.id===Number(el.dataset.id)));
+    el.addEventListener("click",e=>{if(e.target.closest("[data-fav]"))return;play()});
+    el.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();play()}});
+  });
+  channelRoot.querySelectorAll("[data-fav]").forEach(b=>b.addEventListener("click",e=>{e.stopPropagation();const id=Number(b.dataset.fav);favorites.has(id)?favorites.delete(id):favorites.add(id);localStorage.setItem("sky-tv-favorites",JSON.stringify([...favorites]));renderChannels();toast(favorites.has(id)?"Added to favorites":"Removed from favorites")}));
+}
+function stopPlayers(){if(hls){hls.destroy();hls=null}if(dash){dash.reset();dash=null}video.pause();video.removeAttribute("src");video.load()}
+async function playChannel(c){
+  if(!c)return;currentChannel=c;stopPlayers();placeholder.style.display="none";
+  document.getElementById("nowName").textContent=c.name;document.getElementById("nowGroup").textContent=c.group;
+  renderChannels();
+  const url=c.url;const isDash=/\.mpd(\?|$)/i.test(url);
+  try{
+    if(isDash){
+      if(window.dashjs){dash=dashjs.MediaPlayer().create();dash.initialize(video,url,true)}
+      else throw new Error("DASH player unavailable");
+    }else if(video.canPlayType("application/vnd.apple.mpegurl")){
+      video.src=url;video.load();await video.play();
+    }else if(window.Hls&&Hls.isSupported()){
+      hls=new Hls({enableWorker:true,lowLatencyMode:true,backBufferLength:30});
+      hls.loadSource(url);hls.attachMedia(video);
+      hls.on(Hls.Events.MANIFEST_PARSED,()=>video.play().catch(()=>toast("Press Play to start the stream")));
+      hls.on(Hls.Events.ERROR,(event,data)=>{if(data.fatal)toast("Stream failed: "+(data.details||"Playback error"))});
+    }else throw new Error("This browser cannot play this stream format");
+  }catch(err){toast(err.message||"Unable to start this stream")}
+}
+async function loadPlaylist(){
+  channelRoot.innerHTML='<div class="loading">Loading your playlist…</div>';
+  try{
+    const res=await fetch(PLAYLIST_URL+"?v="+Date.now(),{cache:"no-store"});
+    if(!res.ok)throw new Error("Playlist request failed ("+res.status+")");
+    channels=parseM3U(await res.text());
+    document.getElementById("totalCount").textContent=channels.length;
+    document.getElementById("categoryCount").textContent=categories().length;
+    renderNav();renderChannels();
+    if(!channels.length)toast("No playable channel entries found");
+  }catch(e){
+    channelRoot.innerHTML=`<div class="empty" style="grid-column:1/-1">Could not load playlist. Check that khusbu.m3u is public in your GitHub repository.<br><br>${safeText(e.message)}</div>`;
+  }
+}
+document.getElementById("search").addEventListener("input",()=>{activeCategory="";activeFilter="all";renderNav();renderChannels()});
+document.getElementById("reload").addEventListener("click",()=>loadPlaylist());
+document.getElementById("mute").addEventListener("click",()=>{video.muted=!video.muted;document.getElementById("mute").textContent=video.muted?"◌":"◖"});
+document.getElementById("fullscreen").addEventListener("click",()=>{const stage=document.getElementById("stage");if(stage.requestFullscreen)stage.requestFullscreen();else if(video.webkitEnterFullscreen)video.webkitEnterFullscreen()});
+video.addEventListener("playing",()=>{placeholder.style.display="none"});
+video.addEventListener("error",()=>{if(currentChannel)toast("This stream may be offline, restricted, or unsupported in the browser")});
+loadPlaylist();
+</script>
+</body>
+</html>
