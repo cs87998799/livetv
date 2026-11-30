@@ -1,8 +1,641 @@
 {
-  "checked_at_utc": "2026-11-30T19:42:22.058837+00:00",
+  "checked_at_utc": "2026-11-30T19:55:15.337191+00:00",
   "manifest_count": 0,
   "encrypted_dash_manifest_count": 1,
   "segment_count": 0,
+  "event_count": 90,
+  "events": [
+    {
+      "stream_name": "Prime Sports",
+      "source_page": "https://primesports.indiansserials.com/",
+      "match_name": "Lecce vs. Atalanta",
+      "status": "UNKNOWN",
+      "raw_text": "Lecce vs. Atalanta"
+    },
+    {
+      "stream_name": "Prime Sports",
+      "source_page": "https://primesports.indiansserials.com/",
+      "match_name": "Lecce vs. Atalanta Prime Video Sports WATCH LIVE",
+      "status": "LIVE",
+      "raw_text": "Lecce vs. Atalanta Prime Video Sports WATCH LIVE"
+    },
+    {
+      "stream_name": "Prime Sports",
+      "source_page": "https://primesports.indiansserials.com/",
+      "match_name": "● LIVE NOW Lecce vs. Atalanta Prime Video Sports WATCH LIVE",
+      "status": "LIVE",
+      "raw_text": "● LIVE NOW Lecce vs. Atalanta Prime Video Sports WATCH LIVE"
+    },
+    {
+      "stream_name": "SonyLIV",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "match_name": "Bayern Munich vs Slavia Praha - MD 6 - 8 Dec 2026",
+      "status": "UNKNOWN",
+      "raw_text": "Bayern Munich vs Slavia Praha - MD 6 - 8 Dec 2026"
+    },
+    {
+      "stream_name": "SonyLIV",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "match_name": "East Bengal FC vs Punjab FC - 5 Dec 2026",
+      "status": "UNKNOWN",
+      "raw_text": "East Bengal FC vs Punjab FC - 5 Dec 2026"
+    },
+    {
+      "stream_name": "SonyLIV",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "match_name": "FC Goa vs Mumbai City FC - 5 Dec 2026",
+      "status": "UNKNOWN",
+      "raw_text": "FC Goa vs Mumbai City FC - 5 Dec 2026"
+    },
+    {
+      "stream_name": "SonyLIV",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "match_name": "Inter Kashi vs Mohun Bagan Super Giant - 5 Dec 2026",
+      "status": "UNKNOWN",
+      "raw_text": "Inter Kashi vs Mohun Bagan Super Giant - 5 Dec 2026"
+    },
+    {
+      "stream_name": "SonyLIV",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "match_name": "Kerala Blasters FC vs Churchill Brothers FC - 6 Dec 2026",
+      "status": "UNKNOWN",
+      "raw_text": "Kerala Blasters FC vs Churchill Brothers FC - 6 Dec 2026"
+    },
+    {
+      "stream_name": "SonyLIV",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "match_name": "Napoli vs Club Brugge - MD 6 - 8 Dec 2026",
+      "status": "UNKNOWN",
+      "raw_text": "Napoli vs Club Brugge - MD 6 - 8 Dec 2026"
+    },
+    {
+      "stream_name": "SonyLIV",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "match_name": "NorthEast United FC vs Chennaiyin FC - 6 Dec 2026",
+      "status": "UNKNOWN",
+      "raw_text": "NorthEast United FC vs Chennaiyin FC - 6 Dec 2026"
+    },
+    {
+      "stream_name": "SonyLIV",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "match_name": "Odisha FC vs Bengaluru FC - 4 Dec 2026",
+      "status": "UNKNOWN",
+      "raw_text": "Odisha FC vs Bengaluru FC - 4 Dec 2026"
+    },
+    {
+      "stream_name": "SonyLIV",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "match_name": "SONYLIV SPORTS Bayern Munich vs Slavia Praha - MD 6 - 8 Dec 2026 VIEW INFO",
+      "status": "UNKNOWN",
+      "raw_text": "SONYLIV SPORTS Bayern Munich vs Slavia Praha - MD 6 - 8 Dec 2026 VIEW INFO"
+    },
+    {
+      "stream_name": "SonyLIV",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "match_name": "SONYLIV SPORTS East Bengal FC vs Punjab FC - 5 Dec 2026 VIEW INFO",
+      "status": "UNKNOWN",
+      "raw_text": "SONYLIV SPORTS East Bengal FC vs Punjab FC - 5 Dec 2026 VIEW INFO"
+    },
+    {
+      "stream_name": "SonyLIV",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "match_name": "SONYLIV SPORTS FC Goa vs Mumbai City FC - 5 Dec 2026 VIEW INFO",
+      "status": "UNKNOWN",
+      "raw_text": "SONYLIV SPORTS FC Goa vs Mumbai City FC - 5 Dec 2026 VIEW INFO"
+    },
+    {
+      "stream_name": "SonyLIV",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "match_name": "SONYLIV SPORTS Inter Kashi vs Mohun Bagan Super Giant - 5 Dec 2026 VIEW INFO",
+      "status": "UNKNOWN",
+      "raw_text": "SONYLIV SPORTS Inter Kashi vs Mohun Bagan Super Giant - 5 Dec 2026 VIEW INFO"
+    },
+    {
+      "stream_name": "SonyLIV",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "match_name": "SONYLIV SPORTS Kerala Blasters FC vs Churchill Brothers FC - 6 Dec 2026 VIEW INFO",
+      "status": "UNKNOWN",
+      "raw_text": "SONYLIV SPORTS Kerala Blasters FC vs Churchill Brothers FC - 6 Dec 2026 VIEW INFO"
+    },
+    {
+      "stream_name": "SonyLIV",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "match_name": "SONYLIV SPORTS Napoli vs Club Brugge - MD 6 - 8 Dec 2026 VIEW INFO",
+      "status": "UNKNOWN",
+      "raw_text": "SONYLIV SPORTS Napoli vs Club Brugge - MD 6 - 8 Dec 2026 VIEW INFO"
+    },
+    {
+      "stream_name": "SonyLIV",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "match_name": "SONYLIV SPORTS NorthEast United FC vs Chennaiyin FC - 6 Dec 2026 VIEW INFO",
+      "status": "UNKNOWN",
+      "raw_text": "SONYLIV SPORTS NorthEast United FC vs Chennaiyin FC - 6 Dec 2026 VIEW INFO"
+    },
+    {
+      "stream_name": "SonyLIV",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "match_name": "SONYLIV SPORTS Odisha FC vs Bengaluru FC - 4 Dec 2026 VIEW INFO",
+      "status": "UNKNOWN",
+      "raw_text": "SONYLIV SPORTS Odisha FC vs Bengaluru FC - 4 Dec 2026 VIEW INFO"
+    },
+    {
+      "stream_name": "SonyLIV",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "match_name": "SONYLIV SPORTS UFC Fight Night - Adesanya vs Magomedov - 5 Dec 2026 VIEW INFO",
+      "status": "UNKNOWN",
+      "raw_text": "SONYLIV SPORTS UFC Fight Night - Adesanya vs Magomedov - 5 Dec 2026 VIEW INFO"
+    },
+    {
+      "stream_name": "SonyLIV",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "match_name": "SONYLIV SPORTS Viking FK vs Feyenoord - MD 6 - 8 Dec 2026 VIEW INFO",
+      "status": "UNKNOWN",
+      "raw_text": "SONYLIV SPORTS Viking FK vs Feyenoord - MD 6 - 8 Dec 2026 VIEW INFO"
+    },
+    {
+      "stream_name": "SonyLIV",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "match_name": "SONYLIV SPORTS Villarreal vs Sabah FC - 8 Dec 2026 VIEW INFO",
+      "status": "UNKNOWN",
+      "raw_text": "SONYLIV SPORTS Villarreal vs Sabah FC - 8 Dec 2026 VIEW INFO"
+    },
+    {
+      "stream_name": "SonyLIV",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "match_name": "UFC Fight Night - Adesanya vs Magomedov - 5 Dec 2026",
+      "status": "UNKNOWN",
+      "raw_text": "UFC Fight Night - Adesanya vs Magomedov - 5 Dec 2026"
+    },
+    {
+      "stream_name": "SonyLIV",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "match_name": "Viking FK vs Feyenoord - MD 6 - 8 Dec 2026",
+      "status": "UNKNOWN",
+      "raw_text": "Viking FK vs Feyenoord - MD 6 - 8 Dec 2026"
+    },
+    {
+      "stream_name": "SonyLIV",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "match_name": "Villarreal vs Sabah FC - 8 Dec 2026",
+      "status": "UNKNOWN",
+      "raw_text": "Villarreal vs Sabah FC - 8 Dec 2026"
+    },
+    {
+      "stream_name": "SonyLIV",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "match_name": "◷ UPCOMING Fri, Dec 4 5 PM BDT SONYLIV SPORTS Odisha FC vs Bengaluru FC - 4 Dec 2026 VIEW INFO",
+      "status": "SCHEDULED",
+      "raw_text": "◷ UPCOMING Fri, Dec 4 5 PM BDT SONYLIV SPORTS Odisha FC vs Bengaluru FC - 4 Dec 2026 VIEW INFO"
+    },
+    {
+      "stream_name": "SonyLIV",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "match_name": "◷ UPCOMING Fri, Dec 4 7:30 PM BDT SONYLIV SPORTS East Bengal FC vs Punjab FC - 5 Dec 2026 VIEW INFO",
+      "status": "SCHEDULED",
+      "raw_text": "◷ UPCOMING Fri, Dec 4 7:30 PM BDT SONYLIV SPORTS East Bengal FC vs Punjab FC - 5 Dec 2026 VIEW INFO"
+    },
+    {
+      "stream_name": "SonyLIV",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "match_name": "◷ UPCOMING Sat, Dec 5 11:30 PM BDT SONYLIV SPORTS UFC Fight Night - Adesanya vs Magomedov - 5 Dec 2026 VIEW INFO",
+      "status": "SCHEDULED",
+      "raw_text": "◷ UPCOMING Sat, Dec 5 11:30 PM BDT SONYLIV SPORTS UFC Fight Night - Adesanya vs Magomedov - 5 Dec 2026 VIEW INFO"
+    },
+    {
+      "stream_name": "SonyLIV",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "match_name": "◷ UPCOMING Sat, Dec 5 5 PM BDT SONYLIV SPORTS FC Goa vs Mumbai City FC - 5 Dec 2026 VIEW INFO",
+      "status": "SCHEDULED",
+      "raw_text": "◷ UPCOMING Sat, Dec 5 5 PM BDT SONYLIV SPORTS FC Goa vs Mumbai City FC - 5 Dec 2026 VIEW INFO"
+    },
+    {
+      "stream_name": "SonyLIV",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "match_name": "◷ UPCOMING Sat, Dec 5 7:30 PM BDT SONYLIV SPORTS Inter Kashi vs Mohun Bagan Super Giant - 5 Dec 2026 VIEW INFO",
+      "status": "SCHEDULED",
+      "raw_text": "◷ UPCOMING Sat, Dec 5 7:30 PM BDT SONYLIV SPORTS Inter Kashi vs Mohun Bagan Super Giant - 5 Dec 2026 VIEW INFO"
+    },
+    {
+      "stream_name": "SonyLIV",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "match_name": "◷ UPCOMING Sun, Dec 6 12:00 AM BDT SONYLIV SPORTS UFC Fight Night - Adesanya vs Magomedov - 5 Dec 2026 VIEW INFO",
+      "status": "SCHEDULED",
+      "raw_text": "◷ UPCOMING Sun, Dec 6 12:00 AM BDT SONYLIV SPORTS UFC Fight Night - Adesanya vs Magomedov - 5 Dec 2026 VIEW INFO"
+    },
+    {
+      "stream_name": "SonyLIV",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "match_name": "◷ UPCOMING Sun, Dec 6 5 PM BDT SONYLIV SPORTS Kerala Blasters FC vs Churchill Brothers FC - 6 Dec 2026 VIEW INFO",
+      "status": "SCHEDULED",
+      "raw_text": "◷ UPCOMING Sun, Dec 6 5 PM BDT SONYLIV SPORTS Kerala Blasters FC vs Churchill Brothers FC - 6 Dec 2026 VIEW INFO"
+    },
+    {
+      "stream_name": "SonyLIV",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "match_name": "◷ UPCOMING Sun, Dec 6 7:30 PM BDT SONYLIV SPORTS NorthEast United FC vs Chennaiyin FC - 6 Dec 2026 VIEW INFO",
+      "status": "SCHEDULED",
+      "raw_text": "◷ UPCOMING Sun, Dec 6 7:30 PM BDT SONYLIV SPORTS NorthEast United FC vs Chennaiyin FC - 6 Dec 2026 VIEW INFO"
+    },
+    {
+      "stream_name": "SonyLIV",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "match_name": "◷ UPCOMING Tue, Dec 8 11:10 PM BDT SONYLIV SPORTS Viking FK vs Feyenoord - MD 6 - 8 Dec 2026 VIEW INFO",
+      "status": "SCHEDULED",
+      "raw_text": "◷ UPCOMING Tue, Dec 8 11:10 PM BDT SONYLIV SPORTS Viking FK vs Feyenoord - MD 6 - 8 Dec 2026 VIEW INFO"
+    },
+    {
+      "stream_name": "SonyLIV",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "match_name": "◷ UPCOMING Tue, Dec 8 11:10 PM BDT SONYLIV SPORTS Villarreal vs Sabah FC - 8 Dec 2026 VIEW INFO",
+      "status": "SCHEDULED",
+      "raw_text": "◷ UPCOMING Tue, Dec 8 11:10 PM BDT SONYLIV SPORTS Villarreal vs Sabah FC - 8 Dec 2026 VIEW INFO"
+    },
+    {
+      "stream_name": "SonyLIV",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "match_name": "◷ UPCOMING Tue, Dec 8 6:25 PM BDT SONYLIV SPORTS Napoli vs Club Brugge - MD 6 - 8 Dec 2026 VIEW INFO",
+      "status": "SCHEDULED",
+      "raw_text": "◷ UPCOMING Tue, Dec 8 6:25 PM BDT SONYLIV SPORTS Napoli vs Club Brugge - MD 6 - 8 Dec 2026 VIEW INFO"
+    },
+    {
+      "stream_name": "SonyLIV",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "match_name": "◷ UPCOMING Tue, Dec 8 8:25 PM BDT SONYLIV SPORTS Bayern Munich vs Slavia Praha - MD 6 - 8 Dec 2026 VIEW INFO",
+      "status": "SCHEDULED",
+      "raw_text": "◷ UPCOMING Tue, Dec 8 8:25 PM BDT SONYLIV SPORTS Bayern Munich vs Slavia Praha - MD 6 - 8 Dec 2026 VIEW INFO"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "Bangladesh tour of South Africa 2026 - 1st T20I - South Africa vs Bangladesh",
+      "status": "UNKNOWN",
+      "raw_text": "Bangladesh tour of South Africa 2026 - 1st T20I - South Africa vs Bangladesh"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "England tour of Australia 2026 - 5th T20I - Australia vs England",
+      "status": "UNKNOWN",
+      "raw_text": "England tour of Australia 2026 - 5th T20I - Australia vs England"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "India tour of New Zealand 2026 - 2nd Test - New Zealand vs India",
+      "status": "UNKNOWN",
+      "raw_text": "India tour of New Zealand 2026 - 2nd Test - New Zealand vs India"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "International League T20 2026 - 14th Match - Sharjah Warriorz vs Gulf Giants",
+      "status": "UNKNOWN",
+      "raw_text": "International League T20 2026 - 14th Match - Sharjah Warriorz vs Gulf Giants"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "International League T20 2026 - 15th Match - Abu Dhabi Knight Riders vs Desert Vipers",
+      "status": "UNKNOWN",
+      "raw_text": "International League T20 2026 - 15th Match - Abu Dhabi Knight Riders vs Desert Vipers"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "International League T20 2026 - 16th Match - Dubai Capitals vs Mi Emirates",
+      "status": "UNKNOWN",
+      "raw_text": "International League T20 2026 - 16th Match - Dubai Capitals vs Mi Emirates"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "International League T20 2026 - 17th Match - Gulf Giants vs Abu Dhabi Knight Riders",
+      "status": "UNKNOWN",
+      "raw_text": "International League T20 2026 - 17th Match - Gulf Giants vs Abu Dhabi Knight Riders"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "International League T20 2026 - 18th Match - Sharjah Warriorz vs Desert Vipers",
+      "status": "UNKNOWN",
+      "raw_text": "International League T20 2026 - 18th Match - Sharjah Warriorz vs Desert Vipers"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "International League T20 2026 - 19th Match - Abu Dhabi Knight Riders vs Gulf Giants",
+      "status": "UNKNOWN",
+      "raw_text": "International League T20 2026 - 19th Match - Abu Dhabi Knight Riders vs Gulf Giants"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "International League T20 2026 - 20th Match - Mi Emirates vs Sharjah Warriorz",
+      "status": "UNKNOWN",
+      "raw_text": "International League T20 2026 - 20th Match - Mi Emirates vs Sharjah Warriorz"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "International League T20 2026 - 21st Match - Dubai Capitals vs Desert Vipers",
+      "status": "UNKNOWN",
+      "raw_text": "International League T20 2026 - 21st Match - Dubai Capitals vs Desert Vipers"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "International League T20 2026 - 22nd Match - Mi Emirates vs Gulf Giants",
+      "status": "UNKNOWN",
+      "raw_text": "International League T20 2026 - 22nd Match - Mi Emirates vs Gulf Giants"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "International League T20 2026 - 23rd Match - Dubai Capitals vs Sharjah Warriorz",
+      "status": "UNKNOWN",
+      "raw_text": "International League T20 2026 - 23rd Match - Dubai Capitals vs Sharjah Warriorz"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "International League T20 2026 - 24th Match - Sharjah Warriorz vs Abu Dhabi Knight Riders",
+      "status": "UNKNOWN",
+      "raw_text": "International League T20 2026 - 24th Match - Sharjah Warriorz vs Abu Dhabi Knight Riders"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "International League T20 2026 - 25th Match - Dubai Capitals vs Gulf Giants",
+      "status": "UNKNOWN",
+      "raw_text": "International League T20 2026 - 25th Match - Dubai Capitals vs Gulf Giants"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "LIVE SPORTS EVENT Bangladesh tour of South Africa 2026 - 1st T20I - South Africa vs Bangladesh VIEW INFO",
+      "status": "LIVE",
+      "raw_text": "LIVE SPORTS EVENT Bangladesh tour of South Africa 2026 - 1st T20I - South Africa vs Bangladesh VIEW INFO"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "LIVE SPORTS EVENT England tour of Australia 2026 - 5th T20I - Australia vs England VIEW INFO",
+      "status": "LIVE",
+      "raw_text": "LIVE SPORTS EVENT England tour of Australia 2026 - 5th T20I - Australia vs England VIEW INFO"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "LIVE SPORTS EVENT India tour of New Zealand 2026 - 2nd Test - New Zealand vs India VIEW INFO",
+      "status": "LIVE",
+      "raw_text": "LIVE SPORTS EVENT India tour of New Zealand 2026 - 2nd Test - New Zealand vs India VIEW INFO"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "LIVE SPORTS EVENT International League T20 2026 - 14th Match - Sharjah Warriorz vs Gulf Giants VIEW INFO",
+      "status": "LIVE",
+      "raw_text": "LIVE SPORTS EVENT International League T20 2026 - 14th Match - Sharjah Warriorz vs Gulf Giants VIEW INFO"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "LIVE SPORTS EVENT International League T20 2026 - 15th Match - Abu Dhabi Knight Riders vs Desert Vipers VIEW INFO",
+      "status": "LIVE",
+      "raw_text": "LIVE SPORTS EVENT International League T20 2026 - 15th Match - Abu Dhabi Knight Riders vs Desert Vipers VIEW INFO"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "LIVE SPORTS EVENT International League T20 2026 - 16th Match - Dubai Capitals vs Mi Emirates VIEW INFO",
+      "status": "LIVE",
+      "raw_text": "LIVE SPORTS EVENT International League T20 2026 - 16th Match - Dubai Capitals vs Mi Emirates VIEW INFO"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "LIVE SPORTS EVENT International League T20 2026 - 17th Match - Gulf Giants vs Abu Dhabi Knight Riders VIEW INFO",
+      "status": "LIVE",
+      "raw_text": "LIVE SPORTS EVENT International League T20 2026 - 17th Match - Gulf Giants vs Abu Dhabi Knight Riders VIEW INFO"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "LIVE SPORTS EVENT International League T20 2026 - 18th Match - Sharjah Warriorz vs Desert Vipers VIEW INFO",
+      "status": "LIVE",
+      "raw_text": "LIVE SPORTS EVENT International League T20 2026 - 18th Match - Sharjah Warriorz vs Desert Vipers VIEW INFO"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "LIVE SPORTS EVENT International League T20 2026 - 19th Match - Abu Dhabi Knight Riders vs Gulf Giants VIEW INFO",
+      "status": "LIVE",
+      "raw_text": "LIVE SPORTS EVENT International League T20 2026 - 19th Match - Abu Dhabi Knight Riders vs Gulf Giants VIEW INFO"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "LIVE SPORTS EVENT International League T20 2026 - 20th Match - Mi Emirates vs Sharjah Warriorz VIEW INFO",
+      "status": "LIVE",
+      "raw_text": "LIVE SPORTS EVENT International League T20 2026 - 20th Match - Mi Emirates vs Sharjah Warriorz VIEW INFO"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "LIVE SPORTS EVENT International League T20 2026 - 21st Match - Dubai Capitals vs Desert Vipers VIEW INFO",
+      "status": "LIVE",
+      "raw_text": "LIVE SPORTS EVENT International League T20 2026 - 21st Match - Dubai Capitals vs Desert Vipers VIEW INFO"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "LIVE SPORTS EVENT International League T20 2026 - 22nd Match - Mi Emirates vs Gulf Giants VIEW INFO",
+      "status": "LIVE",
+      "raw_text": "LIVE SPORTS EVENT International League T20 2026 - 22nd Match - Mi Emirates vs Gulf Giants VIEW INFO"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "LIVE SPORTS EVENT International League T20 2026 - 23rd Match - Dubai Capitals vs Sharjah Warriorz VIEW INFO",
+      "status": "LIVE",
+      "raw_text": "LIVE SPORTS EVENT International League T20 2026 - 23rd Match - Dubai Capitals vs Sharjah Warriorz VIEW INFO"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "LIVE SPORTS EVENT International League T20 2026 - 24th Match - Sharjah Warriorz vs Abu Dhabi Knight Riders VIEW INFO",
+      "status": "LIVE",
+      "raw_text": "LIVE SPORTS EVENT International League T20 2026 - 24th Match - Sharjah Warriorz vs Abu Dhabi Knight Riders VIEW INFO"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "LIVE SPORTS EVENT International League T20 2026 - 25th Match - Dubai Capitals vs Gulf Giants VIEW INFO",
+      "status": "LIVE",
+      "raw_text": "LIVE SPORTS EVENT International League T20 2026 - 25th Match - Dubai Capitals vs Gulf Giants VIEW INFO"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "LIVE SPORTS EVENT South Africa vs. Bangladesh VIEW INFO",
+      "status": "LIVE",
+      "raw_text": "LIVE SPORTS EVENT South Africa vs. Bangladesh VIEW INFO"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "LIVE SPORTS EVENT Womens Big Bash League 2026 - Knockout - Melbourne Renegades Women vs Brisbane Heat Women VIEW INFO",
+      "status": "LIVE",
+      "raw_text": "LIVE SPORTS EVENT Womens Big Bash League 2026 - Knockout - Melbourne Renegades Women vs Brisbane Heat Women VIEW INFO"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "South Africa vs. Bangladesh",
+      "status": "UNKNOWN",
+      "raw_text": "South Africa vs. Bangladesh"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "Womens Big Bash League 2026 - Knockout - Melbourne Renegades Women vs Brisbane Heat Women",
+      "status": "UNKNOWN",
+      "raw_text": "Womens Big Bash League 2026 - Knockout - Melbourne Renegades Women vs Brisbane Heat Women"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "◷ UPCOMING Fri, Dec 4 5:30 PM BDT LIVE SPORTS EVENT South Africa vs. Bangladesh VIEW INFO",
+      "status": "LIVE",
+      "raw_text": "◷ UPCOMING Fri, Dec 4 5:30 PM BDT LIVE SPORTS EVENT South Africa vs. Bangladesh VIEW INFO"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "◷ UPCOMING Fri, Dec 4 8:30 PM BDT LIVE SPORTS EVENT International League T20 2026 - 18th Match - Sharjah Warriorz vs Desert Vipers VIEW INFO",
+      "status": "LIVE",
+      "raw_text": "◷ UPCOMING Fri, Dec 4 8:30 PM BDT LIVE SPORTS EVENT International League T20 2026 - 18th Match - Sharjah Warriorz vs Desert Vipers VIEW INFO"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "◷ UPCOMING Live at 2 PM BDT LIVE SPORTS EVENT South Africa vs. Bangladesh VIEW INFO",
+      "status": "LIVE",
+      "raw_text": "◷ UPCOMING Live at 2 PM BDT LIVE SPORTS EVENT South Africa vs. Bangladesh VIEW INFO"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "◷ UPCOMING Live at 2:10 PM BDT LIVE SPORTS EVENT Womens Big Bash League 2026 - Knockout - Melbourne Renegades Women vs Brisbane Heat Women VIEW INFO",
+      "status": "LIVE",
+      "raw_text": "◷ UPCOMING Live at 2:10 PM BDT LIVE SPORTS EVENT Womens Big Bash League 2026 - Knockout - Melbourne Renegades Women vs Brisbane Heat Women VIEW INFO"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "◷ UPCOMING Live at 4 AM BDT LIVE SPORTS EVENT India tour of New Zealand 2026 - 2nd Test - New Zealand vs India VIEW INFO",
+      "status": "LIVE",
+      "raw_text": "◷ UPCOMING Live at 4 AM BDT LIVE SPORTS EVENT India tour of New Zealand 2026 - 2nd Test - New Zealand vs India VIEW INFO"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "◷ UPCOMING Live at 8:30 PM BDT LIVE SPORTS EVENT International League T20 2026 - 14th Match - Sharjah Warriorz vs Gulf Giants VIEW INFO",
+      "status": "LIVE",
+      "raw_text": "◷ UPCOMING Live at 8:30 PM BDT LIVE SPORTS EVENT International League T20 2026 - 14th Match - Sharjah Warriorz vs Gulf Giants VIEW INFO"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "◷ UPCOMING Mon, Dec 7 5:30 PM BDT LIVE SPORTS EVENT South Africa vs. Bangladesh VIEW INFO",
+      "status": "LIVE",
+      "raw_text": "◷ UPCOMING Mon, Dec 7 5:30 PM BDT LIVE SPORTS EVENT South Africa vs. Bangladesh VIEW INFO"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "◷ UPCOMING Mon, Dec 7 8:30 PM BDT LIVE SPORTS EVENT International League T20 2026 - 22nd Match - Mi Emirates vs Gulf Giants VIEW INFO",
+      "status": "LIVE",
+      "raw_text": "◷ UPCOMING Mon, Dec 7 8:30 PM BDT LIVE SPORTS EVENT International League T20 2026 - 22nd Match - Mi Emirates vs Gulf Giants VIEW INFO"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "◷ UPCOMING Sat, Dec 5 8:30 PM BDT LIVE SPORTS EVENT International League T20 2026 - 19th Match - Abu Dhabi Knight Riders vs Gulf Giants VIEW INFO",
+      "status": "LIVE",
+      "raw_text": "◷ UPCOMING Sat, Dec 5 8:30 PM BDT LIVE SPORTS EVENT International League T20 2026 - 19th Match - Abu Dhabi Knight Riders vs Gulf Giants VIEW INFO"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "◷ UPCOMING Sun, Dec 6 4 PM BDT LIVE SPORTS EVENT International League T20 2026 - 20th Match - Mi Emirates vs Sharjah Warriorz VIEW INFO",
+      "status": "LIVE",
+      "raw_text": "◷ UPCOMING Sun, Dec 6 4 PM BDT LIVE SPORTS EVENT International League T20 2026 - 20th Match - Mi Emirates vs Sharjah Warriorz VIEW INFO"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "◷ UPCOMING Sun, Dec 6 8:30 PM BDT LIVE SPORTS EVENT International League T20 2026 - 21st Match - Dubai Capitals vs Desert Vipers VIEW INFO",
+      "status": "LIVE",
+      "raw_text": "◷ UPCOMING Sun, Dec 6 8:30 PM BDT LIVE SPORTS EVENT International League T20 2026 - 21st Match - Dubai Capitals vs Desert Vipers VIEW INFO"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "◷ UPCOMING Thu, Dec 10 10 PM BDT LIVE SPORTS EVENT Bangladesh tour of South Africa 2026 - 1st T20I - South Africa vs Bangladesh VIEW INFO",
+      "status": "LIVE",
+      "raw_text": "◷ UPCOMING Thu, Dec 10 10 PM BDT LIVE SPORTS EVENT Bangladesh tour of South Africa 2026 - 1st T20I - South Africa vs Bangladesh VIEW INFO"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "◷ UPCOMING Thu, Dec 10 8:30 PM BDT LIVE SPORTS EVENT International League T20 2026 - 25th Match - Dubai Capitals vs Gulf Giants VIEW INFO",
+      "status": "LIVE",
+      "raw_text": "◷ UPCOMING Thu, Dec 10 8:30 PM BDT LIVE SPORTS EVENT International League T20 2026 - 25th Match - Dubai Capitals vs Gulf Giants VIEW INFO"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "◷ UPCOMING Thu, Dec 3 8:30 PM BDT LIVE SPORTS EVENT International League T20 2026 - 17th Match - Gulf Giants vs Abu Dhabi Knight Riders VIEW INFO",
+      "status": "LIVE",
+      "raw_text": "◷ UPCOMING Thu, Dec 3 8:30 PM BDT LIVE SPORTS EVENT International League T20 2026 - 17th Match - Gulf Giants vs Abu Dhabi Knight Riders VIEW INFO"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "◷ UPCOMING Tomorrow 2:15 PM BDT LIVE SPORTS EVENT England tour of Australia 2026 - 5th T20I - Australia vs England VIEW INFO",
+      "status": "LIVE",
+      "raw_text": "◷ UPCOMING Tomorrow 2:15 PM BDT LIVE SPORTS EVENT England tour of Australia 2026 - 5th T20I - Australia vs England VIEW INFO"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "◷ UPCOMING Tomorrow 4 PM BDT LIVE SPORTS EVENT International League T20 2026 - 15th Match - Abu Dhabi Knight Riders vs Desert Vipers VIEW INFO",
+      "status": "LIVE",
+      "raw_text": "◷ UPCOMING Tomorrow 4 PM BDT LIVE SPORTS EVENT International League T20 2026 - 15th Match - Abu Dhabi Knight Riders vs Desert Vipers VIEW INFO"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "◷ UPCOMING Tomorrow 8:30 PM BDT LIVE SPORTS EVENT International League T20 2026 - 16th Match - Dubai Capitals vs Mi Emirates VIEW INFO",
+      "status": "LIVE",
+      "raw_text": "◷ UPCOMING Tomorrow 8:30 PM BDT LIVE SPORTS EVENT International League T20 2026 - 16th Match - Dubai Capitals vs Mi Emirates VIEW INFO"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "◷ UPCOMING Tue, Dec 8 8:30 PM BDT LIVE SPORTS EVENT International League T20 2026 - 23rd Match - Dubai Capitals vs Sharjah Warriorz VIEW INFO",
+      "status": "LIVE",
+      "raw_text": "◷ UPCOMING Tue, Dec 8 8:30 PM BDT LIVE SPORTS EVENT International League T20 2026 - 23rd Match - Dubai Capitals vs Sharjah Warriorz VIEW INFO"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "◷ UPCOMING Wed, Dec 9 8:30 PM BDT LIVE SPORTS EVENT International League T20 2026 - 24th Match - Sharjah Warriorz vs Abu Dhabi Knight Riders VIEW INFO",
+      "status": "LIVE",
+      "raw_text": "◷ UPCOMING Wed, Dec 9 8:30 PM BDT LIVE SPORTS EVENT International League T20 2026 - 24th Match - Sharjah Warriorz vs Abu Dhabi Knight Riders VIEW INFO"
+    }
+  ],
   "streams": [
     {
       "url": "https://hls-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd",
@@ -12,12 +645,13 @@
       "status": null,
       "content_type": "application/dash+xml (observed URL)",
       "source_page": "https://primesports.indiansserials.com/",
+      "stream_name": "Prime Sports",
+      "page_title": null,
       "detection_source": "user_browser_capture",
+      "match_name": null,
       "first_seen_utc": "2026-11-30T19:35:20.752238+00:00",
       "last_seen_utc": "2026-11-30T19:35:20.752238+00:00",
-      "detection_count": 1,
-      "stream_name": "Prime Sports",
-      "page_title": null
+      "detection_count": 1
     }
   ]
 }
