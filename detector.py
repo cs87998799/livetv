@@ -176,6 +176,37 @@ async def inspect_page(browser, url, found, events):
                 opened += 1
                 await page.wait_for_timeout(5000)
                 print(f"Observed after live control {opened}: {page.url}; frames: {[frame.url for frame in page.frames]}", flush=True)
+
+                # Prime Sports opens a player modal over the event cards.
+                # Close that public UI modal before trying the next event button,
+                # otherwise the video overlay intercepts the next click.
+                try:
+                    closed = await page.evaluate("""() => {
+                      const selectors = [
+                        '.modal.active [aria-label="Close"]',
+                        '.modal.active .btn-close',
+                        '.modal.active .close',
+                        '.modal.active [data-dismiss="modal"]',
+                        '.modal.active button[class*="close" i]',
+                        '[role="dialog"] [aria-label="Close"]'
+                      ];
+                      for (const selector of selectors) {
+                        const el = document.querySelector(selector);
+                        if (el && el.getClientRects().length) {
+                          el.click();
+                          return selector;
+                        }
+                      }
+                      return null;
+                    }""")
+                    if closed:
+                        print(f"Closed live player modal using {closed}", flush=True)
+                    else:
+                        await page.keyboard.press("Escape")
+                        print("Sent Escape to dismiss live player overlay", flush=True)
+                    await page.wait_for_timeout(1000)
+                except Exception as close_exc:
+                    print(f"Could not dismiss player modal: {close_exc}", flush=True)
             except Exception as exc:
                 print(f"Skipping live control {index}: {exc}", flush=True)
                 continue
