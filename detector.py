@@ -16,6 +16,7 @@ PORTAL_URLS = [
     "https://sonylivbd.indiansserials.com/",
     "https://willowtv.rangdhonu.live/",
     "https://primesports.indiansserials.com/",
+    "https://sports.indiansserials.com/",
 ]
 OUTPUT_M3U = "rangdhonu_playlist.m3u"
 OUTPUT_JSON = "detected_streams.json"
@@ -44,7 +45,12 @@ async def inspect_page(browser, url, found):
     page = await context.new_page()
 
     def save(url_value, status=None, content_type=""):
-        if candidate(url_value):
+        media_type = (content_type or "").lower()
+        is_media_type = any(token in media_type for token in (
+            "mpegurl", "vnd.apple.mpegurl", "dash+xml", "video/mp4",
+            "video/webm", "application/octet-stream"
+        ))
+        if candidate(url_value) or (url_value.startswith(("http://", "https://")) and is_media_type):
             found[url_value] = {
                 "url": url_value,
                 "status": status,
@@ -60,6 +66,8 @@ async def inspect_page(browser, url, found):
     try:
         await page.goto(url, wait_until="domcontentloaded", timeout=60000)
         await page.wait_for_timeout(8000)
+        print(f"Loaded page: {page.url}")
+        print(f"Frames: {[frame.url for frame in page.frames]}")
 
         # Click only public navigation, filters, and event/watch controls.
         labels = re.compile(
@@ -83,7 +91,8 @@ async def inspect_page(browser, url, found):
                 continue
 
         # Let player/network requests settle after public controls are selected.
-        await page.wait_for_timeout(12000)
+        await page.wait_for_timeout(20000)
+        print(f"Finished page: {page.url}; frames: {[frame.url for frame in page.frames]}")
     except Exception as exc:
         print(f"Warning inspecting {url}: {exc}")
     finally:
