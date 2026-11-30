@@ -150,7 +150,7 @@ async def inspect_page(browser, url, found, events):
         # Landing pages often render each running event as a large card whose
         # accessible text includes the event title plus "WATCH LIVE". The old
         # exact-label matcher skipped these cards, so the player never opened.
-        live_control = re.compile(r"\\b(watch\\s*live|watch\\s*now|play\\s*live|live\\s*now)\\b", re.I)
+        live_control = re.compile(r"\b(watch\\s*live|watch\\s*now|play\\s*live|live\\s*now)\\b", re.I)
         controls = page.locator("a, button, [role='button']")
         total = min(await controls.count(), 100)
         opened = 0
@@ -161,7 +161,7 @@ async def inspect_page(browser, url, found, events):
                 item = controls.nth(index)
                 if not await item.is_visible(timeout=300):
                     continue
-                label = re.sub(r"\\s+", " ", (await item.inner_text(timeout=500)).strip())
+                label = re.sub(r"\s+", " ", (await item.inner_text(timeout=500)).strip())
                 if not label or len(label) > 220 or not live_control.search(label):
                     continue
 
@@ -223,7 +223,7 @@ async def main():
     # Deduplicate event cards by provider + normalized visible match text.
     unique_events = {}
     for event in events:
-        key = (event["stream_name"], re.sub(r"\\s+", " ", event["match_name"]).lower())
+        key = (event["stream_name"], re.sub(r"\s+", " ", event["match_name"]).lower())
         unique_events[key] = event
     events = sorted(unique_events.values(), key=lambda e: (e["stream_name"], e["match_name"]))
 
