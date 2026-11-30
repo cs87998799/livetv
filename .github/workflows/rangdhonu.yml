@@ -2,6 +2,10 @@ name: Rangdhonu Auto Stream Detector
 
 on:
   workflow_dispatch:
+  push:
+    paths:
+      - "detector.py"
+      - ".github/workflows/rangdhonu.yml"
   schedule:
     - cron: "*/30 * * * *"
 
