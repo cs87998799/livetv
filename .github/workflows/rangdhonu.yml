@@ -31,7 +31,7 @@ jobs:
           playwright install chromium --with-deps
 
       - name: Detect publicly exposed stream manifests
-        run: python detector.py
+        run: python -u detector.py
 
       - name: Commit playlist and report
         run: |
