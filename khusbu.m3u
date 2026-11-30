@@ -1,0 +1,701 @@
+#EXTM3U x-tvg-url=""
+#EXTINF:-1 tvg-logo="https://imgur.com/79g2kMA.png" group-title="SkyM3U Promo",Skym3u Official - Visit Skym3u.dev
+https://ls-station.github.io/promo-tv/stream/stream.m3u8
+#EXTM3U
+################################################### (News & Others) ####################################################
+#EXTINF:-1 group-title="News & Others" tvg-logo="https://i.ibb.co.com/TMxTpz2q/images.png", BTV HD 🇧🇩
+https://go.skym3u.dev/live/aac2/71521b34adb2b2e043b358ea3a69c86bc981bbb5d6066b7afb148789aa8e8be56704ef9c261b859f9c84e6df356137e6eef46a2b042605d84942b77135beaaaa619a70b1f0fd3dca3ec2aefe.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 group-title="News & Others" tvg-logo="https://i.ibb.co.com/fYYrxKHh/svg.png",সময় টিভি 🇧🇩
+https://go.skym3u.dev/live/aac2/96f3d0c3ff1d376364f604869dd2d1830494546d44cb51b3b8e780de49e0d84f1523d78ffe7e144b99ed13ff28f260ad39c5faba854aba2b626ba95e2a3b6caeee22ebeb24f29b0cf4f72578fac179e1dfcb364b734e310818a3fa4da0e5.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 group-title="News & Others" tvg-logo="https://i.ibb.co.com/LDqWqzYS/images.png",Ekattor-TV 🇧🇩
+https://go.skym3u.dev/live/aac2/f0c2461e22cc2fba3af1771f9b5fbd0ee99eaabb92d45b90cd17679049b9f3a4c21a9efe9b5ef55015808485b9378008afa63b58b83562705aa489ca50d079e2923347b693c34eba4a956b50c99fd9b7.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 group-title="News & Others" tvg-logo="https://i.ibb.co.com/MyNqZdHt/images-1.png",Jamuna-TV 🇧🇩
+https://go.skym3u.dev/live/aac2/46b68c6cfb1a6f8762221e6d2786bd876ae1a49c2aca2b8296d4618c5038ac49deaf54a5d0a0dc51609ba3d67ca3ae1009041b433dc3d8a1331ff1bdf3c0dd7ade1f10948d9512f21a1cc2e8541b76.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 group-title="News & Others" tvg-logo="https://i.postimg.cc/wv9FKrhQ/Channel-24.jpg",CHANNEL 24
+https://go.skym3u.dev/live/aac2/4ea3c0b128417a261f59bd713f6d5979aa7c4fd9e512d60023cd0afd725224a1ae3e3333aaf54e9d47e881671e32a2ffcc74f4c524861ec9ab550dd7f1cfce8941f2a8e7351287175bf86ddcfe5dff8440e5e93b47453408d168c086f5a1187b.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 group-title="News & Others" tvg-logo="https://i.ibb.co.com/kr61rgp/images.jpg",Star News 🇧🇩
+https://go.skym3u.dev/live/aac2/a4b5dc6c06e258e0e78f4272bc3a58cedb747482e74be56e6d95be406cda1877aa52478b3320d6f25d543354f3a23bfdc23ba4309fa564d9b6fb2768bb7e0ab9727e967397b13d4e40f1ec9886ee92072de3c7aed024667cbbc55e27b1827a4f2f.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 group-title="News & Others" tvg-logo="https://i.ibb.co.com/kr61rgp/images.jpg",Star News 🇧🇩
+https://go.skym3u.dev/live/aac2/f6cd3e8ab334939f97f34a04c560b832d0d22ba6b0e55781e2bcb426408ddecc1872b0e3ab93cd5005dac645b133a1a8ef31bd8206d76c2e948115024b07f6668d2931b71667f8d31a4e95ea5804c5b78cc04fefb58dc33eb915a72976aae4de9a66f9c16fe021169ba1f9fccd1dc74f72910db48038f59e6583bcbe7609be309ae3a5a36711e117823903257d422f35152cbeafe576147ad62852caa5a30797a9d1d0a54e283fac2dbd7e175126f252ebf574fb87a0e4e99b1f2813e950786aaa7e8f382fcb8ad9c4.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 group-title="News & Others" tvg-logo="https://i.ibb.co.com/LzPgY6CR/Channel-1-Bangladesh-Logo-svg.png",Channel-1-Banglades 🇧🇩
+https://go.skym3u.dev/live/aac2/1918aedcd35765dbd43ec0337a0f16a5ac04dacce9c23b7133985d15f98bfe7f385a0f32e3a58b261513a282b40477ee19a72b3eecd475792f545ababedd1122fc4cd16cf7a24c4be2c5e107f547451544b4fa0a96fe47531497e37bb524f92394.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 group-title="News & Others" tvg-logo="https://i.ibb.co.com/LzPgY6CR/Channel-1-Bangladesh-Logo-svg.png",Channel-1-Banglades 🇧🇩
+https://go.skym3u.dev/live/aac2/1d960cbd852766a43547e8074f22e9e6992fc805b2e843bbb1ca1f992d4b3d45b035f2b6fe9080d01290b8873bb32bbe22918db6cae829b035dcca1350ca5978c60cf623ecc3e54d62cd8ddfce7e0b44168e06222f16f38dd73318ab5806760aaaab166ab155ce73fee609be6253c25456a5a87a9b86214b131152bef1a398dc398cd3e9b742a4537e8a4d76b9e5975aa995b788b7468f09ab6f287e2c2068ca0d5c764722167df230f5c3d3a5d68682e5774c15aa28370b533c029847e06afa798b3f62144351c245.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 group-title="News & Others" tvg-logo="https://i.ibb.co.com/LzPgY6CR/Channel-1-Bangladesh-Logo-svg.png",দুরত্ব টিভি কার্টুন 🇧🇩
+https://go.skym3u.dev/live/aac2/505118cdb8b8f16dc1a91cfafcb95ef4aad48663d367bab631208d5ead457049ead9409ff40a943dc94baf1f6e25c822fdd267d0793af755d49e26dd6816827a88af501b8dbc529368560a485769788a7cadb668864e6dd96cbe0502dd99b072345ddb7ce7b2c798f58a98329071.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 group-title="News & Others" tvg-logo=" ",Nagorik_TV
+https://go.skym3u.dev/live/aac2/fcd582c6f51360359072e3121e3131666f411b0bbe240999dbc7e06b3cdba4b3bed52776f7a1161b8471615018a87d59751c81310b52171bbc415fd7c076435726b72d48b0c8e18ef3c61bdc958ede27380f88.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 group-title="News & Others" tvg-logo="https://i.ibb.co.com/5WxhbHbD/images.jpg",ARY Digital HD
+https://go.skym3u.dev/live/aac2/5a80abae83046653682eb228c6e87a084704a2f9367dafd7d066f804536cfe3fcaef284138457c7b274e9a7367d74c05196c09b0e4c953ce2e4a04a42643aef6448c2615910bc9d943a761a41b1dfdf9ba6435.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 group-title="News & Others" tvg-logo="https://is.gd/pOyTnP",Al-Jazeera HD
+https://go.skym3u.dev/live/aac2/850ac8c378451477116caf3b350b1bd90932e258eb122bc4fffa3364635709ad7b545b0f0e87841398fb913c149faf73f3487c190aba32c4fda97a7a89211666997f786522816cbc3b7d03.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 group-title="News & Others" tvg-logo=" ",CNA News
+https://go.skym3u.dev/live/aac2/43fa387d89eb81a4a445434a641ef6c90eafb5f1f49e6f4ff457c55b8108034d7a7277bd8e54a5666bec800b0b84e7d5f38ed77f7ba06d6e44889d008a0e624b31f2925a05a83659cf054284a38ca099a68e5d43f9674e83e4f7d09e579c4e99634bd2e720aaeebed1e2e6677e8381.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 group-title="News & Others" tvg-logo=" ",CNBC TV
+https://go.skym3u.dev/live/aac2/b6afeba8785c09e8fa8092f27f89f97addd3299d90a1c13c810ba37227c7f48192175d1366165f9645de247ea7b7aa7eb3eeb43558764c23000a106a5adeaecdea2aba39c3c2.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 group-title="News & Others" tvg-logo=" ", Iran News
+https://go.skym3u.dev/live/aac2/b5a7bb198968882eef70b63f8765845bdc6a46a4906086daaa38936e4ab187293a1ff918e5b73baaa212e22cb7964c83e4913254ba452ae5e8ba85ee601d62141b0de1df3362ed6d5416b1ab147a098e65eea10a98ea75b57b0af534f56ce81d7324.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 group-title="News & Others" tvg-logo=" ", DW News HD
+https://go.skym3u.dev/live/aac2/c0723b51e5fed8c37f80d04bea88c82e4604f8b193a5d2a0f170cb50444c49a7b758701e58142fc66ce8018825dd640d02acc518a9b223eec41985d5330319e513b2f3736d523501748f2fa59f463040891dccdbda401f1a4a5496bc523113d1ba973beb7cbd491a.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 group-title="News & Others" tvg-logo=" ", CNN HD
+https://go.skym3u.dev/live/aac2/97ae15829eee88b313eb18214ae0d14e153a04e65e8857ed69ff30f4908c4140b2849fb80c0c57218f4f8fe5814e3185332881a704605ce5696457b00b1852aa362e5060f23251f233e180229ef53d8954027758b7db3ad3f3e3100506b49dda5f6cc7d19ed251c43b16fd51bb550ae8dadcca1b9f61cb5d60176734aea7f40d7a4f8581eb4ca35292c09d26367bb214fd.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 group-title="News & Others" tvg-logo=" ", 4K HD TV
+https://go.skym3u.dev/live/aac2/0b42f344d9500fc7481ae7bb9c70ff25f4964f168e108a0298876e591a2c688399cbfcfe925bad0d349bf1ea0850d7ebeef90fa37edfc10fcbc8a5e1284f08a83565f6e821e58484ba77ed7326aab37c174d9d0aefb6d3b44d21d11e90059b0ebcfd8e9056cb852e2689582efe3fc08221.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 group-logo="" group-title="News & Others" tvg-id="discoveryasia" tvg-logo="https://get.perfecttv.net/logo/discoveryasia.png",Discovery Asia
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=934907b134be3963a6263a453846924c:788e2835fb98568aed2f47bbdc091515
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+https://go.skym3u.dev/live/aac2/6944f5a2327459837b82947b4007fcb8de1ca4a331e76f0f77f8fbcd7f438daf01d48038a9c47127fb14176efd87613fcb8d5606030a451afd43eaa5957ce9f552310865755a27636c604b93b10d87526876b833be2f07a3fc6b48c342dac5372c02d0ab0dba76.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-id="3451" group-title="News & Others" tvg-logo="https://i.ibb.co.com/bg6LRhnj/images-1.jpg",BBC EARTH
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+#KODIPROP:inputstream.adaptive.license_key=5014941a2c42379880b5edf72304c165:f3fa0fe3cd39a52f4eefd36ff7161e89
+https://go.skym3u.dev/live/aac2/a3d3bcf3e79ec708be0c8e529dbba6ed48ee44a015c6308edc676f1255620e0fd7b0f1e872ea7baadbc8a18c27ab32d2b425e7dc7f669a3554cd0e66b028e79ee382fbb724b3ae645b30ccfa4505dbe33671a46a426c026689530253ada1c82aaefe9df1a2f18c29.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-id="3451" group-title="News & Others" tvg-logo="",Discovery HD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=12ed56d780abcfebcd23aa27e4ac5008:6784567890abcfebcd23aa27e4ac2807
+#EXTVLCOPT:http-user-agent=plaYtv/7.1.3 (Linux;Android 13) ygx/69.1 ExoPlayerLib/824.0
+https://go.skym3u.dev/live/aac2/1bd1b7492c5439aee0ac10e91cab86e300023dcc236088ce137d6b8269312bf5b965cdc89a22ec76abcb77ffc1f999fe8d8c6390051c4aaa3eff982fdf9d9fb316af77301d08bf00058d429bbe24b2aec8dc3163f9b7.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-id="3451" group-title="News & Others" tvg-logo="https://tatalogo.pages.dev/130.png",Animal Planet HD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=12ed56d780abcfebcd23aa27e4ac5010:6784567890abcfebcd23aa27e4ac2809
+#EXTVLCOPT:http-user-agent=plaYtv/7.1.3 (Linux;Android 13) ygx/69.1 ExoPlayerLib/824.0
+https://go.skym3u.dev/live/aac2/63d7a21b4409553563a2cb44830e5f1353f00531d4ca1338245b139c2ba14de81d6f43025c0d7786190dd300427296828ad671e13603fae6f39f186b38ec2226d1c650ad71affdec61f8f641efd12d02ad2bdeff1e58effb81afd150c0f98c115da8.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-id="3451" group-title="News & Others" tvg-logo="https://i.ibb.co.com/4cngfPT/images.jpg", ANIMAL PLANET
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+#KODIPROP:inputstream.adaptive.license_key=ec6f072c7125377a9bc0ae61598095f4:1d5388e0781415ebcec9914f5ad75875
+https://go.skym3u.dev/live/aac2/4fb66533133a4e709c083d3a0b19e1d89d1289e460eaa9ee29a06582ded9a275b6c363c9992ed79a674805b1918ad937a046127b86037c485c266c6c22b2fef0694c5c59f3be58063c0780fe20b6bf98fcbe03988c093a1701745a474dbbd159c090.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-id="3451" group-title="News & Others" tvg-logo="https://i.ibb.co.com/84cThSD6/images.png",Love Nature
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=cec4c3c055a7f7e496cbe3abe06ae7c3:6b96bdc30b53ae19d40b4e17c66e5afd
+https://go.skym3u.dev/live/aac2/2afd0eaeb70f00dd5a54b60179fdb88bb9fcecacead9561c32b63a0048ba6744d14ce5b7d5a42ba45ed324e2b689fe98e1c1709861861c3731fb43640b9dc703353e415db73feba5b1ab72b993eecfff8ea7a770a3ca0cdaf67dce730af41b0b9d2d90bfcf8951a223c3bc0ecb590dd4018013e5d147487519eed5fa33b78962a4c550d0b49ab38938e713a07e427d2929bc5e205fc0489aa0fdb09fcd7d8e5048d90c0516da3b290ab6177ea0de31bcc15086f07ad7b1f8b7.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-id="" group-title="News & Others" tvg-logo="https://tatalogo.pages.dev/480.png",TLC HD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=12ed56d780abcfebcd23aa27e4ac5009:6784567890abcfebcd23aa27e4ac2808
+#EXTVLCOPT:http-user-agent=plaYtv/7.1.3 (Linux;Android 13) ygx/69.1 ExoPlayerLib/824.0
+https://go.skym3u.dev/live/aac2/c396a6a9fefc4006c8ef62cd51e75da5557d094b3921b15e743218ea0bad138cb7dc25292ca953cffbc3bde7c009030b1a1606133492d86d78d9663afb2da53fba2ff659da05cf46c33bbfe5e033d6b331023c6c2061.m3u8?s=e132&id=4kp7uu.m3u
+################################################### Live Cricket ####################################################
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/WvKB7DqV/images.png" group-title="Live Cricket", Cricbuzz Live
+https://go.skym3u.dev/live/aac2/87e47da7a10f965602ec0898f4040d93cc7667e6fa72db0898f659134093e5617e89b5690fa0a4f9c5efef691a9ce6e7bad94ba700783c94e3991d7644eee54c8ce52c9cca608cebc383867febb3161c5f5e76d22b5a325f3a0c95e40ef28f.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/G4Ph2sdk/images-1.jpg" group-title="Live Cricket", T Sports HD
+https://go.skym3u.dev/live/aac2/1884e049ffcdb5a79987ca3eeb4a3a2e498000eb69299e014308e714d81ba5b650f85b24fef177e2f80d2c384aa56d0dcf0d41ecd182d324c8351299058891e7fd97ae399bc408052a51fe8146071f6a.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/G4Ph2sdk/images-1.jpg" group-title="Live Cricket", T Sports HD
+https://go.skym3u.dev/live/aac2/c11d4d59795339820ef94fde2ea1238807866e832ef05e2bae27ff97984b4f765b1a7388222a4bc083ac5d50610ecf16e86dbba6107f20add6c3f082614efe9aa79c0acacb7daed1.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/G4Ph2sdk/images-1.jpg" group-title="Live Cricket", T Sports HD
+https://go.skym3u.dev/live/aac2/3b7150e4897f3ba6bca5b65d5d37ae579f1fc6f7f4b053fc1c2b573620a8de39a30d6ff9047022bd075739bd943d2202d9d8ea3665333208cf78d51ea0429189c470c0883b094d93071fa86b0e6d274038cd57911910151107f6f5406a7ef7.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/mVdDsYXf/images-3.jpg" group-title="Live Cricket", PTV Sports HD
+https://go.skym3u.dev/live/aac2/c08bc6f4c6da6bcc3dcb33b621e945f36e120b685c1bdfe71555e2a30e04e8e2314022f5669391c5461f48cdccc4781cee013e4672a539c1b26d.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/JWm2chfj/images-1.png" group-title="Live Cricket", Unite8-Sports-1 HD
+https://go.skym3u.dev/live/aac2/6bb6042cfabfbe5501d22ae6dfb11c63f9f47a21b6d7a528176c6cf75591de131638512fe93616b622985d1af423324e92c6792e94822a76adc44d2d02091c2dc78ba48822faef4dca065a48e0a8abd27f.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 group-title="Live Cricket" tvg-logo="https://i.ibb.co.com/8nm0gMC1/images.jpg",Willow_Sports HD
+https://go.skym3u.dev/live/aac2/c2182859598b67c7488960de1af6d5e61805f085ac0b03e23987874c2a1265e009fe57aa4f1ad282d620fd3a993444a5b9882ac0ea163f3a9b9a3dc1a7eb938b235d1ff61ff79521d935283004602adea5114b7062b2d2c04b70f4b193a39fbfd4f9c6cfc576b79807c142e4b09b1c5a840850ab6423e80c24ebb85d30b76e8a3252c64e91699c72db91.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/JFrTFXqF/images-4.jpg" group-title="Live Cricket", Star Sports Select 1 HD
+https://go.skym3u.dev/live/aac2/01276fb35375390bf63e6fad1ce604f8caeff34ae2526f1c3a86bd2514d89b6e0f41e5626f5cec267e0b8ff8bd71ba547036e56c3b5abc439b0b1b1109bf0fe868b32daef3c98212ba3a70482872ab31259f3afd8490e941.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/W4S1BYtq/Ten-Cricket.png" group-title="Live Cricket", Ten Cricket HD
+https://go.skym3u.dev/live/aac2/92c6ce9f2715ab9a7440d30bd3b34ccd5f57acbe676884400a6a93a94cfca7b1aa92af2e95caad3fa73b4f93dcd3fd067133b80a378bca3abe5189da953b1e28c8ed2bb2bd8ce7704726c912111b3fa1.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/RkWbSbXZ/images-1.jpg" group-title="Live Cricket", Sony Sports Ten 5 HD
+https://go.skym3u.dev/live/aac2/37ade8db385ba28c01f9264b42bc5e61e39bf52c4cff09bea45b7427b8ecd262fef03af62c5aad40b2828f3d01d7d92ea8c7b525f8bdd7acabb3d75489906b7696a740cffaee0e9510f53e77a6a5ed100ce3a67a6c66a0f19a974859.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/RkWbSbXZ/images-1.jpg" group-title="Live Cricket", Sony Sports Ten 2 HD
+https://go.skym3u.dev/live/aac2/1116e85fd41c51f06bc0ca90a526bb147f106f3fc30c2ed1a56a74b1140682ce00af168803411c3ce7baa86b31a24edb150cacc9290a6a283113a007066da77717b7e6e891e7c87101770eb28a8f30576fe23683a289979d89bf975f.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/RkWbSbXZ/images-1.jpg" group-title="Live Cricket", Sony Sports Ten 1 HD
+https://go.skym3u.dev/live/aac2/e60ae6ab35d4bfa9d632a1189e1ff8aa62dee9413d6e6e74cbf2737accdfdedac188ea73912ad2d3b6016ba867393b89b45e5d808c9cdad718c3b230873689c4c09f14347eb79970b0a568bbaa5b6451aefa0879cc613abe7867b0c8.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 group-title="Live Cricket" tvg-logo="https://i.ibb.co.com/rWBZhhy/images.png", Tapmad
+https://go.skym3u.dev/live/aac2/f0e49473bcdda6daafeef181e4c83a5f34b4b48c68b457b03874a7726ab9769449872fd81585015abb1880549e037f7b3a2ca9df6f68ebde666013797de521b1f52cc2e47550cb42b6b6de9d9cc1f2a0d7dcbc2363a43310d949d3b3cb73057f087076f728ce0703b610a7.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 group-title="Live Cricket" tvg-logo="https://i.ibb.co.com/rWBZhhy/images.png", Tapmad
+https://go.skym3u.dev/live/aac2/d54fb187b31c0f02a0fcb9ebd333ecc5bcad108ff43aed08498dcd159540c1974ba8f638eb83e3b9034b17a166fea7782af478de12e52e9a94236651a602d4c0cc6a06d629153eccb5472e6f3bcc87609718313d0bd805e62f2332130f5a2e7e98fc8d9b8a7ab600e7fa04b8ea9ec9d9134cc278090e838170a2dacdd8cee6c9741340c599.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 group-title="Live Cricket" tvg-logo="https://i.ibb.co.com/rWBZhhy/images.png", Tapmad Women Big Bash 2026/27
+https://go.skym3u.dev/live/aac2/bccc5c162258ae022250617f44a919f405d32ffc54fb1f1f8c88e2006da850163244b25ecf1d7a9bf642f37c0868dacf131c4244d0a154c07c6473c438927bd99c6a3f4f7dd1d57f49b93c7cfaa7825f1e65e0e77d3abb64586f33092f29f3ea5df0dd193720d29d040308ebba9365969612a83a0daf3745fdeb2b5b2130fbe32c6622.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 group-title="Live Cricket" tvg-logo="https://i.ibb.co.com/rWBZhhy/images.png", Tapmad
+https://go.skym3u.dev/live/aac2/6310ece92b07b47c482e4258a1f97b7949e7da79026f74901edf3671d0e7dd58d169ede7f78dc857f1551821c18d565a3a433507d756174ea84be2ea2087c1a7be848f23302feea4c4d1eeed1467cffefcfda143158e884fe86142d9694e1d57ffa2423b17437c4c8f78c8.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/23MR9Jqj/images.png" group-title="Live Cricket",  WILLOW
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=f0bce3c51ad31363f1da724db1735f6d:eaf88e8f6db5f7de84ef388339fcbf30
+https://go.skym3u.dev/live/aac2/5d98d34de62f262333498080bdc47556900423c4277dfa8b05d4a649e4b7d5d32ff930f2b9444474418c305a59dbb5b1dce20eba10d0420c4cba4637ed44c705d5adb8211785c13f8af257aee145e05224ebf0502b9bf57504875e67938ed25826cd738a5e1f282fb03bfeff9299f296968019c47d126c1e12193d4315fbcdad52bf11f729deba8a3123f9b3269c3b57e9abc2f8c16e.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/23MR9Jqj/images.png" group-title="Live Cricket",  WILLOW FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=f0bce3c51ad31363f1da724db1735f6d:eaf88e8f6db5f7de84ef388339fcbf30
+https://go.skym3u.dev/live/aac2/97643bdbc43fb6f0a569a4938a3d37f233d2d8704fce3ec92f57d947daeefb9cdc9b4ffd61ddf056df78dadcd59f9769dc4035d36e80656c1dfc14159cba8fe9936f50b6bf5f91dc9eb88cb4958981249ff21f12df680ab0f80a762daaf9b70e6190329e7380a523a2720d45753cc0cec6660c82fd243416f4db9f83be3f5581bdb731fc2021a327863493545bf748ea2c96ea47604521b0172fb3f2ef685d77011c1bb853f1d182911f25f73f0a948eb6cb4130.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/ynrFFrS5/PS-1-images.png" group-title="Live Cricket", PREMIER 1 SPORTS FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
+https://go.skym3u.dev/live/aac2/b2faccdad00a71cea2490dc44a00a0075498e93d6b3af0cadba1b7d8741a9c2d933576e0d824cc57448851385320ede59003733c2fed7e427841ffd74eec95f6adbff025fdc67d41777d6883b69b162f700964380d85b64ee2bf9949c9a97894e2fb29f86b70f78e44958a5d8ab4ec38513ebb8fbf1c1c8f6ef78784734be514b130cfd42c922a81ae32ae2813795beb325e9474c402.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/7tdh5G5C/PS-2-Images.png" group-title="Live Cricket", PREMIER 2 SPORTS FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19
+https://go.skym3u.dev/live/aac2/d9428ee10ee305b0c2545e711271121c65a1ce9e86644a6d369df68c98b1d924ec4b092754d99822ef3a40fe94a15fd491bd56bda72df725a34e76ae0eca5013d4759b79729eca6b9d8d323742ad22d9b05478cedd333b29192349f2b790f8daa0166d6a5eac924d5a6983e41a6bfc0ef26c076b4c9f4d5d5ebee1abc0c14ad1c6999e0df5d0929cd630f91eeba69dfa7f219fb731cb.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/7tdh5G5C/PS-2-Images.png" group-title="Live Cricket",  PREMIERE 2 SPORTS FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19
+https://go.skym3u.dev/live/aac2/ff758ff4ad7da97d9322bc9b2decf247ff8952892cfa23bbb636baa9d9fd4f706183d9dea982af3aa9bdfcb903bc9afba6c1c9b1776ea28a1fc23cef836440bef649a7820a273bdfe968485e51c8c37e01aa0fa5f0c2a537ad8afe42a0202c42d173018a32bca34119e074c603c88eeaad25fec01045f773e573b90df8902a2699d7f75a6f3a3f5d1a901bfb090a347c74a62606dd41.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/4Z1RSwPq/images.jpg" group-title="Live Cricket", STARZPLAY FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0ae4f162eec3e6f2b580a5bf0f4a64d4:03483335db81cba5bbcf51b6d31196d9
+https://go.skym3u.dev/live/aac2/b302618985b67da96e43a1241cb05ae24ea71722d2b7736cdf5e71abd0cc07d303653346a4dc9edd78bbe214e0f91bb1659604245f0166b78ffb3808348340107012efc6c8d83b5ff307b0f996d52568e1f1274fef35f6aa7e4569c6d8ad376d15618a687e5382fff9a0450ef7a5b3df452d67.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/4Z1RSwPq/images.jpg" group-title="Live Cricket", Starzplay Cricket 2
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=0ae4f162eec3e6f2b580a5bf0f4a64d4:03483335db81cba5bbcf51b6d31196d9
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+https://go.skym3u.dev/live/aac2/9fba687c0234385ed58e3d5ba87a38a904c9d50a4c0399d0b66a5926c285b9b2fafe7c0795202bdba7f1b24be5215bc89868d691fbf3cfe4e8c172e40b7fcd7b2c01188a99036c9086e123f56e1e11c11c1123ab6f201ab73cb08df23f835d7e979ae21159b676fdf6d8e7b13ceae815063bcc.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/27F7kMM5/images-1.jpg" group-title="Live Cricket", WILLOW CRICBUZZ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247
+https://go.skym3u.dev/live/aac2/bcd77f1e031d3dd305a1bc89ae4eace35510388f61e2642637c7ca5e19886a505b09d7f9e2552aa96958c0237edd813925ee203a551deef2d1cd4c3753e911fe767f20763fe997cb4254b25b32b25df5b1fa6a1844bc46a5206c2ef795b75a0d5aedac25d7ba777deface2fc46661ce17269d440e1b56ac523a04439a5a0145f9a1ecac168de6321abbf0a6bee719835eecb44322e0e.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/G4Kv14Wc/TNT-Sports.png" group-title="Live Cricket", TNT 1 UK SPORTS FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
+https://go.skym3u.dev/live/aac2/8aa30a984abd65743141fde3efe1c4404d484eb9e91a58e4f7c51e3ad0047100bc6aaf7b5e439747c2fec13da8116cf47aa32d34dd34c8cdd7784c3d5c34f5a0227a5fbc62605c959af57bc45e42c267cd5b7db2907c0034a0ad2bc06a69f1998270916ad704c00f8e81a87de373a686bb5239a38ba396acd391c173ba191a8c933c3d5270c7f9cf8820a5515e1b49ad55405e83b745.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/G4Kv14Wc/TNT-Sports.png" group-title="Live Cricket",TNT 2 UK SPORTS FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b
+https://go.skym3u.dev/live/aac2/4b642d0be7f4757df152d872bbac81faad1a988c207ac23166fdb321340f1394a384e9567df1ad253687b9be1b8c06cee543d0c4637523b4e5897cc76925e460a8a8675cbd84e12ca45002aae20c80c86da7059fada4e31dbcc1d7ecd52e96bada261ff1ed7fec2b1733e3919f05ecf35f5e7d8d22d628a6ecc9ccc96106020a277364143219dba17cf463745df25841ce5c2acdafeb.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/G4Kv14Wc/TNT-Sports.png" group-title="Live Cricket",TNT 3 SPORTS FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca
+https://go.skym3u.dev/live/aac2/ec98b6ae6e0f15122d4b67b4d3aca5c50022e0eb2bc9efea9a21585a27a124ab957719ef19309da140c84cd8899a4c24debd6c53caabe8c3d884a17b694b665d6bd352973ae8b6766ab5709f4bcb9dff8a60b0cbe289350443906da213f7a87ab861891dd90ac9e618a75dfb174b3a5170b3f6310a2c23632b68d62054a8b5f8e5982593a1d3a76361472f772d85559dad8b03374494.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/G4Kv14Wc/TNT-Sports.png" group-title="Live Cricket", TNT 4 SPORTS FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408
+https://go.skym3u.dev/live/aac2/0c2a808975cc7a9781531d2819dc80d0e4224ccd1b53b80d625e9746ff22505b5a6f4d5e281f4af44c394a459664e2fff906d3745b76bdb725a7eec2b5d3aadcc6262958a98d316bac07e9655280095f82efa94099e2a752e8e03184fa9ca577672e355e1614fd5e16933965c5344d28df4653355c56d8bece9b047df58fd3ac60f25336fc3888545e97c5e2c171d4af2d8f64b9590e.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/1YYYcJvn/Eurosport-Logo.png" group-title="Live Cricket", EUROSPORT FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814
+https://go.skym3u.dev/live/aac2/4a0fcc14b8e137270af387c187ee360f96990b6dd5c8eab1638b95d8267c4e7ab2bd35d79dc6c6631090abbe798a7e6b998a52824cd590f63f2dc5be538f079ed14bf20e615ee0c388c8ba0230c3cdc743f888cf40b7.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/1YYYcJvn/Eurosport-Logo.png" group-title="Live Cricket", EURO SPORTS - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814
+https://go.skym3u.dev/live/aac2/3f6def9360da00d9e9203c4a96d417cf08033dd337f8514139f5d4077d8bf6f744637171cabd2090cd5ed82c1e5bca3241385e8980eade2580258b1afd61f0740be04c8fe3b0ab501999cbc05aed568f858368150fe5.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/1YYYcJvn/Eurosport-Logo.png" group-title="Live Cricket", EUROSPORT EN
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=9ada9d51e521ee51230960ef875b6f42:a8d895925ccabb044a2c9fa636a764f3
+https://go.skym3u.dev/live/aac2/b70c79fc405f8276cdab7fadf2b9d67928c7b577d3c093415ce77f33bc651f3a3576d255e4c4155e7fc206b398293b64cbd0f7c9c72e320461ecafbe92d9e3bba94668dd01298450769dd6b6442365edf53de2d840ba2a23b8ef377f83d29c463ce517efd83999c8063c8e92c7a6f24eea40a00042fb5d1d3233ee63794d9efea663aa401e44ca6fa0949df3f51c7fbf96d30f6ef5a4.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/1YYYcJvn/Eurosport-Logo.png" group-title="Live Cricket", EUROSPORT CZ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
+https://go.skym3u.dev/live/aac2/faa26d8a909fcf13713007818fdb45ac3436f68d507ff53fd9ae1a9f588c618b52d446e222da6c1668d2152ffe38246db966d15d2b8e1c096cc0f96d2ac54cd7c960950a991be53871fccbae7a395f4b9699ad80208923fd86b00b91b8.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/N640mX0k/unnamed.png" group-title="Live Cricket", FANCODE SD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=5318e462b9e0677487cb87837f0bbdb1:4fa0fb973b95738306005f2e8591bf8e
+https://go.skym3u.dev/live/aac2/1d97bf68c36e66383d9c93c7804f49ae07220a73e7ecd66ff1118d6d9fe01e2403fa02f9e2f4065c2c54aeb39d404b07cf7b0e14ef5338bf50c6135a423e081c4f02988b70c41706152aa534d8f41af1e50515571341f589ab9a1531c6327ffe4158290a1f586e0380e523dd43654aecf7cd73f0ce85b97d8ad14aed2b6ac35b3e3b55b1df12fcd1e6872813f4d85dd41e69bc6cd1ca0701daa5798b.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/N640mX0k/unnamed.png" group-title="Live Cricket", FANCODE FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=1994b1df7dfd2e8a8d7b9bf3fb900285:22a1444b3da18e139191665b3d652835
+https://go.skym3u.dev/live/aac2/210623161e472627e09cd2039ebf7fc13f9ef2354dc581bc5cb2a0077b0c0276a654a1973cd3ee25bb9249849b5d0388cef60baa49eb89c7fe91055d71bc759ef12f9f300fa68fdaddc6c22bada282eaddeaff8d5fef44a123ebcf55ee955c06f57894b9f4987082d785352ebe8498a2bd9131eacd78fe8d7d37738bfc767b257be95e59b40bc7419a189e6205835982102d35e63b94.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/N640mX0k/unnamed.png" group-title="Live Cricket", FANCODE FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=82dfca238e8c4b430a3269db71965db9:a00b28caf4ac628e77a553d440c0ddca
+https://go.skym3u.dev/live/aac2/12c2bdc49cad6a3953aa65053a4922d199134b03b1492831ef404c48b0336938a6407f60c148d15b7ed83984af27754f7af1f102293a23bafcfbc64c5280e982c7ed191996e2e453b4f8bebb74f65715af205a00dbdfe76d7d898f5f847067eb3c7fc23776ad880d4458b3b8b3d5a25cc971d29073ce356eb6fc51c6c1d5c1cbe1c5d52f2a2cb8f41fb9f8fc981180cb73547477a498.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/8nm0gMC1/images.jpg" group-title="Live Cricket", WILLOW SPORTS FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247
+https://go.skym3u.dev/live/aac2/f4b70595be284ee2ad26597cd0d17eb7241d261e2e1a03bd58da1d3015cd8f8aeb8462d8d027191f5be4cf642994e9ee8e1c244d0dfe6bc69bb20fa05906a7892782440a6568dc1eab01d7b2d0d82de968625a50a457661a8e4a122a9ca80082e44f0774ea074bb6f0543f53529338951f67c53dbe9c4167a13ae89caa15fc149383ef13f3fde144a01a8232b21140999bd6674bdc23.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/23MR9Jqj/images.png" group-title="Live Cricket",  WILLOW CRICBUZZ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247
+https://go.skym3u.dev/live/aac2/d56da5a987541a3c93366ba8831573c42f2928200d6b1fcb8c1d6ce2acc114e34a3cca2c27cb589ff50075fb9de9818381a3b8c7c40aa113d4992d3a9ee104fa58b4e13afd569be0831fa4bc04a3465fae3b0a0f97e7c3210e1fda6473c770c71e77ea392ad6b94074d2df33f5eac7accf50a5cf1e90e01b0cebf001a50dcec39f89a12699eba8e9c2f41cf2167518520142720f10f9.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/23MR9Jqj/images.png" group-title="Live Cricket", NPL Vs NPL - NPL LIVE FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=b4d7fc89103597185058cc4c81a1800d:17062472ba2a3f1db709d3bb7761c936
+https://go.skym3u.dev/live/aac2/8b8a7e675aab107d91b6954f69c743d8884076fcf488d7b75e96fbd32a3945a3f0ba27003fd155a5b10da31f409c6831a64a3fa7e53931b2e2733b62a5333b55f7b5adaffedc8b5caba20e42eb482a41ae46aeefa9e2a083.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/23MR9Jqj/images.png" group-title="Live Cricket",  UNBEATEN FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=5d6c647cd1b56550bd34349b68ec8c82:09f952780ba5b30bc222439aaa3ac09b
+https://go.skym3u.dev/live/aac2/efe5adcbd0681f5f9d9e964eec559d7c4654ff941f01c1e76ef611a1c73c5c55a309c8bcc3f4207d1ad0859f4fb152fafade81726da846716a1e7e1989c88cdd3959e93e7813e45ab80a72e77bf1aba1d559ac29c774360422a60c574d77a69b3a1f9cda16a922e5aaeeef2c7150b6d3098b992a65d0d8c22237d2b47ccaccae530f25be89d9e2c9fae6abd56a845f27c28cb5671e48.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/23MR9Jqj/images.png" group-title="Live Cricket",  SandBrix HD
+https://go.skym3u.dev/live/aac2/34ea0b862ad3be58256a9d5e5ebf9fae63e5aba61633203c837ba31b28cdf7f030be6c2dfffc1f0caa03d56d68264fecb0687e5290161ca85bb2803b8ab7a367168d1dc9eb92480fad02d8f214c0ef68544b6194ca6fb1a103443b9d39b6034b39537acde6649793cda77725f4590a16.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 group-title="Live Cricket" tvg-logo="https://i.ibb.co.com/23MR9Jqj/images.png",Sky Sport Cricket
+https://go.skym3u.dev/live/aac2/0ab175c760753491231145055adeecf9dd246ded4df8cd95daf410ac5277c9b8548e231edb8cb124f0c1a778adc943033beed0517b372f3b779ba26b5558ef322a5fbeb52abc03c57a3492dfaa5646952a230a9fef748e00f4610564a5d902fe9c0d22c69e4307392e3602768ed6a71dc238e11d4ee2fcdd1cfd6e819198dcf58b0e0af401f0c75954f8425e00eff3c4168c5dc8930b41006d89cf685a5e6349a38a2c2f4cee9c703ce493bc57.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 group-title="Live Cricket" tvg-logo="https://i.ibb.co.com/23MR9Jqj/images.png",Ten Sports
+https://go.skym3u.dev/live/aac2/cd1ddc9d3f0f525d35f32b49133329e97a9c987d6f73180bf116da694cc176362bea5ec56035250a4c6a3efc188a1f56fe9251849f1ba1cc5f7bf4fd43e234085a059c6ef3e1f94d1e005dcd489e4a6625fee5.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 group-title="Live Cricket" tvg-logo="https://i.ibb.co.com/23MR9Jqj/images.png", Ten Sports
+https://go.skym3u.dev/live/aac2/d288cdf813e4fd6b101a72f6b08d39cc4739b09b4216377fbf17eeb4ec90249906ab7f668338208739917b62863daf5d0705ca93b61ba165189226c178ff838e7e22ab58e6244632365a42d02adf.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 group-title="Live Cricket" tvg-logo="https://i.ibb.co.com/23MR9Jqj/images.png", A Sports
+https://go.skym3u.dev/live/aac2/511619ea825ed5559332e6910789614ea6851c699643f20f49eef38e87d3caeddedfe139190fbe3380925e4d220ef490cdd4b994ddfc946ca7decad6d20913d1459fdcf23ec838df5e5efee4b16c.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 group-title="Live Cricket" tvg-logo="https://i.ibb.co.com/23MR9Jqj/images.png", A Sports
+https://go.skym3u.dev/live/aac2/2e6a41601bfab8a39cf5ae06384b339fbe1a31863553d8fba87809358d6f7d5fd9d9e9d91c20de9ca96721c4cc2a653d1a55ccc2f534077a166fa316ecf8eaa4f299917e2817c584020d597a66f5d4da133624f1405e.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 group-title="Live Cricket" tvg-logo="https://i.ibb.co.com/23MR9Jqj/images.png", A Sports
+https://go.skym3u.dev/live/aac2/c98596af8adafc22ac110e6378f6422c6613f3366dea0684b9db97228a7f6ad52df9649a0bfbb8046d49cc1d3bc29deda29113f1a5ba5767897b51dd55451f3c3f289c11130c7213414d604c.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 group-title="Live Cricket" tvg-logo="https://i.ibb.co.com/23MR9Jqj/images.png", T Sports HD
+https://go.skym3u.dev/live/aac2/eb3f885d26c96a1c842812983f6a6cc9782be4bb091129ca3406e4a61306f9adcfc772424573cb72e50e158cc05f2a22f13912add7834520fbeb1bf6570cd99bda92f4810856024a4ced1a3cdb762844.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 group-title="Live Cricket" tvg-logo="https://i.ibb.co.com/23MR9Jqj/images.png", PTV Sports HD
+https://go.skym3u.dev/live/aac2/38b86704d01a266101a90ecabb1ad5f4462e656637d9b10d2e0e3ac6998b342302783b18a4fe59a16a305eddf66fc6b12f9b49e63a5b710bffd3f1b0e7294def0605a44612cee6c5483fe04a485e.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 group-title="Live Cricket" tvg-logo="https://i.ibb.co.com/23MR9Jqj/images.png", Ten Cricket
+https://go.skym3u.dev/live/aac2/d5b30fbd302ef413b4fc2e197cd8d4ce125179cc0418b2a22f4d5513cd7bf53b1e72931796be019d0b586c189755af95bdd9eca74db75cb12425edddacba11fbca23df26dab042be6808c1acc3ac5f0f9ff71b994f7fc0abb8c728980020.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 group-title="Live Cricket" tvg-logo="https://i.ibb.co.com/23MR9Jqj/images.png",Star Sports 2
+https://go.skym3u.dev/live/aac2/0d83e21fa3641df6a544fbdc2cb58d22baf7091506a7f48fd2687cd6dbec71bda48f33298ff8cb6ca97133010a9222b9ef781a0904e81d2bafee8ee87bfc85ca635fdd8962f5795b1088dc.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 group-title="Live Cricket" tvg-logo="https://i.ibb.co.com/23MR9Jqj/images.png",Siyatha tv
+https://go.skym3u.dev/live/aac2/272addda93b8cc3127529e8f58b71aa6ce93d547334c0a453d95a78aff342c4862d3f054eff0e5e5737fedb3442ea51e400e3ec2d71e2a9e7865a48e1300033babb9002bb6ae9fc5f5ce208cb2b6c426a5f64471.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 group-title="Live Cricket" tvg-logo="https://i.ibb.co.com/23MR9Jqj/images.png",Bein Sports 1
+https://go.skym3u.dev/live/aac2/1ad36481d1e14cbefaa6711414469304b13a6ca16f83912b7aa36d4e8f5859f91b821553f94e8ffafdf978b665b995b8fcbc1b2ecb0a16b9594d9ea896a4d26f3c4e7c936555f9be.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 group-title="Live Cricket" tvg-logo="https://i.ibb.co.com/23MR9Jqj/images.png",DD SPORTS
+https://go.skym3u.dev/live/aac2/e27ba3463fe277f3624c1da32a6f3cf8d18646aa814048dfde61ba9a73841c4a3a470d58b2098470ca443f3a8cce65589b9b4ab3024c0ef333b2127e2ddcc9c9379dfaa76eee4bf058cfa1ee4f08b4142033758801b0de97d88f00f15ecc89d16a8ceb8886c333de031fb1f15bcd843614d913c6abfc.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 group-title="Live Cricket" tvg-logo="https://i.ibb.co.com/23MR9Jqj/images.png",Redbull TV
+https://go.skym3u.dev/live/aac2/41a173fa8c7ef5cffb385b85f8a103ecac14d5886a58ee84ae4df92080f21f03b3157fa295aa34cb6cb6db06d66c46730822b57a88b3a2c73a5600af3a56d869c209c973ef9988c25f6abd371cf3583cd00fc8f26c7768fa45fe243327e6cea5cc22ddda.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 group-title="Live Cricket" tvg-logo="https://i.ibb.co.com/23MR9Jqj/images.png",Motor Vision
+https://go.skym3u.dev/live/aac2/665ff147f5c19d0bd4c405a9db084fbe02c70fe70b879504eaf5da79d643820a876396f2aee834a7fd813376077cb933b6268df5d95220d1b2d4c15358ce9c52db67ebee8ba310c093d6d3fc939d91.m3u8?s=e132&id=4kp7uu.m3u
+############################################################################## Live Events ########################################################################
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/7J4VRYTr/download.png" group-title="Football Live Events", TSN SPORTS
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8
+https://go.skym3u.dev/live/aac2/eb838e8f9086d6dfc3ceb05be7fdc1b9e1c0d766fb7a8f39e42692c8b006abc062b4518854189f61a456a292529ea37ff663d6eecc75ac510218fb2d0e4ead33bcdb7730b4ed39d4f79796f0622688c4f8ff14ad2c545fe47a41aa5ac38f8646750f3dd671ffc342e8251d7ef857e5dcda6fec3450bb4bd0d7c2e9144da7e1eb03a1eca631e4dc8a40d0b59d33465b03e83d46144a07.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/mr7qQ6Pp/images-4.png" group-title="Football Live Events", MBC Sports
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=50a7f3afc00a40b38face4db639d0e4c:ad7000691326064706281a700b7d6714
+https://go.skym3u.dev/live/aac2/d44b48bebcd9341687440e9e7b4ea17fbf7de45b482f0bab5fbfba52f5aec6bcc87cd652dac67c75f449a5b60a86a41cdb746ad18805c3bd8a14a4c69f6dfdfe9f2c8f559a435748ee3ecd89c3f64f57136a0b1413e4347b11960bafe3bb682a7a95e21621f1936565d7092fe53535291d649b0889b5b201c3.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/mr7qQ6Pp/images-4.png" group-title="Football Live Events", MBC Sports
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=50a7f3afc00a40b38face4db639d0e4c:ad7000691326064706281a700b7d6714
+https://go.skym3u.dev/live/aac2/81bd156aeefbeaacde3d852661461c1a2c9d06ec4563618ce40214c9e63743533978d98f562adab20de1b1e6bd39a2e85d9045260d4863bc0ab7c50c4d9700d436b0eac8a7626a60b84b9ca939a4730e0427677ab7d8ea0e472d19e623ff4ad3c1e9174264c8f82bccf11ab1b2d620b240af6980bfac247df0.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/s9kXW4nw/images.png" group-title="Football Live Events", Primera SPORTS AQ 🇧🇷
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=56b79c1782b30e6b6fc973b0e8fd4104:fa38aaa865a57eda7c77444697ba8ed3
+https://go.skym3u.dev/live/aac2/194c60889a430ebb5644a97d44353644e63463aa8a66c08391b531e61daa5c77fac7356aa4b5db47c740b4e15c033aca4a02409df7868f11a06d5fe314074beaf0446437f21430a1225bd2e3fe00a096ebff0909569ed4f8b63809cf61d57090fc2fb2a05d1eabcb3494bb7907c438c874363475fad6773e4f7bb9c942a9b0ff6746eb059e443d58261c8c872e0b452c5d40b77c5af1.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/s9kXW4nw/images.png" group-title="Football Live Events", LIVE Only
+https://go.skym3u.dev/live/aac2/104b720adc95056b9485b041e80e8d7aa639d24de90d65563e702bd24906dedf64f3f801a31154d369c00e210e1f417f3183253eba8c4bc4e3f69cbd1378083e56f84ae4d84884c8ffbe3d0fb02402087d5b7bb4e4d277b4f4.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/0VVhqMQx/images-1.jpg" group-title="Football Live Events", Sports Digital 1+ HD
+https://go.skym3u.dev/live/aac2/61f501605aea738a2392fefd49ee307bc4116fda3c3e23216b42ee23e84571164fe0774aef03f32bf986fb39917c9a0ca9d1ab0b48db799103c18b05cdf19f44912b196c8d34e0793c108cd9357acff9838254829585c8ca9276a1f70e35d3a9435eee08bb60b617af517848f275e8c5dcd4.m3u8?s=e132&id=4kp7uu.m3u
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
+https://go.skym3u.dev/live/aac2/f039b870b486dd4096fb8fa5895d68992236cadee7ae856de1f4b159b584dac17fd5786fbf0822387720962d811727f37e5845995b77018ed807ef1fb60bd8273e12c2d2e9483480c0c17cbd5fe2dfe983e8710a824a3639b61bad615854244160feeed1e53ea91e8d76fd97bf9f090330ee6bfa0fa4fe0d5a0749e2e3914fb2537038331b9ff1ac2b35cf85529eb9497398027e.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/s9kXW4nw/images.png" group-title="Football Live Events", SPORTV BR - AQ 🇵🇹
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=3de028eafb3b2caffec03be1c1c818b3:8fbdd8a9ae6748696bb13e547bb093fc
+https://go.skym3u.dev/live/aac2/be4be349f95edc623df1647ad9467c4952846d2e1097055b8f34eab2d0a29224c4ecaa09a1cae5eda1ed474916b9b746ff87c397bdc1e065f139cb4d020930b86e96365856d37696d054f98274f07b34165b6932178c5e040536aa3231d3938fd15675d4c295353656bea87ed9e2acc464df70a9e17ed1fc9bdf35b7d5fec3a92765294c11973de9d9d12a58e4956a7501220321f008.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/s9kXW4nw/images.png" group-title="Football Live Events", TNT SPORTS AQ🇺🇲
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b
+https://go.skym3u.dev/live/aac2/b53ba0e437d4274adf702d481b2aaa491b880582cff44162cfb7292db24eaa8cf46a9bdf19b61150a36f51088632118ddd75fac9da67609f9acb02e2fae79696ce366f63f831fd510d0adf99a919ebd9499ad9419dcce7ac8d13df35b2bfbadcf0b61f48d9f061e087ad2433280e6564f5bf2ebff32add9a8cb6c7c5adfb2cb42581137ee51ad4227fab96015bf26d4c85962b3ac986.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/Swb2Lvzw/images.png" group-title="Football Live Events", CBS SPORTS AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861
+https://go.skym3u.dev/live/aac2/70ce5cc5d53f12975dbeb097429ccd968bc8004e179c6299dd4d825ecfd546ec5787fdd319529f2b7de7845d11c2effcae8588aaf0914cf01cf09907f6eb6f2dad61ad94e826c82b6d4daa3ec53078e5d0ec2e7040b47dd7678e93c01b0b6c2ea700a4fa72ce954aa329d316b057867b911c12aa70f2e6a2ef903176e15d1ee1f94ed1c2074e7f9b433daf6beca58f97e53e78d5ec31.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/LdHtrDBH/images.jpg" group-title="Football Live Events",  DAZN SPORTS
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=c977d5dc5dd558690680f51ed66d948d:b8f0d19112c33479b9cfc6382beba457
+https://go.skym3u.dev/live/aac2/1e352ec5bed505a1a3f4544c7d43e497d3e8fd079c062731664fefbf5185ac5ac94b3ac7d053d9df68fc8f92a4c852f9ec71949ddc20e3cb3ea216bc0e2f583ff1fec59aadf68dbbe1671c32cd0bbebf5e20cc941e43e459f2f98abfb883cb1adde66944b7f31d6e26a787f07fda7dbd269e0b67a3c748c6e8bbd5c9fd8f861e3804a7a48f87e37462c9f8ee98e57e3893e67d1d3353.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/s9kXW4nw/images.png" group-title="Football Live Events",  TSN4 SPORTS FHD 🇨🇦
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7
+https://go.skym3u.dev/live/aac2/2dee404026416819296745f4a8ab625ccb45ef123904881d573e87e802f81a08daaf27106172ff2114f3b38f17db8ed17de628a2206ddaba8b5060b6e423bfd1c1429ed6307af889b43c038009dc06be81f9a04128b8505fed72adaee6e7d6d28debb075d36cbe37e10c57cddfbeb00e255c1b2bf36ede2983f0e394d95e4c2b39f9d14097d71f458bdbc60401ed86ce3cbbf990276e.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/qYrPSRfp/images-2.jpg" group-title="Football Live Events",SKY SPORT PL - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f
+https://go.skym3u.dev/live/aac2/3cec34ca07364f6944bf31d055cec0010e9b9ac47f61352f153540faed3b594828dc75967768e4004ad7e7aa77233d0c36144a40179ede7c47c8537c833cbe76c7ed486871712b22f90e5747397b113c53e05ec857285d586c3951ef546edf3d598724c6bf6f7294e60e12714908adc0d0d17ae58d29b4d7105681d8570ca44ff08c4eeb686698a9be0ddbe2a50d8c05ee5b10612279.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/qYrPSRfp/images-2.jpg" group-title="Football Live Events", SKY TOP EVENT
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901
+https://go.skym3u.dev/live/aac2/f510ce2babb849b42fe78e0f7ccf63b9da23a71287f26afa67a1dafa5464485b538c35fc1fc6839b7f290e6c2d4c5ccdce6fefa3c78cbc5955cdf7e000ccc7170f479638c04d28ded6b345363e8e3d49b4faa8caaff330db958c78024c937b911b712cf0267db639704dfb03a9b7c49602014eeae16bd4456d533ab83bc3902666cf7848f55c01b1809276598dc4ea6f24fd14b27d44.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/qYrPSRfp/images-2.jpg" group-title="Football Live Events", SKY SPORT DE FHD 🇩🇪
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f
+https://go.skym3u.dev/live/aac2/088ae9fa23e778bcbd6c5da5fb25bb36143a5e2818380341c71b1f841fa66e0b84bd4f558829cc0c60dfa84fbcc606bf815666afbabcda2869c850cca83172a5f07250fda83229f57c21976f2a2731966edd45cfc8b201495800f87ec365dfb0ad54f1dfe0253313fd14c04ddb8001258ec05c4aefb400ab4f161aa931ab50128d5d38446bc696956983ecfd69778d64a53eaad5389c80.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/qYrPSRfp/images-2.jpg" group-title="Football Live Events", SKY SPORTS EPL FHD🇩🇪
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f
+https://go.skym3u.dev/live/aac2/3d64f6ae04f6024fbab26c0b540cdce29fddd6e4548d82955fd8f2b700a113f8e66ceb5bbb6fb5e6d3458d69e6353196989bef1fced6bb8b1d967fef47d4327279d31df0751cef068611d9ac8344ebbb4db1e0d6ae7539668783324defecc518116d01ce364068b2d9e15687f913b5022ab00d524a22ba74aa4e68d64b28b956a72a21967a34814ef7d878a71824f85cf936d96690cc4cfb1b5fa2b6.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/qYrPSRfp/images-2.jpg" group-title="Football Live Events",SKY BUNDESLIGA FHD 2🇩🇪
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=5e0ee93e86d783f011561f18ff8f34e6:b570eceee332c7e50f87fca1f51e0966
+https://go.skym3u.dev/live/aac2/0ed71c6d214c784b8e93c07933f27fb2c98b81a639028187c917d732dbea50d7211d18816a491340499a70f2b7735c07f2fb2129133131df5ec7fcda9644319750c9662db5afedd547d475ab286077c80f382c6e222108310d936008f680644e10a74ea4515a18151e6f668d22555b941a2eb46e80a1f9ef277ac28593124c135767836d72b9c88e615d5876e466131a54e4afa0530a095738d759d3.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/qYrPSRfp/images-2.jpg" group-title="Football Live Events", SKY BUNDESLIGA FHD 3🇩🇪
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=42650c79c7a241e79d18488fef3d75da:42c319fd698c3914b7bfbaa38d08e41e
+https://go.skym3u.dev/live/aac2/b8408d754fceaf7f9e8b653624a6095bff96a1a80497b58751ae39fdc980a1888319dfc61f7487dcc55c3f7a92b77d6c13ee3ed9797061c9e40ebb04a520d4828b34c3ade76d52a6110a149ff5dab2a7e141c23964bc3fa7dd1ae67bf6bb4cefb162b88668e19dd9f71a8d46ec5b328814fed220d276275f6ea2fd141865034aada4b5b7bacb2036119d2e60e7b8dc09d51bc33cf7ebf1a5f2b49ff2.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/qYrPSRfp/images-2.jpg" group-title="Football Live Events", SKY BUNDESLIGA FHD 4 🇩🇪
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=f38ce843871b3e5aa97b8461a093a424:b51d62eeec9c136513c12ea7ec291f6f
+https://go.skym3u.dev/live/aac2/e82a3800ca2623618462ce23803bd3ceb58a88ca2a45be9eadbdb8fbd2102ad637b959a3996859669fb8a52d4a1ac8a3d1d523e016a07a603ac898a955875823a520ab7c5abca68c8282a55c3067d22eb7918570f16cfe8d96589a504ec69f5f1060f6a18f58455e578b8af068bca6573e30b93f7cdf5ffa32cff822131f779fc6c1f559ba866f911fb0bcc74eef40f2d4a65e265974d28d14277e78.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/qYrPSRfp/images-2.jpg" group-title="Football Live Events", SKY BUNDESLIGA FHD 5 🇩🇪
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=eb5d2d0b9a495fd6d6e3564017b4114c:e6c14d3d9c6b4f3933991cb90324f1da
+https://go.skym3u.dev/live/aac2/7dde27abbcadcbb2dfffbf560bfcc8b02dcfea846c08e4d41667d2e52cdd75940130aa301a9c1a15e1c626033666b5eeb26046b6175fe64e297a0e2a95552708a0c743bdaf606602fdf099d80d0c3c5f56708a68e45b782fe7b351af554383218f6ef53501641a44d6b001dc35cb37e393b410901e8284cf54520d52d504ad1eaf25e5a8e09f661595a7b3bc2f0fa4c93571b266887d.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/qYrPSRfp/images-2.jpg" group-title="Football Live Events",  PREMIER1 SPORTS FHD 🇪🇺
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
+https://go.skym3u.dev/live/aac2/6d5c7d66a16287d6b680dcae66d698a178ee88cfd430a65556ce0fbd538b7326e5622492894c1b1fe08a15469064a66d08f990ab7271dbf0d42b17fc7307c955a2c945176eba5fbb45a8c1a9d861990408aaceed1d0909ce7ae78d6e817cc12960a3bad5e62b6568600232a2393e55bad969890a2837360f62a35e66d1370defc6f3ddc71b2b6c4f85c4e753ef055bfa234541533e21.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/234BcYyC/images-2.jpg" group-title="Football Live Events",  FUBO SPORTS 🇺🇲
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1
+https://go.skym3u.dev/live/aac2/9c3865bf711c00514bee83a5dbfc57df19254276d9915fbd6288d3a1219aaca052377200d8688e74d7dbfc40618e7be27ef6a41b93ab7e293410ecf1ebef24d59e21f03a57f9379a5dd28bb000ced6f4d9161c542429bd1c252125021f0f90e60a02303622fb9c48a6145ec5a1bc6e0144339db6c05af56f9ecb487c59d5b604a4a3fa126b256520718f63a8ca81617dc25204e9992d.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/234BcYyC/images-2.jpg" group-title="Football Live Events",  FUBO SPORTS ALT🇺🇲
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1
+https://go.skym3u.dev/live/aac2/304b051626f9ec3659f936db444bc9f6a5685f9ebf7b58ca47e89fa0ba97e8131b30e1a7d295549a9012394b6218771dc2f43d9febd49f614ac4f09f8f4fffc205312240a638786752d8a85df839720958c9a0db98b554eec62d9a91df875ad1327232e7807285e1cb591f16789a5e200afb37c4cd40c78d8f6b0701ed0f179196606cd2065108bda61f2dbf0635c3a91f595ec6c3e5.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/234BcYyC/images-2.jpg" group-title="Football Live Events",  FUBO SPORTS 🇺🇲
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=78f7863d9908f8e036a0e19515e8e848:30e4471a447f134df0caf05559cb6fe3
+https://go.skym3u.dev/live/aac2/7f150a39a43d57a01191e846f31374cd49f61c66743d7a01567c135a9cdbc63f762186b58dc091981105e421463564bec515fc8937d63b5b8494a05d3a6c5003e834ce8aeb7a80a5b4d515a3ce476199cf236711c7538ccdf0a802faada5b76d276d6542e60396db14fa5b2a2a6c93a025c35268772ee40aed8cd00915200022bf9320bd830973136822512d0ad24861766cd4a0e84e.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/234BcYyC/images-2.jpg" group-title="Football Live Events",  FUBO SPORTS 🇺🇲
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=e09a0900100e5ac77d4adb45a602a86b:7da511a38053d3e150d38f47ac7d8298
+https://go.skym3u.dev/live/aac2/fcee113c2f414f3390dafa5ac50ec40e60349e6769cb2f81b72046bbcf61f57aadf123022ef05bfa9b345a1205959884ad6b792864c979338d5a33f9005b53dae21939b9c1b7c7e02951ab48b4414a6d619ea10f2eeb1ea342f9a8134435603410fa0df03f8a3fc4a5d9afd0f5f2b0934872a979b2e0a74eff2a8ae7e23e8904b7543069385c88e673e3b721f2a1953ac93f99e566a4.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/qYrPSRfp/images-2.jpg" group-title="Football Live Events", CBS SPORTS FHD🇨🇦
+#EXTVLCOPT:http-referrer=https://amazon.com
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861
+https://go.skym3u.dev/live/aac2/e60848932b4c30159c9c5f63d74cf5515df445d5ca5c72e94957620e0888e86abdc0fdd2d9c3f6b7b1416ba82df346a593c1fb0c4a0272a6e5d4b558ca6bcd80176194d2d1d7ed9d8a3e6a7c97b7d9e4489bcffea4b4093e6ecec9f09ad3ec3bee7d17efcfbe45de8b87ccf633763a76351d2dfdb0e9e2947af2015f33b6093c24fab175c71660cbc8f4089202c4075559dd8219d6ea.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/qYrPSRfp/images-2.jpg" group-title="Football Live Events",  TNT 4 UK SPORTS FHD🇺🇲
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408
+https://go.skym3u.dev/live/aac2/e013a482e4a93090f4e652c091f34a285672a6b03d8d1be930d9748e3a5119e61baf5e85acc3cef755ff015cbe7af28577c551853f319020e308eb0248191971f04f63cdb767fd4ecc6cd0bc5a0bbf6cfc1d0e6f84c3dbafd3402b9fb9c0d32ab5d20334447778d1cfcc025fc4c555c2305b8badb8ce2876aa9a5bde0c427fd2e82462d2dfac569d546bb11b560453bd51c640802556.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/qYrPSRfp/images-2.jpg" group-title="Football Live Events", FOX 2 SPORTS FHD🇺🇸
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae
+https://go.skym3u.dev/live/aac2/d4d9a0ebb5e801b9e5566842e5c3a134606a555182a909c6c7434fb285372b61957b37fb456d25638778ae1e76241b9c2667a9632384a67f83b6558fb0866f0fab65087a91ed54c95896936057b7eab63e19be8fc14fb06f7928be0ea90b80766834c2a5e795c5e8d9d3abd599577af656e2cf782e473aad60197d87448633616e48aff302f54e3c1fface07aed72d94b27970876d97.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/qYrPSRfp/images-2.jpg" group-title="Football Live Events", FOX DEPORTES FHD🇺🇸
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811
+https://go.skym3u.dev/live/aac2/1355aca9937d27493acf6befa373f599dd5f6e31660b628a1a6082f6b2d7ecb6456e8d36f61bfba9cbd8220703d0ecf3e51f6bbbc56b188832f1e6f5d8a7497c8614cc0e45a775cb23de6d65c5487a112ec15f495444cabe4e52e4218b08fbb926498d9d10ccec41da6307d50725d38c624cd92c831ce8b45135e0fb8ca388211fbe1485171f28fbfd0dc50dd4a94a594896c0e3184a.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/qYrPSRfp/images-2.jpg" group-title="Football Live Events",  SKY TOP EVENT FHD🇺🇲
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901
+https://go.skym3u.dev/live/aac2/464e20e8b5fb1141abbb2d0caee2ae988ae860854408105a3d23d70cf9b0526a2991bc7a1f3cfef69705e3507f6ed1a99bdba06ab98bfae381314a1f42d9ca9c98e5760c121167bfe9f628d44fd495f28337cb1d7b0cc4b37a1e4e0deb23882715935f2198a12bc268f84dc36cbc83c49176770cb9a9fc470b8d8d907d2b5095c5d8d77975d20ca54c7b4eb8527a61a3722b6116bc6cc0fcdd830436.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/qYrPSRfp/images-2.jpg" group-title="Football Live Events", SKY SPORT MIX FHD🇺🇲
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0
+https://go.skym3u.dev/live/aac2/1f3db3fb8f2062e4b18ee316e32dda5505598af189064ede4ac893b94daed432f0da3a2e788fa6fd3ba6f21a1a7a00706d5f6b64612884763bcc6fa42a4d78cde5b0310e5dd2df5ac7334565c8eb7471abf54ad39a0ed210080f73e0328a4d5301ea810e296f33ce399c4373892f04a916bfa4b6dd7a5cce01a9af1951f807b2753b399cd1aebf1c5e1d6d87853bb868a41cfa9ab45b0e69377ef4cb.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/qYrPSRfp/images-2.jpg" group-title="Football Live Events",  SKY SPORT TENNIS FHD🇺🇲
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=e8d550a86ee5c31e6b62f5fa287db43d:11184b37c42d384033b966dbea535b4f
+https://go.skym3u.dev/live/aac2/3691439b8b4913c8b232e224ad528cb43f74a9758b352c9aa0e05824db1386e60dc4b1b10e4c43280336cae1af1c009e9f92349f9ea05c2c45d96efac2010ca0239f925fd12af022159dbb2f4fccc65ac26fe2a1570a0bcd3bb9b96c078cba23466ccd299a4a11d09aab0e2f70e8d3fef250c0781a3e983fc1e0b59c5b78ac4aebedf32d77b2cfccac8b686f66add397d658bbbe8a251863e31fa555.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/qYrPSRfp/images-2.jpg" group-title="Football Live Events",  SKY TOP EVENT FHD🇺🇲
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901
+https://go.skym3u.dev/live/aac2/83184eae4c2a0df3a6c6236271e2d54287640eab59350cbd854549c44820ece8cb17fe265bac9ae77901abe78dd9158c14079b5c2bcdfb39a88a21696045f4c25811173c4f62e43771977448f79d7e1543b96efa3a8a8c2020ec871375ab29bc3ac31068ecf44d3ba99de3be7c099d9fb4fb32cdf430a06572f7a30674ff63d4007d89be1b16411bf56e7cc1e23f03ec745ae27590542ea3f6394e70.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/jPQG415m/download.png" group-title="Football Live Events", beIN SPORTS FHDz 🇶🇦
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=4fce30c060b7b0464ab765e24fee5ecc:65d612238736eec3794c7e75a6fd362c
+https://go.skym3u.dev/live/aac2/a931b2fdf49d5ee844209aed1680003f46b3c9fdefc1bba4a462c68e239bbf490f99bfa7b03ab9e489342244310c52a80147c3a2a9607b2505bd66e0bbdb2fdcafafbd0f0d2eed8849053d7a29a7d6c6c0b99cc8fd7206ca7ace31465c2db6fcdbe53461840303780a1b54f0dc23f24fd135acbfd57d67a88fa8e075bc0b2d53464175d05fba1f3bc36dcf2d8c9c8fac9ee695d5b77cdee516e84f20.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/nNHjQDNS/images-2.png" group-title="Football Live Events",  beIN ESPNAOL FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c
+https://go.skym3u.dev/live/aac2/a9d434bc5e5de05f59458a184c4cc285cb4f24bb1d4998fab6f072a917d942b73af09d12936f59c3cc0d7fd0fdb2c315ae8556879abc3402d22bc72781e4cbe4fcd17d6c9dca036fe23bb65f818b209b9256fe1b1730d874bf4cdca8288103249a0144d95dbc24924d140c495138e2821286e51f5357d02c1f61b24f09d0106c9415385d2d42470084d1fd33e5b53e57afb1f48936cc768fb7c575ed42.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/jPQG415m/download.png" group-title="Football Live Events",  beIN SPORTS US FHD 🇶🇦
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe
+https://go.skym3u.dev/live/aac2/ecbaccf8295fbbeb141dc02a173eb5fc9b6dfbaca39c4c59d2eac795e4f6ad0ef3fc22606504e87539b76462b0325b4492650a0ab3711eaea7b8d3b8ec99371d2cd190ad55f4c9e30a363f6d8f9bfa47636e4cbf99ae3db584f5853f7ca243b628ec96bd1195448be23953b730b0f3d934dd9e61d2ef7bb26946c66a63f9aae40bbbfea464f53fabb8583a35d31a0361972e6f8521e0d3fda39b03ab95.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/jPQG415m/download.png" group-title="Football Live Events", BeIN SPORTS FHD🇶🇦
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe
+https://go.skym3u.dev/live/aac2/fc0cf2c59e4a822818b9fe276f4af94b7396ad6921e7f145ce8cf587ea699ff40b802ebae3bbeba231c5a3faaa56f9f2e6184aaabf790c98f03310888faa79a543440f59975164a6ba32b8f04febb974cf92d62d9e8f5203db0e71c9ef56317fd779c078f4bca4fca047c30445b801b2c617b29dd56ab88627747167d42b729f325937822d5664bcaf09cd642a12aef9e9486febbb19b5d8600937d45f.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/jPQG415m/download.png" group-title="Football Live Events",  BeIN 1 SPORTS FHD🇶🇦
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281
+https://go.skym3u.dev/live/aac2/6b1364c9f13f5d2c9197c9b286b4bbb44e4fbc513aedf4a619f59ea521f01b38b42e7c99e4ae00eabe4e3c4bb211c53222d0068410809bcdf0d77658f77c00b9fd6e98d96a402ebe1ec1be403f46f53d6a62e700b70a70a74dc88d188bce3adea152a998876fac4f5247b4a969361e2d36e513f2942fbda0c43cf25ca1d680460e9102fa94f658ae11fbec3573b1e3621db8f0434227.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/jPQG415m/download.png" group-title="Football Live Events", BeIN 2 SPORTS FHD🇶🇦
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8
+https://go.skym3u.dev/live/aac2/fee8586a19f11cdf215cd37a9d3d3c7f02cfdabff21e93c89e0c8db76a250a98ca070767be011d8272a1fd6699ad6b193538f5e2c1a16a233e3197bb1647031da34a008ee89f08d67ec2cd0c21c12b2bd01f105f92f7a710b7d003a73265085eb23f845137cae16cc02f5c4862261118da598a6bb1e70da370905d6f1dadd87b31c68c69a8fc2af01fd61fc6b3f4d30d7359bc491bb6.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/jPQG415m/download.png" group-title="Football Live Events", BeIN 2 SPORTS FHD🇶🇦
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8
+https://go.skym3u.dev/live/aac2/988c56e979a84e1ca19efa7bca7a32523c580e489f696cf47672f17cfe0f0f8f3a2923983227060fb45fbf137b104a6f52e2cd35365306e41299e7581291afb9c32364813981818773368d8530ad31b0e503dccb26f95f02a55d0b89c6d5482a0bfc6771773e88517aa562c06ab4aa1daf808ffaabd9c20c372e1b0f11f9f1a69dcbf5454e7998fc2675eb0f011a8f9d0224ac0f4cef7061a2516df6.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/jPQG415m/download.png" group-title="Football Live Events",BEIN 3 SPORTS FHD🇶🇦
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
+https://go.skym3u.dev/live/aac2/158609bd1eb251f6292f5505dab443c69f57c504a132342f41d884179a42441a175a8bc109649e3a5a65722a1496c6448473380df7a2788e73d18f4e9e49cb06f37cb79d145a406363253ce41f273cc3ce1f0e15a2e2aa5d0b59f0384201be5d5e0097cda83a2b6c7a999a1cfe863f30cd9f86c64a16b8a618974296f4ad674af494008de8df7eb0e9429b52e6e24d54f1f71d9a94e0.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/jPQG415m/download.png" group-title="Football Live Events", BeIN SPORTS 3 - FHD🇶🇦
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=4fce30c060b7b0464ab765e24fee5ecc:65d612238736eec3794c7e75a6fd362c
+https://go.skym3u.dev/live/aac2/985a6e23edd305478d24452b01a8242506bfb005c28dcc72aa8c71c90e6f875c231b0f0940b30744f025682608f5030b73120c110d8f8c1235a5d8091e059e2a17732347c6ddc4d552fc34b90114ffca81785715d79967cb6725977a88abd3dfa6a3f4d73fbad73db9c1a1db8b850305e000c0a1e7ee570d2b332e7dd626fb0b2bdcd62b34bd21fcba07c152deadcbe1a2cbd836404ca398903559cd.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/jPQG415m/download.png" group-title="Football Live Events", beIN ESPNAOL FHD🇶🇦
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c
+https://go.skym3u.dev/live/aac2/25c30202f8802a05c4c78bdbe678befab3105896d825c1155e704f7c80f3e230774a1c8a43827871591605712d1f3f38c2694e23b65be2d7ea3b8fff2ad75f20b86691ee07c7673a72e5e14d1991eee330e897f533564c4a9025d537345f1f13245df58225e612cca70507c6f50918c226a9ad3f706ca10d30970643c982406340970170fab9044526784a5be4d124916fd8cbda09b394bfde53466d48.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/qYrPSRfp/images-2.jpg" group-title="Football Live Events", TSN SPORTS AQ🇨🇦
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37
+https://go.skym3u.dev/live/aac2/83b0fdd3cbf7401ead7e444161384413f8c1af0e233eea9d52a22f0b69b61185e4d41252042cf01e2ce2232ef90ee92b3dc6b7f068c5fcd18267d408f873d5f34310a76ad18fb73de1c539bbf1903e3f1ad56b5788f57620f899c7e20e80087fdfe5aad9c298992c24370a54aa64e19a204c362cd6e3f1ac8412cb47fc09c6e2eab22a9bf2467151e6696e4ebb7c39cdb72f51fa1758.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/qYrPSRfp/images-2.jpg" group-title="Football Live Events", TSN 2 SPORTS FHD🇨🇦
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=85b277daf5aae05833fe43a68f587968:d52d7e9bc0bcd98787efd547ac91eca0
+https://go.skym3u.dev/live/aac2/478333a3104197accca860674965d314c201bf88a38bf5e61b56e7ffb74875658201075036c3f01fc52152b29b93f8a3787d6d0ede6ff74f1966529468897ffdf536392a60af537a468910898636a8c3213e9ae444e0b6ff101fbcce518c4bf806c23aa8506d35753c5e474505fe85da35b6c67c29a2d3fe1443949e389204f23ce458e5820e30aa1dc1379adbc33ced28b0b0a40616.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/qYrPSRfp/images-2.jpg" group-title="Football Live Events", TSN 5 SPORTS FHD🇨🇦
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8
+https://go.skym3u.dev/live/aac2/a3c1d6eed34d1614b0737fc0295bc0bcb9ce98ecd0addf8d21c7e39fd9e07b3454c924d94afd232a669a75ad85c3b687b10fda642ee79035015f55fcd41c1352f9ae56fdd89416427b644431ad102c6c7e310d139f4adf66dca6915822e6d498585247ae426dad301d10650ca1d2a39b386711c36635286b445c43038f7f47d347f1d2d18c955fb9d722989b5deec6df763b9c379ea3.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/qYrPSRfp/images-2.jpg" group-title="Football Live Events",Sport Digital FussBall🇧🇷
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
+https://go.skym3u.dev/live/aac2/1ffece27a7c0c3ce1e582858ff94cb2856966686577f775a5e3ece2ef3ae34b72e46894b78e5ee6ac8c5c9dd2328ad6b9e185c3e85282e4a79d729ce0fcf827030b9f4b264c9b2242f0c18395fe8eefa28950a45de2e26e73e227f35016e2c2dce816f6e0003ad239a3261d257501a0c49ea48b1c55974e816b210d24a723e0fbde52455d52160f2b598980883e5c224fe1412b9abc7.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/qYrPSRfp/images-2.jpg" group-title="Football Live Events",  FOX DEPORTES FHD🇺🇸
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811
+https://go.skym3u.dev/live/aac2/d5fcaee9abc7923f9a92898724a36ee427e347ae10db5f2021f58b5e26c296fc67ab702399a5813629d5183a6187e9f158713f2eb051c8a8344acb37f8ed397ab36009499abe751a50bf74aa9650f4c541d3a820d005b87ca6d848fecb77c7da55c499ed4fa15632d0645bb5cf0fe31f0dc6bfa95ce3d01f5e82a1d3f36cccfc710617fd258f0a8fadfed5994650fe5ba6633c630afc.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/qYrPSRfp/images-2.jpg" group-title="Football Live Events",  LaLiga Hyper motion
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a
+https://go.skym3u.dev/live/aac2/91b3c258b8285a76668f819d022534c2f8afbac7a3e55dbf6a5280200f8a4b863ee8f99e23537fcbc08d291889c7521386b4d70f2e3173e907a039a9af77a0d2616e949910e4f842c795d69dbad15de45fff16ffed44f1ac2becc6268cdd0f2ef9eac3d6373cca2628004d09b2.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/qYrPSRfp/images-2.jpg" group-title="Football Live Events", VIX TN
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=763ce1ebcaf23502c8cf357c6ef423e1:0c5e6c0820a1ea28753721db00272411
+https://go.skym3u.dev/live/aac2/f3fd599be7a1d4bf791ca43744746f66c590a1ddc1a824d86d963c09798c529d17e44f371c19b9848d8521ce4910acddb2e0b9394ad61dc75b7b5bb72b7eb088553355a0880246e804bfa828724f376731af5fa9718ebf8bb3e1d8d56a750c272fb78486959dfbfb8859925a5a65a599c99ed1a13233ab704b2f2e4cc8e63e96001e42553970f4591622d40d46602bb3673bc94fe2e8.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/15gGcsx/images.jpg" group-title="Football Live Events", TUDN MEXICO FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=763ce1ebcaf23502c8cf357c6ef423e1:0c5e6c0820a1ea28753721db00272411
+https://go.skym3u.dev/live/aac2/07aaeaa7a9c681c68491e8233f2e9eec88a32002d1b0eaa0b401e498307491aa9301f13334da8e484af53a2ff5e48d07ce14773660dfc8f1801a0fe1faa537f51cb906dcec0c36b109c7352f7d96bf0af1462fb527c1934f4bc514696da6a9c9ee3df11b0704fd32653b1391ae29181eec9cf1c03d064d32a2e8eb5aff48720be4e88b4ca9c3ba7247c45e7bb4026716792cbcdc06fb.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/RThyv3YS/images.png" group-title="Football Live Events", NOVA1 SPORTS FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
+https://go.skym3u.dev/live/aac2/9ab63992c6462e2bdee0fdbd91a42070236d4e662ede18cbe67be146b9b7bb400d1ed519bcbfa3feed3995b9a041d033b6e01aa2e1d96a422e8dc337bd5f4b425e1f7df1ca22a3c69156642a9d03bcd4cbac1c0b02076aed335501eabdcf.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/4wGnwGbX/images-1.png" group-title="Football Live Events", NOVA2 SPORTS FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
+https://go.skym3u.dev/live/aac2/1f61051fd25e722c8402de905e0356f76f7dc48fc7595087cee974b2f5380d445067751057f58bb5c3f7512670c32afe7efd921f7372256262771a2b10c610a40da8e39438979bd6ec2c533bda30239c758605f16842888a26c8cefc4f00.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/qYrPSRfp/images-2.jpg" group-title="Football Live Events",  SPORT 1 DE - FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=98f2ab49605f0469a4b97de40277fca0:7ed06b6908edc372f2cb8ef2df2615d0
+https://go.skym3u.dev/live/aac2/7e6bc1815c45b6cb1ad5b74e3eba4623451ff134657ad096a7c57f14b25ff9f5a9084f2d351c9face3ccb03ff851ef923cf5d17870d52f82d252f1de68ea6db5dd6050558241aa2d8e39e34b091cad00d291c2b52dc85e55e122ce6d62942f3977ee549a240504.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/ks0RzK8G/images-2.png" group-title="Football Live Events",  D SPORTS FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3
+https://go.skym3u.dev/live/aac2/ee5329ce91a043b66026e6efc1191fa635318c434754f32126bb88d8d6cfde189c2c6743dac0b1f28eba7054d8b796fc61293dbaf132479419ad76d5172c0e8e61ab772e76281ae03c9d20678fa6fd130288e4b094b594dd9cce5beff99e8e1fe6917f6a0e121198e495a4d2f8c9def150ea532e3aa34297a9af0a5130befc0dc3650190e0df68b9bda2feea96a9cd1832d49566c850.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/ks0RzK8G/images-2.png" group-title="Football Live Events", D SPORTS ++ FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=83f81c4cc1443991543de4e22eea7586:ddfd7ca653d6f35543d8edb3c688e20f
+https://go.skym3u.dev/live/aac2/59a10b9fec0ccc5be0e460827644af4f768273e637b231f8870add71df203356dea83f901e148ec33f710b0db3b86b85855caa65107ff68bae493dc069a105a5463108c5208ec7abd4f8e1b098d5b0994eadc39204aaf76e0799bbc96015c846db3c16983477a358a1c78f85004d6c4f4d3f6761d218540a79581193b8688dc8d291bfe2c65d3eb4065bdbe9b3f1592f344594654abc3486e5798634.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/ks0RzK8G/images-2.png" group-title="Football Live Events", D SPORTS2+ FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=03f12d6a3dbfd3a6fa7dd7f6417e0c11:ea07b87acdf2e45be824cde4a1cf3504
+https://go.skym3u.dev/live/aac2/caa1e4e94f3e2466fab2761f8fb3b5e88b9d815b4f71411c562311a03a4ffaf5c7c2886f03bf3ffdbf36b161f23b334eccb6f568843e70d6cb433f35666bdad882fe22665b685631a85c6394b2699ec8c4bea08d8478b5149db80ac21fc1d7c6ef68189f31d56ea03b1d6c866a4363685af7c56d1d2277b8c6152e28f6817a809b3fcd345ad1815734268e7cea6eecbc4ce3f2b45a7f49724dd4cdd2.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/qYrPSRfp/images-2.jpg" group-title="Football Live Events", SPORT 1 CZ FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
+https://go.skym3u.dev/live/aac2/86f879d5124a2d239c9d67438b8769b293504407fb6b517626e42b31308d1452d66d196cd42945e1274d4862d30cf91a57971c3b74349b8c46114df7210a63a07c604f6b81a5b5b48a0639e1ee26bea878fbfcb9f0d94ed6feeb.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/qYrPSRfp/images-2.jpg" group-title="Football Live Events", SPORT 2 CZ FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
+https://go.skym3u.dev/live/aac2/fbb90302488952452e55715ae29eca1748e925b30c1a6ec615a655e9a81159f5e8ec9ab26ead43908c517536d22f4083c73b43222d04459f4d49a979922d5cc888109ca64cc5ed63f24a268e091dfacedaf8927a3dde4f9cf1.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/VWGXVfpG/images-1.jpg" group-title="Football Live Events", Sports Digital
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
+https://go.skym3u.dev/live/aac2/b6d87bf6da7b20819452fe226405dd743e541ae03d2697aa88295b7c3d81282ecb9d1e8d4d729f83d05c65964a2d94eda216e40b923ab47430164bc9170b69fc8734891f242b4a53ae0f66330ce2127d8233b6888e39442cc2fa46c24fe0ac1e90a0bb3e0e1227c59695837c5676ddf9d70693b3ed949f815ca048a060a4cacabd1c8dd5774b0e477cd962552b0816a343243025caaa35a66f47a4.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/qYrPSRfp/images-2.jpg" group-title="Football Live Events",Fox Sports 1 US
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=5466ebd70704bdeb657f0abf3c5ca4ef:bdd79b72d8e48ed483aa623cc38a8a16
+https://go.skym3u.dev/live/aac2/d69b202150223f0d2b38fd96a5dac5249ee17f69b1d3c97c8e61498389f279abfc4d11a0777d5cde75bae1fcc1de5687606e5a75d2eb10d724f418dd1e0a91807aad2c4852dc9bdcb10f6fb6dddd693688daa68888abe0bfee9c63294188aefec9c01fa5bdad658ecffb08dd138900490763d64ba28d51a6a46a27ce9eb9072a125008c0692c8f622341a19e1c6fcfb0027a24d86048e0948cf83fbd.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/qYrPSRfp/images-2.jpg" group-title="Football Live Events",Fox Sports 2 US
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae
+https://go.skym3u.dev/live/aac2/150849c2577534289bc7b4d780e86747d7a4529ad7b0757c3977db4e9446e98fed01c03de9d54c91b73b87ebc54a783a7a36b97b84948311c4b3ebaa67cc800eb8923995e6009ad54432acd667717488b01f9e4a552af38117799bdedff4bc2bceb371324edca2a7e24b6d608e6ad42ebb4a89910e44066686af484590e82feaae5a1fb49782604601204e2880c961f6184d927d4701fe9a4c61bb3d.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/qYrPSRfp/images-2.jpg" group-title="Football Live Events", CBS
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861
+https://go.skym3u.dev/live/aac2/88e45a7d876da546a2da4a51368bc72cccb997debe797952ee021204f89dccfe47d941a0e2aa040a5d40914bad5e1406257956956b5fde45a95491c44fe9b95d59b2c46f0b954dc3c2c10cf618c8361a4a20d57b2bca4165db3109898a62ef15ffd8ea19a87e67530ac880a08657bbe325c50315b0d78b27e688082a9f9c34fe921bc0f8d1c1ee3f82cdc0422e75cb1d05ceee13d35db91ae7b4d0c1.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/qYrPSRfp/images-2.jpg" group-title="Football Live Events", CBS SPORTS FHD
+#EXTVLCOPT:http-referrer=https://amazon.com
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861
+https://go.skym3u.dev/live/aac2/1c58e79787a659ab3d33f21b95e3ba6713de1e4c5647ad9947233fd014e41a4c4fcd56ee1159f78e72501a241dcf6389af22f37d1aecc11126bf94c47d202604d3e3c813dd5a3555dbb98f29fa07ba323119cbfa1e7338538cba4efbda2ba232626539617b78283d689943d5ce17b932620f0684771af3d59a62afad418e27765fc9f432e8f6ad6a8552be6a6dd90588aef0db7bb07f.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/qYrPSRfp/images-2.jpg" group-title="Football Live Events",CBS NETWORK
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861
+https://go.skym3u.dev/live/aac2/84f7ad7606e78cc7ddb7474f0bb869c30515fbd8b233b9196183b9d15a969d2dccac485b4fd532b6a47ee7e26ce4f27a0d1e3bb06719a7390f83b083f8f5ede542c1bc53d39b6696df052bacfc9dcc539ddf427cefbcb3519b3bcc91d85ee5369bc329fccd6df2ebec5fdde9e7a824ed2f1ee7e586eef73cc21972281c0a6e1fc5654ff8615bfc50ff1232e2fd1d3fff514543d68e68.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/qYrPSRfp/images-2.jpg" group-title="Football Live Events",Fox Deportes
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811
+https://go.skym3u.dev/live/aac2/52f764c6b45221f7c47e874720949b2ce140d7e9844eebf58866250f215a2e4da236025e300b3b12a19328644cf61353abe06c7b7f25af75a6bb16f6cc4d158d46a5ae9fec4ce41863b4f15ff21745fb96222755b17d4320aac08cf2212e50b5e57630090c6494117d86dfd532e5069915f39d4b40c99861cb98ac8ab1ecc9f763b883f1f46554202ed68b21d0443b698cbd9634497428fb774717d6.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/cnWjfFc/images-1.png" group-title="Football Live Events",SPORTV2 BR FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=9009b7189e3e68cc09d17811f2beb55a:dd3f96a94c909da48ff40c92aabf8cf3
+https://go.skym3u.dev/live/aac2/a4f7b575474c45de2635c1c47284c101e3000f6075aaf30db483e347fcae9d433a18423e0b184a03de4652cfda6e3c7326d2bc5bca01b757a637f031347912892a0ae5e439f0931f83712341504e7fb0a122a5823d83d7dde64d1cf91bb8042c9afb7c9d405459595a046ca8441df5b2e0cd27990d4f1cdb4d4106c1c7848fa4ecedf95b8d3534084dacf536ac71c57bb6b71551082023aec9ff4ad56a6fa3.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/cnWjfFc/images-1.png" group-title="Football Live Events",SPORTV BR+ FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=51c0ef23b17297e5c01cd7f36dd0a6ce:8823f713ba6fdb9bbe0a2ad82d309a4b
+https://go.skym3u.dev/live/aac2/6740d1138f0feb8970dc6fa0ab581e46f70233ffb8818bcd0441a8a84d2eaf51924097cac550ad0448a2d2b53e1f5716701c91ea90b9e4fb46dd8e0b76450f29ef827fc0289c0f5edc7bc879b1bae35f97e552bddbd5da3a923b93f672c90146dc2617070b34e26a8f2ef0e1d164aecbfed15d43142a7c3858d7d7fa52af3e49a8c25d0e34167826d58bbdd7f256cead2e6eb216b068.m3u8?s=e132&id=4kp7uu.m3u
+############################################################################## Football ########################################################################
+#EXTINF:-1 tvg-logo="" group-title="Football", FIFA TV TV Football
+https://go.skym3u.dev/live/aac2/4e295300ffa59dd9c6178a0f10d264485e4c68094eafdb406a1c3f1c58c839af5b1b01dc17adf36779afc3febf63a3ea68ff92a09954900348f871ec714856a9fcdf848b73a853b5e0be23a1f1bb1cd58cb9ed93d1bc8df1bcf1d3f762811968ea72ff349ef562b471e5b7f6d4dd31cb18e8e98a6ff68bf163b18b12ab852e5c3e1721db881eaf246bb72a8dcaed669d01b2499fd209e87eb6a738398884a6.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="" group-title="Football", FIFA+ Women
+https://go.skym3u.dev/live/aac2/6289d2a1fd50834ead2fd3214dd38e2e93e9c090fd81a4de5ff1e73bff9c9855c2c876f41dac4bf2571c9f7013240b70a4d374a795e3b0271d1433d5f93b8d42815b69ef6928acf6ea39360e388a280e56097fac02e697e9bd3b4d56f8f99d25cdcda2aa05345abab803f7fe1223085b7a4d9939fea14b3cf91ac56dfc45d5ba41400d53ad2c062bed3c629540e59bcfde64f02d4f1535a42228.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="" group-title="Football", UEFA TV Football
+https://go.skym3u.dev/live/aac2/ff907f49f7c4ddbe80a7446cdf32bbfc234ea2151688f3a3b5e2eceda070a6e2165b27e453a1a63d72dc03425034e3507a4c78a77527607db7cad368c1937e8435c749e23d56b770efe9e4a786148f3adcfa7a878b759483bbda84f3970314bcdc2e4a1b411efb7aa031300fd8c741a65159e1cf466d175bde1300cae6409b79ca3d93.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="" group-title="Football", Tapmad Football
+https://go.skym3u.dev/live/aac2/166d5cd5ac89b514895e026c83cc3d6df35806a4ce84db98fc8c8dce1cea8fce0ee71e268bf5905bc24def4198da01a1f1add81bac8447c09fa2328f0620645b0f7fae32bab5d3e16b21f2b7d42e834bcecf151a072f498ccff880b17044bd2480c278cbdb665bee2ef3.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://placehold.co/800x450/0f172a/ffffff.png?text=Fubo+Sports&font=Oswald" group-title="Football", Fubo Sports
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=dc69b6159a0f9f0a4e03b3ff91cbacd5:d0dcbcd7723bc40df0bf34c9c092d51f
+https://go.skym3u.dev/live/aac2/0dea55926b20c6be7b99592acf891f1d84d06f39e1be2476dfe160a8a685200f2bb8a9463148de078e5abb0b887c6559e71c12999c9799f7c0b6ca37c6e1d688d8040cfd1af3e00110ea277cb4f10f53f7923f2a4a64022a6fd4768cee4387cb28650a6f0b383db32779dfb57442513cef96d8c94ea11ca6ac560e35d672e37c8dbd5eaf2f9d40bfab3ed8ec6758c66f1e52d5df436b9aeffcdbb249.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co/xSjB51j/aspor.png" group-title="Football",A SPOR
+https://go.skym3u.dev/live/aac2/1f65f0b69621265bb82c187f1bdb25ea860a123f8f80640b69400461c3d31970c0edf39251d63ec82714aa2330c7f672d064785b7d7f72821dc14f83442cd33333b8c58f0574e6acbe8418a0488f67aab1241a6f6ad83d9c7a35013795466f056dffb0679aa9e277103d27ffb99781923bcf69063ace66cd4e89960fad776783d4329dcb18cb954558682c006c01f404695986bd43a7ed644fcbb51caed1cb4723486a95e44252.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="" group-title="Football", Mundial Sports HD
+https://go.skym3u.dev/live/aac2/472dd806dfce0742c90ee7aa8ca947905269671a4a1a376e3eb69f72a9ee1722278a6f76d5648a6da7c25544bf316b895c4e44ad07f356ac46de6d3fe09cf684b715325d58e719a67178fff43185fc8787ab70e1d4.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="" group-title="Football",MuxIP-SportsFirst TV🎯
+https://go.skym3u.dev/live/aac2/54ea36e87fc0a8d0c9e834db0495204ade99888e54f366e000dcd3f492b3144c8b4b4c946df8977f42df24c64779f1f34a1f574f6ac1e715a69fced473b3c02825cfaf9c0b26cd67d35946ba4e17757d63611077163cb0c6973426eacc0ed9e96d89b860cd7483d46c66e82122038e3aa7878b482282383a4098980d9af8482b7d277efebf1e44160697ea946aa32607782aee6917dccbf38713.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co/xSjB51j/aspor.png" group-title="Football",A SPOR
+https://go.skym3u.dev/live/aac2/f7251df4cc1669ea7a049581155d8d85f519dd652ae3c20deb495a6ce547ad98d01a5e56f0c8ae8c3b165c66837223f7fcd76f92e7c1a8b218e725bd0157714ac8ef6f44ab52a2f957c3affb898274a525bc9c17b3f9f724d15c0ad965f79eec41.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co/xSjB51j/aspor.png" group-title="Football",A SPOR
+https://go.skym3u.dev/live/aac2/857858b1c6e33482a014e7441224546f155e1eee68883bd93047f5256b5daaabfaea39c0c4f6c21d6df2bcce77c787e9aa76aa672e5743378d68c9721b32532c03cd974919e32db2e3daa37b581c2d5e0709abae99951dc3ff088e071e375474bd.m3u8?s=e132&id=4kp7uu.m3u
+########################## NEWS INTERNASIONAL ##########################
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/dntNQ9j/images.png" group-title="NEWS INTERNASIONAL",  BBC NEWS
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+#KODIPROP:inputstream.adaptive.license_key=c7ba46086dda345a929e29bf155e459c:d374b8f39904bf572689ea347ae86591
+https://go.skym3u.dev/live/aac2/021e2e24b570936aa614b705d7abd1e5b1b3fb2aa087bee77cffcde1d65af3a3bb2a3134968af665f28ff7078b3c1b00040e1aeaced525dcc3694023b52d26d98ad550259b37c23b13eefb03a0592d265e09058f5097c6964f44b04d4d226f58b934e6383b1f3ae2e1ef2837.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/pr56rtcX/images-1.png" group-title="NEWS INTERNASIONAL", CNN
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+#KODIPROP:inputstream.adaptive.license_key=714cc8ed05a03abb9ac61bd4bbd1d8a0:1acf58ff8d4cd87c2d3c12d22248efb1
+https://go.skym3u.dev/live/aac2/9cc91819b9b383a13241af719c0ddcd260eddbcd92c9d8d2aca7f9f7527cc0a3b9696598980d3dba4afa8ca014aa15da6c3131c8d78fcd5bfe14b24d537e7f8f185c988e32870ad394c8566f27d4fe9a1b39b52ba879129ffac6ca48855b2ae55b7b8d.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/DfW0Mdsb/images-2.png" group-title="NEWS INTERNASIONAL",  ABC AUSTRALIA
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+#KODIPROP:inputstream.adaptive.license_key=9a09a73ec1dc348584e2f130e27da667:06f8d1a6feaffbdab92adf347e7b469c
+https://go.skym3u.dev/live/aac2/658bc69005951d4f177c946581b69899177d274171856867c30ba894405464f1a9d9acfccc5e77ee3b3586046e4f530497c0dfae09f6f0b1a533c105b29c337dae7966c54f6eb55fbed93c4bb6c679f9055f992d7be7e0661651230e17504bb10fed977f22.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/gMHdWpwk/news-international-logo.png" group-title="NEWS INTERNASIONAL", Times Of India
+https://go.skym3u.dev/live/aac2/ed004167997e70c858014f824d4e57821f4f167b5dc09f4f7e73ea554c4ab677e8531a273fd94e483eb284ff2c91b78292b4c4c4a36ddb56359224e643656f01afc957a8333277f396746a.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/gMHdWpwk/news-international-logo.png" group-title="NEWS INTERNASIONAL", Wion News
+https://go.skym3u.dev/live/aac2/ff9ae4efff5b287b320452ceb0e22d265faf477e88d5d96b5bcaa728a88ba6ad6df8817967803e341e2e58e5d8506854287a45fd4668394274452a311954da067b0ffb0e4b9960b028219aef65.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/gMHdWpwk/news-international-logo.png" group-title="NEWS INTERNASIONAL",Tv9 Bangla
+https://go.skym3u.dev/live/aac2/5d95160b95a005223fc52f304004065254163abb5e261627adec95ab3644f2f41b0e1d1563000877bdfc091b029458ff6687f54975bde6a768291ae28a110ee0a02bc1e9310634d7a95c1185bdb52f2bc86989404cc8357fed2297824c1b19d48e433c3598fe92f6d9.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/gMHdWpwk/news-international-logo.png" group-title="NEWS INTERNASIONAL", TRT WORLD
+https://go.skym3u.dev/live/aac2/466516876490636b3b015216d384e3bd289ffff78775c0c3a97ba2375e452bc53150f9e478360183f623613f304fb501f92630a6789732b0b656b529118ce24329dbc02e9b8037b8d08218c6.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/gMHdWpwk/news-international-logo.png" group-title="NEWS INTERNASIONAL", Press TV Iran
+https://go.skym3u.dev/live/aac2/83112bcec87f848a7128e237426bce1c766788996b410cf07250a5261d7b85ed7b695aa9e8febc18dfba9bf34ea1348d6fdc874ed683a4d52262d0a0420cfa693929ad019144d64226cba7a6416b4262.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 group-title="NEWS INTERNASIONAL" tvg-logo="https://is.gd/DtaJNT", France 24 English (720p)
+https://go.skym3u.dev/live/aac2/c1ccbdb15c947d63d7b0dec822691af13b4df3479df61dfbeb3bbff0bd8acdb1db6a509e5d4fdd7aa5d2aa33c6e30d1fc960ac3937b8228396f1e7839b2a04105bd91b5e38d87da0d52c1e84f10bd18c967d002ba8b209d40bec17fc9b44b9c49ce71c5df3e6b1.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 group-title="NEWS INTERNASIONAL" tvg-logo="https://is.gd/imZMIp", DW NEWS
+https://go.skym3u.dev/live/aac2/fd1b20be1db01c84fcd3047ee4a9972cba9a2b3cb6e2c4f619384cf8234fbc9efb2db0193081da11b4d543a5e8172a97d7b6aceeb1217e715f511fe6f975670a4400e353b99e383aa67dfb5deeedaab25d1b5255268c963f65a6bf0c492afd70de15a4721b93c7c56ad371e83796b5585915d679316260e862d7.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 group-title="NEWS INTERNASIONAL" tvg-logo="https://is.gd/ywX5PG", CNN NEWS
+https://go.skym3u.dev/live/aac2/442bad83ef0281b7cf098e9757fdac309a3f592eb9eebb09dc453a267868174dfcf378c3fdd4f34379172408c11e9c0271a27d2c5b939d2e1400f259f9471a7383e6baa7818ef2a2d0d5ba95016450c763c68142d1ec46e2f99da9f9ee0589036f9dfe052a4e52a699d78ad9e3800245b7dea959e7e68943cb6894d483fcf1ca1d4f6349676c74240d086fdee379e31b56.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 group-title="NEWS INTERNASIONAL" tvg-logo="https://is.gd/ih6x8j", NDTV NEWS
+https://go.skym3u.dev/live/aac2/38bdf8720037cc7c886af7cedcf2a8885364570d137233b79fff665e3636ea9eefc54a4c9a198eeaa1d9d6f1bc4daa8475d3bf4927b61254993723cb1d2c54c2e46c88a11a176da8d399914d7381db78fbaf0b2621e1ae4d9966b0c2f40319e6973030176a2529b61434a7c1f2.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/gMHdWpwk/news-international-logo.png" group-title="NEWS INTERNASIONAL", TRT World
+https://go.skym3u.dev/live/aac2/13a05fc10860f0cb607f1fde86d4517f1c07d3cd94d429ac6668e4b2ece61aa8770c18ae0c5028c63b14ffd355d7128d6fad696dd8613b44555db16c07965e9138f3b3315cb9e27e79266587.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/gMHdWpwk/news-international-logo.png" group-title="NEWS INTERNASIONAL", T Global News (Canada)
+https://go.skym3u.dev/live/aac2/f82f5deaf17d6795e1aa2e523911658879c5f492379dfcb1d8e7d7d9085e96c4a83dadac32a9190491fee86786269597ec3863620922e9567d98dcd92e4ed2f65d69d102cb766686cffeb88ed272107805482f03557ddea6f7d36a5c469ad60fefc67a3770ed84189e5c3e4ee62274fdaa7d54e673bf799b459c7bf7a2bc0cb0c8ed2e.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 group-title="NEWS INTERNASIONAL" tvg-logo="https://i.imgur.com/A1xzjOI.png",DW English
+https://go.skym3u.dev/live/aac2/7a5b41a4c879ee1465095becea3a50512d9fa153e6bee27d78678fdb03e8550eb8a9b1e13fc6e533d1a407657201bf606d9cd9566b6ed076dcffd54bf2bf594d0e215f9af28e9e428eb9c7a7e379b41bda011fdd0a368659e04fce74df64f391a3ffcdf50cb21e7f032b8acc.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co/whc9vkT/download-5.png" group-title="NEWS INTERNASIONAL", FOX News (AU) 🛜
+https://go.skym3u.dev/live/aac2/1f74659ee5b67552568ff371849950154a8562474f09e741c67500dd02fc47180d1f8036849f268d39f1c7d0ebd367e08daede4711eecffe9b488cf4bd79b1e20a7f17cb10899cfb99c2825da0b101fd1dc1a40178949e.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co/M7W5zRy/images.png" group-title="NEWS INTERNASIONAL", RT News (EN) 🛜
+https://go.skym3u.dev/live/aac2/cd736bfa73f20f8ccac8fdd06767c1d0b19e23db7d536a226f9da091b82bcaac43108ad1492ff6571202904562a46d72723328022bce68f05298071a34786cdc77d986089d32a5e931e64fc3d6.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co/M7W5zRy/images.png" group-title="NEWS INTERNASIONAL", RTNEWS GLOBAL
+https://go.skym3u.dev/live/aac2/78d722d26c522cf2b67ec119ec994f070589f679b2f5907be7853509d9c2b38033f953cfe23e53610528028fe3418eb5eb8112a26f68644e3a1cd12e192259971a1deb95ed09ab4c9c9a9f03ca348e.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co/M7W5zRy/images.png" group-title="NEWS INTERNASIONAL", RT NEWS USA
+https://go.skym3u.dev/live/aac2/4ce8e5b5b77d14d990de14118e9ea3e1ccec920381feb7ee252fae60741e4f3cc8264fc64ace48f85d7e3b84fc1469b419f5edd7fba186453289e8fd940e746022fcfd0cb0f617dff293ae9593a357332c.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Tv1pgrG/download-4.png" group-title="NEWS INTERNASIONAL", CNBC Indonesia (EN) 🛜
+https://go.skym3u.dev/live/aac2/5c6f6072d546805122ea4e402aa5ec0c907e94eb84d2f5e2c8e373abb43c57cf2968a4151bd85e0b170bef5e3648459fbf388ea0c62253fd067afa225407cf451c1237e2dce63e535bea8f346d7ee638bd91f03507539f6713b34e93fc45ca20.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="" group-title="NEWS INTERNASIONAL",Iran International(EN) 🛜
+https://go.skym3u.dev/live/aac2/71a1769d2b9411d430a94333dbdd632b4677fe322c88a050a28cd5071a0ee48e056828fff1a4b804a91dba77266528ee065ad1e02027280c4b6d7086921dd0f8ae767711cfc111cd840ec6f16e639d6755b1fa15b710b30770e59871112a7ede2caf.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="" group-title="NEWS INTERNASIONAL",Iran International News TV
+https://go.skym3u.dev/live/aac2/f4627e90657d08724445a37f02d5e953fd6dee1730ab7caf6c22748ca9f4c98b0bab18d99cd35304383c1e2a459d2d89586f41a9c8765ffcecb0cd273825a04faf8dc282f2959a5c4bc001ad8de73acf69ac52290d72a7ce7a13caa907bd9a0c14d0.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-logo="https://i.ibb.co/7kNhrmW/dw-english-home-tv.png" group-title="NEWS INTERNASIONAL", DW English 📶_📺
+https://go.skym3u.dev/live/aac2/c9c1a2dfc760c90f38dcf20c250f1e0e14cfe7dc9e49726dab402cff5b3a35e22cb8b1c8a2d21dc07aa734fc5b98c256a9c6fab7bc45b47ade2270024a114431da1e90b456af81aa91b2ed3c9dbe0a20451488cb3baab21fb44513e75b14ecd8ed46e170bdac5362.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 group-title="NEWS INTERNASIONAL" tvg-logo="https://i.postimg.cc/ZnD8CtvQ/BBC.jpg",CGTN
+https://go.skym3u.dev/live/aac2/4e8583d44a33e3fc69a0e7f3942c22629a8bbad81eb0bdbd8097be17f1996c7e3eeed0224cbdf8d4f613985d4deb9596ca141bf5ea0733d51434.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 group-title="NEWS INTERNASIONAL" tvg-logo="https://i.postimg.cc/vH3MKVPY/CNN.jpg",CNA News
+https://go.skym3u.dev/live/aac2/e27547dc3ec1ba7dd22d254e4f4bd055421dfd9cdbc4b74d566671e4b6bd4d1b28fd1c97402ce69cb327501d3271e6ac526a7868d9df120af69c62131401ba052e512bc0c1bcf1cc4e62628739b3301c7546ee27599f4c45aaa271ef884c7f1d847884a2227a1d93e5ab30ba48b090.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 group-title="NEWS INTERNASIONAL" tvg-logo="https://i.postimg.cc/vH3MKVPY/CNN.jpg",CNN (US)
+https://go.skym3u.dev/live/aac2/444c888dbe8f2b607b4b7fe8490338904c4b7409ea67a30d2dbd191200b4de69e1eb0d6d117084c973c3d6f68f8ecac71512ec88be114a89e4527bfb0b6044669321724cb79643bc4a95a8a865576f6bc44707ddaafa2f99e885d2d73898dec368ed7a86f87ea52a33dd100dba9affd3bd2dd139715c.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 group-title="NEWS INTERNASIONAL" tvg-logo="https://i.imgur.com/kcMUGOE.jpg",Global News (US)
+https://go.skym3u.dev/live/aac2/85aaf41df844c774f2df4a0542b9e64b6690f5141c9a274feec7b4999e7afff604df6908e99a5f2e2d7363e9b6bc52a8b7a1c925de5e3ed0c2023b65d54085eab9f583aeb4bb4fdb6ebc3df80e544b836b6981ca44ddaa5358a5d4ca81ea88e0d37d21bdc937eb9936b2dec61bc01affb879f636138caaa461178c280e.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 group-title="NEWS INTERNASIONAL" tvg-logo="https://i.imgur.com/kcMUGOE.jpg",India Today
+https://go.skym3u.dev/live/aac2/5320d525b01ed4f9b20c60fcde9e1a182004054465f53f1f6b05880d0c000a1ffc175846ea5bb0a01de0105d06023be14ae32a1678f3c5ecc7298dca7d9290ae88de409ff8d2201df634b14f38e4f14b4b62f62cd2a7d1f541117473c12d1e2ef2da7dcb7765e3fcab691a76617857eb6315efbef47da71687.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-id="5" tvg-name="STAR SPORTS 1 HD" tvg-logo="https://i.postimg.cc/hGVdbCWv/Star-Sports-1.jpg" group-title="Sports",STAR SPORTS 1 HD
+https://go.skym3u.dev/live/aac2/55ec10ffb1b36843a1ecd93ac5852f1b1125d852655c7501b7334a8b260ef219b3fa09e5a8f12c53026f8ef678f090a39e08818de4f3e2b5c805da7d27e34b3fee90799ffc8d98d9d4549e18678bc167de6d7ee03ae05eb2119013cc6080.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-id="6" tvg-name="STAR SPORTS 2 HD" tvg-logo="https://i.postimg.cc/jjy7Q80w/Star-Sports-2.jpg" group-title="Sports",STAR SPORTS 2 HD
+https://go.skym3u.dev/live/aac2/bb0cc31f3e98bfcdde82397d97aadc2addb26ccfa502f176feccb59b370ee4f8675c0d26bc1269c237dd76d7a59181ccdcc48b5f4ede7eb426be051c9f6d9df0cde7a3ba9c8d74b36d3981bc095c776df2d2e71eae32f8ebc871c581cd4b.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-id="7" tvg-name="STAR SPORTS SELECT 1 HD" tvg-logo="https://i.postimg.cc/85sw40LV/Star-Sports-Select-1.jpg" group-title="Sports",STAR SPORTS SELECT 1 HD
+https://go.skym3u.dev/live/aac2/f84e3f2f4068a2ce1738f6074bb6895e94ee393355feccd777fc33a48da507ca5b362136988655ee2c43ffd03dd55664e131d60fb22f81977c740c0e5a672a5bad826beee20a2b2d010c2cfac49dbad178ec7016e1956ad668dc89a1c985.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-id="8" tvg-name="STAR SPORTS SELECT 2 HD" tvg-logo="https://i.postimg.cc/2jsTdTyR/Star-Sports-Select-2.jpg" group-title="Sports",STAR SPORTS SELECT 2 HD
+https://go.skym3u.dev/live/aac2/e3b47afacdab165e2113021f31776097f4d0cfad1bd90902e529c814c41138e727b8fab201cc351ef3c87ed493595596fd8bc59f7ebed2781a2b4095fd4052e63a908085a911dd068326fbb1ef93cf9634b3ffe5dde6bdd42ab67804cdab.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-id="9" tvg-name="STAR SPORTS 3" tvg-logo="https://i.postimg.cc/mrLmzDDk/Star-Sports-3.jpg" group-title="Sports",STAR SPORTS 3
+https://go.skym3u.dev/live/aac2/ef9fbfcfc66207ff33d88ba020b420717e45893a138a3c99761a99dcb99d7a51f0864de68c12996762fba2c93023881bbd2001b42088773230bcec4639f5d6d478b3ed2652a67cc45a20ff23fff0adb0a232c1adbd44ed7bdb2fd9956241.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-id="10" tvg-name="T SPORTS" tvg-logo="https://i.postimg.cc/PfWvcMyz/T-Sports2.png" group-title="Sports",T SPORTS
+https://go.skym3u.dev/live/aac2/8d669aa436fead4bdda182df249192cc08e8cd122cb27cd59f4441e9edadee6faa6d2028df7ceb387fbe36383e3d68111d6408f6349363baa9b59263a4ae193f7b6bb1ac515b8779d0e3d2ec7273d5fffd62a3d408dece7c43ef0cc45c5324.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-id="11" tvg-name="T SPORTS HD" tvg-logo="https://i.postimg.cc/j24W7sCV/T-Sports.png" group-title="Sports",T SPORTS HD
+https://go.skym3u.dev/live/aac2/a85e35263baa1d69233762f03de5235eb443df4f9f55781fcd2d39a61f97150317a5c9698af6d901b16606d061991d9a89c40f97679ec25807ef4402ba1fd4612d6cee6b6c28f999758efd3613fd769533884afeecbe11d7efff01db269f75.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-id="12" tvg-name="SONY SPORTS TEN 1 HD" tvg-logo="https://i.postimg.cc/J48Z4FtV/Sony-Ten-1-HD.jpg" group-title="Sports",SONY SPORTS TEN 1 HD
+https://go.skym3u.dev/live/aac2/24df007dc98563c34fd4252b8af1d0c14b7ab4591370edc1ff27566caa875563fb1d0266662ebe9b8229d7974d76df6837b702fd4895fa7081c2e8badb3d337a6a6a5c936ed478c25ebea8e1318f46ea698b7f7f3e884945d029b7d0fec610.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-id="13" tvg-name="SONY SPORTS TEN 2 HD" tvg-logo="https://i.postimg.cc/FHsS0JjV/Sony-Ten-2-HD.jpg" group-title="Sports",SONY SPORTS TEN 2 HD
+https://go.skym3u.dev/live/aac2/e6b2e651c06a557e02b34b828a86cf2bddb4b662be6f086edc46212215204a3f214f5bab3046c77c3e0a78c0d2a3499812971f9fceb1337459a51b840277d9174ceef55704ea7bab0ae5b57adc5e711a3eea3bb63be7b1c046a02be27fc496.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-id="14" tvg-name="SONY SPORTS TEN 3 HD" tvg-logo="https://i.postimg.cc/SxTMdNrB/Sony-Ten-3-HD.jpg" group-title="Sports",SONY SPORTS TEN 3 HD
+https://go.skym3u.dev/live/aac2/f0518fcd56c77ca0d055ccf53a7d79ef2e537d3d7e88766d5b7e6cf6d2c2796dfcfe4ef224c47374bfde5b323923d5726ea1cfc391d1631a85702ae958c15419847bc7ff15445ccc155132fadd02399631c8da80ca9fd32f9f45a80e0b124f.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-id="15" tvg-name="SONY SPORTS TEN 5 HD" tvg-logo="https://i.postimg.cc/7L5TW8tJ/Sony-Ten-5-HD.jpg" group-title="Sports",SONY SPORTS TEN 5 HD
+https://go.skym3u.dev/live/aac2/fe47bda1e3e975e7bdafc948e000a87d0bb28453f5fea5eced8f33e9cd0e3ba39915e05636ab904347391f080a4eaf02ac3d053281f79ed3d645f4d73a102fb8074c666d281e2b12cb77c0a091cd7cc80397894955c7b926e63133f43d028d.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-id="16" tvg-name="EUROSPORT HD" tvg-logo="https://i.postimg.cc/WpdTqpF0/Eurosport.png" group-title="Sports",EUROSPORT HD
+https://go.skym3u.dev/live/aac2/a031dfd870228b94865b49ce29222d92a65f5543600d5ab6a0a981d4422a6465fa095112152d9b4298456c4a0e82686fbe369d8529a0d1f9e8030d9874cbd4311253bb5474cf2982e098a307c89940a80ed5cbabe9e638aca0fe905e4390e3.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-id="17" tvg-name="A SPORTS HD" tvg-logo="https://i.postimg.cc/HncZYhLk/A-Sports.png" group-title="Sports",A SPORTS HD
+https://go.skym3u.dev/live/aac2/eedf26a1cf97ad6db04988cb151262e16f8a25b7fa51fc77241f1ea43bd2b681c944952a4c95948d7e310604773b511e5ecc0031177c225e0a0b667ff6219b1d6baa1d7c7cbf932e15f46c26238b0907a1c7ecac36e4cd42d869538a910d9b.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-id="18" tvg-name="TEN SPORTS HD" tvg-logo="https://i.postimg.cc/DZzpDZk4/Ten-Sports.png" group-title="Sports",TEN SPORTS HD
+https://go.skym3u.dev/live/aac2/8112f3e0b8de69fe5e7299c23518d1fb0156f41c1d5bbcb91c0b9773f69d25b0e8075964201da1677e4972deca60edc093e0bca198034948c0e3ef67e206b3e2a7e154cfd0090fcf2de4c0362489e35d1a60f671a9687cedf91cb8642920de.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-id="19" tvg-name="TEN CRICKET" tvg-logo="https://i.postimg.cc/26X9fDrJ/ten-cricket.png" group-title="Sports",TEN CRICKET
+https://go.skym3u.dev/live/aac2/8c8887d67714fd9e01a4429f774fefb12eeb1e7ee9484e47ea984df275fdf66a51113c61f7b22284ea0beb306034fe9b42a8cfc8b4730210d7a63ac85a3688ccc22ae8550196582959cf2ebe03d8242fab6dab0ceed589224ee67e31d0cad1.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-id="20" tvg-name="GEO SUPER" tvg-logo="https://i.postimg.cc/52wrQTSg/GEO-SUPER.png" group-title="Sports",GEO SUPER
+https://go.skym3u.dev/live/aac2/2d3321b18d37f2354b06f011bf67536ac7adf14ba3d1290eccb2c4bf6e6dfe605efb707d73988f248aa35d20034beab04f4d68b301c17816f337cbf498b85c0898c9afffb851d7a3b7cc976aa0438707582602833656b2323a06699188d3d8.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-id="21" tvg-name="PTV SPORTS" tvg-logo="https://i.postimg.cc/3rcVsgwY/PTV-Sports.jpg" group-title="Sports",PTV SPORTS
+https://go.skym3u.dev/live/aac2/3133043e987b215ac2f90b7ca2511fc609f8f8d03d2bebf4aa7a639ba52eacf6d4139ccd4e37faa3ca025941a27aa62811f9571b7b86853e77107d187e536b3a70d9293fccdc3074eb466a8218bdadbf58b1f442a66488dbc3b1395b9d5afc.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-id="22" tvg-name="CRICBUZZ" tvg-logo="https://i.postimg.cc/VvdTSNKN/CRICBUZZ.webp" group-title="Sports",CRICBUZZ
+https://go.skym3u.dev/live/aac2/36170453e10dc75a7a5f9887ba30c62239b098b99827b8853413d57416754da49dc4ae9d5aeedd5d073d14116848adf72639481c0b599db4b73d974232614ba83eb4b82d0db7a79b61ba97dc74b36e27df3a4154f32dbc207d5b92b9e0c25e.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-id="24" tvg-name="WILLOW 2" tvg-logo="https://i.postimg.cc/CKpVWbmd/WILLOW-SPORTS.png" group-title="Sports",WILLOW 2
+https://go.skym3u.dev/live/aac2/1408d5cffb575ba0e8b50f74d07076d0271ede6c2a7af2f577cc1852d75fcf6a7b48ded21d6b133a949e894e1a6ab2df943643b01e1692943a66597da7168e83df489bebae3df4f5e765957666c817e1814518bd9197f9cf3c710e5373e0ee.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-id="25" tvg-name="SKY SPORTS CRICKET" tvg-logo="https://i.postimg.cc/SRvBV9nN/SKY-SPORTS-CRICKET.png" group-title="Sports",SKY SPORTS CRICKET
+https://go.skym3u.dev/live/aac2/820bceb0c7389497f80456697d9bca7630944a440fc0a918cc09479c57491320f0e3464077927e2266610f6d36397a742682c6b5bf5fc20f7a9a574a7851c885e2faaf00b88eee468867b8e79694c6c18d9d48aa9685004a884dd97a99d2b7.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-id="26" tvg-name="FOX SPORTS CRICKET" tvg-logo="https://i.postimg.cc/XvktmmZY/fox-cricket.png" group-title="Sports",FOX SPORTS CRICKET
+https://go.skym3u.dev/live/aac2/b27bfdc30f8f384512504541af77e69b55041b091096d18a01b2be55475099eb2d0ed47e11964c4ef6535580684327c43a9b11d7550123af136ee17e42aa9a80a4027f8019feb6deed7c2b711311d1e71f117338326471d63101a0fa713e5f.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-id="27" tvg-name="TNT SPORTS 1 HD" tvg-logo="https://i.postimg.cc/zvdkSTXs/TNT-Sports-1.png" group-title="Sports",TNT SPORTS 1 HD
+https://go.skym3u.dev/live/aac2/9e805d0f019d5be88cad58e5f547d880858fd2b4885095447b6032ef85dd2d0dd7b52a5d5ca803a0f1bc187ae6b111d558a768593d3cf1496154d4049685b956cad005f72c3035ceec2b6f8660f96be591b99dc0937568ff8a8407fdabbd22.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-id="28" tvg-name="TNT SPORTS 2 HD" tvg-logo="https://i.postimg.cc/tghtvK48/TNT-Sports-2.png" group-title="Sports",TNT SPORTS 2 HD
+https://go.skym3u.dev/live/aac2/d09c312db274435da550b4ce0abed84cb98b75bfcf5e0805f7f904c8dfaec5d6c2cddf08ab435e90b275e3a4cefba238baf59bbb7b6180551e02b5716bd263c1606f60f3f581dfa5877f156051eb946d58d0e3a1fdb73f89dec634e8e9751c.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-id="29" tvg-name="TNT SPORTS 3 HD" tvg-logo="https://i.postimg.cc/Wp9my6s3/TNT-Sports-3.png" group-title="Sports",TNT SPORTS 3 HD
+https://go.skym3u.dev/live/aac2/fd29b922b6e76e8d911a86c5418ead559eda52f6e619c85c463a87bb07f344162f3f6019859afd50ba72e009f9735a67ce51d7f792afafda7ac13cd54d21551bb144cf99bfb6823fc2c97810213f7a3a88441ff0692ada5b65012ade53cb6f.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-id="30" tvg-name="BEIN SPORTS 1 HD" tvg-logo="https://i.postimg.cc/rFLZ8Nvc/BEIN-SPORTS-1.png" group-title="Sports",BEIN SPORTS 1 HD
+https://go.skym3u.dev/live/aac2/bff8907a680a7b15f9c20c9e05339f4f66c373dc033e2b1059aa02cfbf766a08d74b3d5f3f6594dc410edbfd6b51a414b9ac718867ae7729a297fe49bb012352faf0b5db8045efd79d6be8dd6366cf14dcbe2a3629cd2038a24923cd6ae0e7.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-id="31" tvg-name="BEIN SPORTS 2 HD" tvg-logo="https://i.postimg.cc/PqcK0Wm9/BEIN-SPORTS-2.png" group-title="Sports",BEIN SPORTS 2 HD
+https://go.skym3u.dev/live/aac2/9ad9bdd36a2883619d5cdc9d19cd3a0a8e8ad93126aefe0ce06594439bcfbc69e030fc6cc3bf41b8c7b31c5172788bfbd22c145e4d555a2a16c07b353140dfcace3e8032b39d25880fef93ce29b54ca6dc1cb7478c4407d2c5a5be07bd2e1c.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-id="32" tvg-name="BEIN SPORTS 3 HD" tvg-logo="https://i.postimg.cc/ZnPc9X15/BEIN-SPORTS-3.png" group-title="Sports",BEIN SPORTS 3 HD
+https://go.skym3u.dev/live/aac2/4fda9da5e53faac0956adacd652a3b7e70f8946ef57ccde791868476e04b0aff70d7ea601b22a3a78caba13364a887ec06c54c97d85fcfcf0f85bb3d5d073baf6f695872fd2e15f7b7298a2cee71ef8781d378d55378d8df418f6cbb62f1ac.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-id="33" tvg-name="BEIN SPORTS ARABIC HD" tvg-logo="https://i.postimg.cc/QCqQN1TJ/BEIN-SPORTS-ARABIC.png" group-title="Sports",BEIN SPORTS ARABIC HD
+https://go.skym3u.dev/live/aac2/0ebd26e4e4e366010318f3ac8eba16f0f60364cdf0b76aa9afc5e0a160a4cf951d3671e9fd57a1f95fc9a62cbd5fa0a771a30409657aacd9f36ad523e8cfd1a746959ea3b2d0dee41d13438c88910e43530ba7f880d006301d49e85e3de5e1.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-id="34" tvg-name="BEIN SPORTS EXTRA HD" tvg-logo="https://i.postimg.cc/NF23WG2g/Be-IN-Sports-XTRA.png" group-title="Sports",BEIN SPORTS EXTRA HD
+https://go.skym3u.dev/live/aac2/52036bd5a6cd73858cea7f461133e9abf990592fda2e70877a00615b22830789459ec3b6786c7e94473e123f535d78e1f2b15c8db6d08b0992965c9ad32b2b34e2cf96469a0bd9565dbed8f26203ded5d4eb046f9bc0dbd5ff6b297b86fddf.m3u8?s=e132&id=4kp7uu.m3u
+#EXTINF:-1 tvg-id="35" tvg-name="UNITE8 SPORTS 1 HD" tvg-logo="https://i.postimg.cc/nhVXfN2N/Unite8-Sports-1.png" group-title="Sports",UNITE8 SPORTS 1 HD
+https://go.skym3u.dev/live/aac2/771ab451d4d64f69830c2985719a5e2729d2b140ee6ecf2896a14cfde576dc7a8782b44dbc05b925c8b6aae5048a4bf36c8f5b9f3d0785cac08a57bfba00e80ea80442853752a882496f34d71194b1b387f447263927c3be4a056fafa476eb.m3u8?s=e132&id=4kp7uu.m3u
