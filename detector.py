@@ -53,7 +53,7 @@ def classify(url, content_type=""):
     if not valid_url(url) or SKIP_RE.search(url):
         return None
     if MANIFEST_RE.search(url) or "mpegurl" in ctype or "dash+xml" in ctype:
-        if DASH_CENC_RE.search(url) or re.search(r"/cenc\\.mpd(?:$|[?#])", url, re.I):
+        if DASH_CENC_RE.search(url) or re.search(r"/cenc\.mpd(?:$|[?#])", url, re.I):
             return "encrypted_dash_manifest"
         return "manifest"
     if SEGMENT_RE.search(url) or "video/mp4" in ctype or "video/webm" in ctype:
