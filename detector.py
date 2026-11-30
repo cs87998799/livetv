@@ -1,7 +1,7 @@
 """
 Rangdhonu public stream URL detector.
-Records only media URLs exposed during ordinary, unauthenticated browsing.
-Does not bypass login, subscriptions, DRM, geo-blocks, or access controls.
+Records media requests exposed during ordinary public browsing.
+It does not bypass login, subscriptions, DRM, geo-blocks, or access controls.
 """
 import asyncio
 import json
@@ -10,9 +10,8 @@ from datetime import datetime, timezone
 from urllib.parse import urlparse
 from playwright.async_api import async_playwright
 
-START_URL = "https://livesports.rangdhonu.live/"
 PORTAL_URLS = [
-    START_URL,
+    "https://livesports.rangdhonu.live/",
     "https://sonylivbd.indiansserials.com/",
     "https://willowtv.rangdhonu.live/",
     "https://primesports.indiansserials.com/",
@@ -21,20 +20,27 @@ PORTAL_URLS = [
 OUTPUT_M3U = "rangdhonu_playlist.m3u"
 OUTPUT_JSON = "detected_streams.json"
 
-MEDIA_RE = re.compile(r"\.(?:m3u8|mpd|mp4|m4v|webm)(?:$|[?#])", re.I)
-SKIP_RE = re.compile(r"(google-analytics|doubleclick|segment|\.ts(?:$|\?)|\.m4s(?:$|\?))", re.I)
+MANIFEST_RE = re.compile(r"\.(?:m3u8|mpd)(?:$|[?#])", re.I)
+SEGMENT_RE = re.compile(r"\.(?:mp4|m4v|webm|m4s|ts)(?:$|[?#])", re.I)
+DASH_CENC_RE = re.compile(r"/dash/enc/|cenc_video", re.I)
+SKIP_RE = re.compile(r"(google-analytics|doubleclick)", re.I)
 
-def candidate(url):
+def valid_url(url):
     try:
-        parsed = urlparse(url)
-        return (
-            parsed.scheme in ("http", "https")
-            and bool(parsed.netloc)
-            and bool(MEDIA_RE.search(url))
-            and not SKIP_RE.search(url)
-        )
+        p = urlparse(url)
+        return p.scheme in ("http", "https") and bool(p.netloc)
     except Exception:
         return False
+
+def classify(url, content_type=""):
+    ctype = (content_type or "").lower()
+    if not valid_url(url) or SKIP_RE.search(url):
+        return None
+    if MANIFEST_RE.search(url) or "mpegurl" in ctype or "dash+xml" in ctype:
+        return "manifest"
+    if SEGMENT_RE.search(url) or "video/mp4" in ctype or "video/webm" in ctype:
+        return "encrypted_dash_segment" if DASH_CENC_RE.search(url) else "media_segment"
+    return None
 
 async def inspect_page(browser, url, found):
     context = await browser.new_context(
@@ -45,14 +51,15 @@ async def inspect_page(browser, url, found):
     page = await context.new_page()
 
     def save(url_value, status=None, content_type=""):
-        media_type = (content_type or "").lower()
-        is_media_type = any(token in media_type for token in (
-            "mpegurl", "vnd.apple.mpegurl", "dash+xml", "video/mp4",
-            "video/webm", "application/octet-stream"
-        ))
-        if candidate(url_value) or (url_value.startswith(("http://", "https://")) and is_media_type):
+        kind = classify(url_value, content_type)
+        if kind:
             found[url_value] = {
                 "url": url_value,
+                "kind": kind,
+                "format": ("DASH" if kind == "manifest" and
+                           (".mpd" in url_value.lower() or
+                            "dash+xml" in (content_type or "").lower())
+                           else "HLS" if kind == "manifest" else None),
                 "status": status,
                 "content_type": content_type,
                 "source_page": page.url,
@@ -65,15 +72,13 @@ async def inspect_page(browser, url, found):
 
     try:
         await page.goto(url, wait_until="domcontentloaded", timeout=60000)
-        await page.wait_for_timeout(8000)
+        await page.wait_for_timeout(10000)
         print(f"Loaded page: {page.url}")
         print(f"Frames: {[frame.url for frame in page.frames]}")
 
-        # Click only public navigation, filters, and event/watch controls.
         labels = re.compile(
             r"^(all|live|live now|upcoming|football|cricket|watch|play|"
-            r"watch now|view|match|event|sony.?liv|willow|prime sports)$",
-            re.I
+            r"watch now|view|match|event|sony.?liv|willow|prime sports)$", re.I
         )
         controls = page.locator("button, a, [role='button']")
         total = min(await controls.count(), 80)
@@ -90,8 +95,7 @@ async def inspect_page(browser, url, found):
             except Exception:
                 continue
 
-        # Let player/network requests settle after public controls are selected.
-        await page.wait_for_timeout(20000)
+        await page.wait_for_timeout(25000)
         print(f"Finished page: {page.url}; frames: {[frame.url for frame in page.frames]}")
     except Exception as exc:
         print(f"Warning inspecting {url}: {exc}")
@@ -107,24 +111,31 @@ async def main():
         await browser.close()
 
     records = sorted(found.values(), key=lambda item: item["url"])
+    manifests = [item for item in records if item["kind"] == "manifest"]
+    segments = [item for item in records if item["kind"] != "manifest"]
+
     with open(OUTPUT_JSON, "w", encoding="utf-8") as output:
         json.dump({
             "checked_at_utc": datetime.now(timezone.utc).isoformat(),
-            "count": len(records),
+            "manifest_count": len(manifests),
+            "segment_count": len(segments),
             "streams": records,
         }, output, indent=2, ensure_ascii=False)
 
+    # Only complete HLS/DASH manifests belong in an M3U playlist.
+    # Individual MP4/CENC segments are diagnostic data, not playable entries.
     with open(OUTPUT_M3U, "w", encoding="utf-8") as output:
         output.write("#EXTM3U\n")
-        for index, item in enumerate(records, 1):
+        for index, item in enumerate(manifests, 1):
             host = urlparse(item["url"]).netloc
             output.write(
                 f'#EXTINF:-1 group-title="Rangdhonu",'
-                f'Rangdhonu Stream {index} ({host})\n'
+                f'Rangdhonu {item.get("format", "Stream")} {index} ({host})\n'
             )
             output.write(item["url"] + "\n")
 
-    print(f"Detected {len(records)} publicly exposed media URLs.")
+    print(f"Detected {len(manifests)} public HLS/DASH manifests.")
+    print(f"Observed {len(segments)} media segments (diagnostics only).")
 
 if __name__ == "__main__":
     asyncio.run(main())
