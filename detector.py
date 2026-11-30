@@ -20,6 +20,18 @@ PORTAL_URLS = [
 OUTPUT_M3U = "rangdhonu_playlist.m3u"
 OUTPUT_JSON = "detected_streams.json"
 
+SOURCE_NAMES = {
+    "livesports.rangdhonu.live": "Rangdhonu Live Sports",
+    "sonylivbd.indiansserials.com": "SonyLIV",
+    "willowtv.rangdhonu.live": "Willow TV",
+    "primesports.indiansserials.com": "Prime Sports",
+    "sports.indiansserials.com": "Sports",
+}
+
+def source_name(url):
+    host = (urlparse(url).hostname or "").lower()
+    return SOURCE_NAMES.get(host, host or "Unknown stream")
+
 # Manifest observed from the user's ordinary Prime Sports browser session.
 # Kept in reports across scheduled scans; this is encrypted DASH, not a
 # directly playable clear HLS/M3U entry.
@@ -32,6 +44,8 @@ KNOWN_STREAMS = [
         "status": None,
         "content_type": "application/dash+xml (observed URL)",
         "source_page": "https://primesports.indiansserials.com/",
+        "stream_name": "Prime Sports",
+        "page_title": None,
         "detection_source": "user_browser_capture",
     }
 ]
@@ -82,6 +96,8 @@ async def inspect_page(browser, url, found):
                 "status": status,
                 "content_type": content_type,
                 "source_page": page.url,
+                "stream_name": source_name(page.url),
+                "page_title": None,
                 "detection_source": "automated_browser_observation",
                 "_observed_this_run": True,
             }
@@ -95,6 +111,16 @@ async def inspect_page(browser, url, found):
         await page.goto(url, wait_until="domcontentloaded", timeout=60000)
         await page.wait_for_timeout(10000)
         print(f"Loaded page: {page.url}")
+        try:
+            page_title = (await page.title()).strip()
+            if page_title:
+                for entry in found.values():
+                    if entry.get("source_page") == page.url:
+                        entry["page_title"] = page_title
+                        # Keep the known portal label as stream_name; page_title
+                        # is additional context, not necessarily a channel name.
+        except Exception:
+            pass
         print(f"Frames: {[frame.url for frame in page.frames]}")
 
         labels = re.compile(
@@ -146,6 +172,11 @@ async def main():
 
     for item in KNOWN_STREAMS:
         found.setdefault(item["url"], item)
+
+    # Backfill readable names for older retained records.
+    for item in found.values():
+        item.setdefault("stream_name", source_name(item.get("source_page", "")))
+        item.setdefault("page_title", None)
 
     checked_at = datetime.now(timezone.utc).isoformat()
     records = []
