@@ -29,22 +29,31 @@ SOURCE_NAMES = {
 }
 
 def extract_match_metadata(page):
-    """Read match labels exposed in the public page DOM; no API/auth bypass."""
+    """Read publicly rendered event cards and schedules from the page DOM."""
     script = r"""() => {
-      const clean = s => (s || '').replace(/\\s+/g, ' ').trim();
+      const clean = s => (s || '').replace(/\s+/g, ' ').trim();
       const title = clean(document.querySelector('meta[property="og:title"]')?.content || document.title);
-      const nodes = [...document.querySelectorAll('h1,h2,h3,[class*="match" i],[class*="event" i],[class*="fixture" i],[class*="title" i]')];
-      const labels = nodes.map(n => clean(n.innerText || n.textContent)).filter(s => s && s.length < 140);
-      const body = clean(document.body?.innerText || '').slice(0, 30000);
-      const candidates = [...labels, ...body.split(/\\n+/).map(clean).filter(s => s.length < 120), title];
-      const match = candidates.find(s => /\\b(vs\\.?|versus)\\b/i.test(s) && /[a-z]{2}/i.test(s));
-      const live = /\\blive\\b|\\bnow playing\\b|\\bin progress\\b/i.test(body);
-      return { title, match_name: match || null, status: match && live ? 'LIVE' : null };
+      const selectors = 'article, li, [class*="match" i], [class*="event" i], [class*="fixture" i], [class*="game" i], [class*="schedule" i], [class*="card" i]';
+      const nodes = [...document.querySelectorAll(selectors)];
+      const candidates = nodes.map(n => clean(n.innerText || n.textContent))
+        .filter(s => s && s.length >= 8 && s.length <= 260);
+      const lines = (document.body?.innerText || '').split(/\n+/).map(clean)
+        .filter(s => s && s.length >= 5 && s.length <= 160);
+      const all = [...new Set([...candidates, ...lines])];
+      const events = [];
+      for (const raw of all) {
+        if (!/\b(vs\.?|versus|v)\b/i.test(raw)) continue;
+        if (/cookie|privacy|terms|sign in|subscribe/i.test(raw)) continue;
+        const status = /\blive\b|\bnow playing\b|\bin progress\b/i.test(raw) ? 'LIVE' :
+          /\b(upcoming|scheduled|starts? in|tomorrow)\b/i.test(raw) ? 'SCHEDULED' : 'UNKNOWN';
+        events.push({match_name: raw, status, raw_text: raw});
+      }
+      return {title, events: events.slice(0, 80)};
     }""";
     try:
         return page.evaluate(script)
     except Exception:
-        return {"title": None, "match_name": None, "status": None}
+        return {"title": None, "events": []}
 
 def source_name(url):
     host = (urlparse(url).hostname or "").lower()
@@ -92,7 +101,7 @@ def classify(url, content_type=""):
         return "encrypted_dash_segment" if DASH_CENC_RE.search(url) else "media_segment"
     return None
 
-async def inspect_page(browser, url, found):
+async def inspect_page(browser, url, found, events):
     context = await browser.new_context(
         viewport={"width": 1365, "height": 900},
         user_agent=("Mozilla/5.0 (X11; Linux x86_64) "
@@ -130,14 +139,12 @@ async def inspect_page(browser, url, found):
         await page.wait_for_timeout(10000)
         print(f"Loaded page: {page.url}")
         match_meta = await extract_match_metadata(page)
-        print(f"Page match metadata: {match_meta}")
+        print(f"Page event metadata: {match_meta}")
+        for ev in match_meta.get("events", []):
+            events.append({"stream_name": source_name(page.url), "source_page": page.url, **ev})
         for entry in found.values():
             if entry.get("source_page") == page.url:
                 entry["page_title"] = match_meta.get("title")
-                if match_meta.get("match_name"):
-                    entry["match_name"] = match_meta["match_name"]
-                if match_meta.get("status"):
-                    entry["status"] = match_meta["status"]
         print(f"Frames: {[frame.url for frame in page.frames]}")
 
         labels = re.compile(
@@ -162,14 +169,12 @@ async def inspect_page(browser, url, found):
         await page.wait_for_timeout(25000)
         # Re-check after the player and live-event widgets have had time to render.
         match_meta = await extract_match_metadata(page)
-        print(f"Final page match metadata: {match_meta}")
+        print(f"Final page event metadata: {match_meta}")
+        for ev in match_meta.get("events", []):
+            events.append({"stream_name": source_name(page.url), "source_page": page.url, **ev})
         for entry in found.values():
             if entry.get("source_page") == page.url:
                 entry["page_title"] = match_meta.get("title") or entry.get("page_title")
-                if match_meta.get("match_name"):
-                    entry["match_name"] = match_meta["match_name"]
-                if match_meta.get("status"):
-                    entry["status"] = match_meta["status"]
         print(f"Finished page: {page.url}; frames: {[frame.url for frame in page.frames]}")
     except Exception as exc:
         print(f"Warning inspecting {url}: {exc}")
@@ -191,11 +196,19 @@ async def main():
         pass
 
     found = {}
+    events = []
     async with async_playwright() as p:
         browser = await p.chromium.launch()
         for url in PORTAL_URLS:
-            await inspect_page(browser, url, found)
+            await inspect_page(browser, url, found, events)
         await browser.close()
+
+    # Deduplicate event cards by provider + normalized visible match text.
+    unique_events = {}
+    for event in events:
+        key = (event["stream_name"], re.sub(r"\\s+", " ", event["match_name"]).lower())
+        unique_events[key] = event
+    events = sorted(unique_events.values(), key=lambda e: (e["stream_name"], e["match_name"]))
 
     for item in KNOWN_STREAMS:
         found.setdefault(item["url"], item)
@@ -238,6 +251,8 @@ async def main():
             "manifest_count": len(manifests),
             "encrypted_dash_manifest_count": len(encrypted_manifests),
             "segment_count": len(segments),
+            "event_count": len(events),
+            "events": events,
             "streams": records,
         }, output, indent=2, ensure_ascii=False)
 
