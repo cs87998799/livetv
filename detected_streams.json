@@ -1,8 +1,8 @@
 {
-  "checked_at_utc": "2026-12-07T10:10:30.447571+00:00",
+  "checked_at_utc": "2026-12-07T23:58:08.207861+00:00",
   "manifest_count": 0,
-  "encrypted_dash_manifest_count": 2,
-  "segment_count": 6,
+  "encrypted_dash_manifest_count": 3,
+  "segment_count": 12,
   "event_count": 114,
   "events": [
     {
@@ -29,6 +29,13 @@
     {
       "stream_name": "SonyLIV",
       "source_page": "https://sonylivbd.indiansserials.com/",
+      "match_name": "Barcelona vs. Manchester City",
+      "status": "UNKNOWN",
+      "raw_text": "Barcelona vs. Manchester City"
+    },
+    {
+      "stream_name": "SonyLIV",
+      "source_page": "https://sonylivbd.indiansserials.com/",
       "match_name": "Bayern Munich vs Slavia Praha - MD 6 - 8 Dec 2026",
       "status": "UNKNOWN",
       "raw_text": "Bayern Munich vs Slavia Praha - MD 6 - 8 Dec 2026"
@@ -39,13 +46,6 @@
       "match_name": "Borussia Dortmund vs Inter Milan - 10 Dec 2026",
       "status": "UNKNOWN",
       "raw_text": "Borussia Dortmund vs Inter Milan - 10 Dec 2026"
-    },
-    {
-      "stream_name": "SonyLIV",
-      "source_page": "https://sonylivbd.indiansserials.com/",
-      "match_name": "FC Barcelona vs Manchester City - 9 Dec 2026",
-      "status": "UNKNOWN",
-      "raw_text": "FC Barcelona vs Manchester City - 9 Dec 2026"
     },
     {
       "stream_name": "SonyLIV",
@@ -71,16 +71,16 @@
     {
       "stream_name": "SonyLIV",
       "source_page": "https://sonylivbd.indiansserials.com/",
-      "match_name": "Napoli vs Club Brugge - 9 Dec 2026",
+      "match_name": "Napoli vs Club Brugge - MD 6 - 8 Dec 2026",
       "status": "UNKNOWN",
-      "raw_text": "Napoli vs Club Brugge - 9 Dec 2026"
+      "raw_text": "Napoli vs Club Brugge - MD 6 - 8 Dec 2026"
     },
     {
       "stream_name": "SonyLIV",
       "source_page": "https://sonylivbd.indiansserials.com/",
-      "match_name": "Napoli vs Club Brugge - MD 6 - 8 Dec 2026",
+      "match_name": "Napoli vs. Club Brugge",
       "status": "UNKNOWN",
-      "raw_text": "Napoli vs Club Brugge - MD 6 - 8 Dec 2026"
+      "raw_text": "Napoli vs. Club Brugge"
     },
     {
       "stream_name": "SonyLIV",
@@ -134,6 +134,13 @@
     {
       "stream_name": "SonyLIV",
       "source_page": "https://sonylivbd.indiansserials.com/",
+      "match_name": "SONYLIV SPORTS Barcelona vs. Manchester City VIEW INFO",
+      "status": "UNKNOWN",
+      "raw_text": "SONYLIV SPORTS Barcelona vs. Manchester City VIEW INFO"
+    },
+    {
+      "stream_name": "SonyLIV",
+      "source_page": "https://sonylivbd.indiansserials.com/",
       "match_name": "SONYLIV SPORTS Bayern Munich vs Slavia Praha - MD 6 - 8 Dec 2026 VIEW INFO",
       "status": "UNKNOWN",
       "raw_text": "SONYLIV SPORTS Bayern Munich vs Slavia Praha - MD 6 - 8 Dec 2026 VIEW INFO"
@@ -144,13 +151,6 @@
       "match_name": "SONYLIV SPORTS Borussia Dortmund vs Inter Milan - 10 Dec 2026 VIEW INFO",
       "status": "UNKNOWN",
       "raw_text": "SONYLIV SPORTS Borussia Dortmund vs Inter Milan - 10 Dec 2026 VIEW INFO"
-    },
-    {
-      "stream_name": "SonyLIV",
-      "source_page": "https://sonylivbd.indiansserials.com/",
-      "match_name": "SONYLIV SPORTS FC Barcelona vs Manchester City - 9 Dec 2026 VIEW INFO",
-      "status": "UNKNOWN",
-      "raw_text": "SONYLIV SPORTS FC Barcelona vs Manchester City - 9 Dec 2026 VIEW INFO"
     },
     {
       "stream_name": "SonyLIV",
@@ -176,16 +176,16 @@
     {
       "stream_name": "SonyLIV",
       "source_page": "https://sonylivbd.indiansserials.com/",
-      "match_name": "SONYLIV SPORTS Napoli vs Club Brugge - 9 Dec 2026 VIEW INFO",
+      "match_name": "SONYLIV SPORTS Napoli vs Club Brugge - MD 6 - 8 Dec 2026 VIEW INFO",
       "status": "UNKNOWN",
-      "raw_text": "SONYLIV SPORTS Napoli vs Club Brugge - 9 Dec 2026 VIEW INFO"
+      "raw_text": "SONYLIV SPORTS Napoli vs Club Brugge - MD 6 - 8 Dec 2026 VIEW INFO"
     },
     {
       "stream_name": "SonyLIV",
       "source_page": "https://sonylivbd.indiansserials.com/",
-      "match_name": "SONYLIV SPORTS Napoli vs Club Brugge - MD 6 - 8 Dec 2026 VIEW INFO",
+      "match_name": "SONYLIV SPORTS Napoli vs. Club Brugge VIEW INFO",
       "status": "UNKNOWN",
-      "raw_text": "SONYLIV SPORTS Napoli vs Club Brugge - MD 6 - 8 Dec 2026 VIEW INFO"
+      "raw_text": "SONYLIV SPORTS Napoli vs. Club Brugge VIEW INFO"
     },
     {
       "stream_name": "SonyLIV",
@@ -260,6 +260,34 @@
     {
       "stream_name": "SonyLIV",
       "source_page": "https://sonylivbd.indiansserials.com/",
+      "match_name": "◷ UPCOMING Live at 11:10 PM BDT SONYLIV SPORTS Viking FK vs Feyenoord - MD 6 - 8 Dec 2026 VIEW INFO",
+      "status": "LIVE",
+      "raw_text": "◷ UPCOMING Live at 11:10 PM BDT SONYLIV SPORTS Viking FK vs Feyenoord - MD 6 - 8 Dec 2026 VIEW INFO"
+    },
+    {
+      "stream_name": "SonyLIV",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "match_name": "◷ UPCOMING Live at 11:10 PM BDT SONYLIV SPORTS Villarreal vs. Sabah VIEW INFO",
+      "status": "LIVE",
+      "raw_text": "◷ UPCOMING Live at 11:10 PM BDT SONYLIV SPORTS Villarreal vs. Sabah VIEW INFO"
+    },
+    {
+      "stream_name": "SonyLIV",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "match_name": "◷ UPCOMING Live at 6:25 PM BDT SONYLIV SPORTS Napoli vs Club Brugge - MD 6 - 8 Dec 2026 VIEW INFO",
+      "status": "LIVE",
+      "raw_text": "◷ UPCOMING Live at 6:25 PM BDT SONYLIV SPORTS Napoli vs Club Brugge - MD 6 - 8 Dec 2026 VIEW INFO"
+    },
+    {
+      "stream_name": "SonyLIV",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "match_name": "◷ UPCOMING Live at 8:25 PM BDT SONYLIV SPORTS Bayern Munich vs Slavia Praha - MD 6 - 8 Dec 2026 VIEW INFO",
+      "status": "LIVE",
+      "raw_text": "◷ UPCOMING Live at 8:25 PM BDT SONYLIV SPORTS Bayern Munich vs Slavia Praha - MD 6 - 8 Dec 2026 VIEW INFO"
+    },
+    {
+      "stream_name": "SonyLIV",
+      "source_page": "https://sonylivbd.indiansserials.com/",
       "match_name": "◷ UPCOMING Thu, Dec 10 1:25 AM BDT SONYLIV SPORTS Borussia Dortmund vs Inter Milan - 10 Dec 2026 VIEW INFO",
       "status": "SCHEDULED",
       "raw_text": "◷ UPCOMING Thu, Dec 10 1:25 AM BDT SONYLIV SPORTS Borussia Dortmund vs Inter Milan - 10 Dec 2026 VIEW INFO"
@@ -267,121 +295,93 @@
     {
       "stream_name": "SonyLIV",
       "source_page": "https://sonylivbd.indiansserials.com/",
-      "match_name": "◷ UPCOMING Tomorrow 11:10 PM BDT SONYLIV SPORTS Viking FK vs Feyenoord - MD 6 - 8 Dec 2026 VIEW INFO",
+      "match_name": "◷ UPCOMING Tomorrow 11:10 PM BDT SONYLIV SPORTS Real Betis vs Como - 9 Dec 2026 VIEW INFO",
       "status": "SCHEDULED",
-      "raw_text": "◷ UPCOMING Tomorrow 11:10 PM BDT SONYLIV SPORTS Viking FK vs Feyenoord - MD 6 - 8 Dec 2026 VIEW INFO"
+      "raw_text": "◷ UPCOMING Tomorrow 11:10 PM BDT SONYLIV SPORTS Real Betis vs Como - 9 Dec 2026 VIEW INFO"
     },
     {
       "stream_name": "SonyLIV",
       "source_page": "https://sonylivbd.indiansserials.com/",
-      "match_name": "◷ UPCOMING Tomorrow 11:10 PM BDT SONYLIV SPORTS Villarreal vs. Sabah VIEW INFO",
+      "match_name": "◷ UPCOMING Tomorrow 11:10 PM BDT SONYLIV SPORTS Slovan Bratislava vs FC Shakhtar Donetsk - 9 Dec 2026 VIEW INFO",
       "status": "SCHEDULED",
-      "raw_text": "◷ UPCOMING Tomorrow 11:10 PM BDT SONYLIV SPORTS Villarreal vs. Sabah VIEW INFO"
+      "raw_text": "◷ UPCOMING Tomorrow 11:10 PM BDT SONYLIV SPORTS Slovan Bratislava vs FC Shakhtar Donetsk - 9 Dec 2026 VIEW INFO"
     },
     {
       "stream_name": "SonyLIV",
       "source_page": "https://sonylivbd.indiansserials.com/",
-      "match_name": "◷ UPCOMING Tomorrow 6:25 PM BDT SONYLIV SPORTS Napoli vs Club Brugge - MD 6 - 8 Dec 2026 VIEW INFO",
+      "match_name": "◷ UPCOMING Tomorrow 1:25 AM BDT SONYLIV SPORTS Aston Villa vs PSG - 9 Dec 2026 VIEW INFO",
       "status": "SCHEDULED",
-      "raw_text": "◷ UPCOMING Tomorrow 6:25 PM BDT SONYLIV SPORTS Napoli vs Club Brugge - MD 6 - 8 Dec 2026 VIEW INFO"
+      "raw_text": "◷ UPCOMING Tomorrow 1:25 AM BDT SONYLIV SPORTS Aston Villa vs PSG - 9 Dec 2026 VIEW INFO"
     },
     {
       "stream_name": "SonyLIV",
       "source_page": "https://sonylivbd.indiansserials.com/",
-      "match_name": "◷ UPCOMING Tomorrow 8:25 PM BDT SONYLIV SPORTS Bayern Munich vs Slavia Praha - MD 6 - 8 Dec 2026 VIEW INFO",
+      "match_name": "◷ UPCOMING Tomorrow 1:25 AM BDT SONYLIV SPORTS Athens FC vs Galatasaray - 9 Dec 2026 VIEW INFO",
       "status": "SCHEDULED",
-      "raw_text": "◷ UPCOMING Tomorrow 8:25 PM BDT SONYLIV SPORTS Bayern Munich vs Slavia Praha - MD 6 - 8 Dec 2026 VIEW INFO"
+      "raw_text": "◷ UPCOMING Tomorrow 1:25 AM BDT SONYLIV SPORTS Athens FC vs Galatasaray - 9 Dec 2026 VIEW INFO"
     },
     {
       "stream_name": "SonyLIV",
       "source_page": "https://sonylivbd.indiansserials.com/",
-      "match_name": "◷ UPCOMING Wed, Dec 9 11:10 PM BDT SONYLIV SPORTS Real Betis vs Como - 9 Dec 2026 VIEW INFO",
+      "match_name": "◷ UPCOMING Tomorrow 1:25 AM BDT SONYLIV SPORTS Barcelona vs. Manchester City VIEW INFO",
       "status": "SCHEDULED",
-      "raw_text": "◷ UPCOMING Wed, Dec 9 11:10 PM BDT SONYLIV SPORTS Real Betis vs Como - 9 Dec 2026 VIEW INFO"
+      "raw_text": "◷ UPCOMING Tomorrow 1:25 AM BDT SONYLIV SPORTS Barcelona vs. Manchester City VIEW INFO"
     },
     {
       "stream_name": "SonyLIV",
       "source_page": "https://sonylivbd.indiansserials.com/",
-      "match_name": "◷ UPCOMING Wed, Dec 9 11:10 PM BDT SONYLIV SPORTS Slovan Bratislava vs FC Shakhtar Donetsk - 9 Dec 2026 VIEW INFO",
+      "match_name": "◷ UPCOMING Tomorrow 1:25 AM BDT SONYLIV SPORTS FC Bayern München vs SK Slavia Praha - 9 Dec 2026 VIEW INFO",
       "status": "SCHEDULED",
-      "raw_text": "◷ UPCOMING Wed, Dec 9 11:10 PM BDT SONYLIV SPORTS Slovan Bratislava vs FC Shakhtar Donetsk - 9 Dec 2026 VIEW INFO"
+      "raw_text": "◷ UPCOMING Tomorrow 1:25 AM BDT SONYLIV SPORTS FC Bayern München vs SK Slavia Praha - 9 Dec 2026 VIEW INFO"
     },
     {
       "stream_name": "SonyLIV",
       "source_page": "https://sonylivbd.indiansserials.com/",
-      "match_name": "◷ UPCOMING Wed, Dec 9 1:25 AM BDT SONYLIV SPORTS Aston Villa vs PSG - 9 Dec 2026 VIEW INFO",
+      "match_name": "◷ UPCOMING Tomorrow 1:25 AM BDT SONYLIV SPORTS Manchester United vs RB Leipzig - 9 Dec 2026 VIEW INFO",
       "status": "SCHEDULED",
-      "raw_text": "◷ UPCOMING Wed, Dec 9 1:25 AM BDT SONYLIV SPORTS Aston Villa vs PSG - 9 Dec 2026 VIEW INFO"
+      "raw_text": "◷ UPCOMING Tomorrow 1:25 AM BDT SONYLIV SPORTS Manchester United vs RB Leipzig - 9 Dec 2026 VIEW INFO"
     },
     {
       "stream_name": "SonyLIV",
       "source_page": "https://sonylivbd.indiansserials.com/",
-      "match_name": "◷ UPCOMING Wed, Dec 9 1:25 AM BDT SONYLIV SPORTS Athens FC vs Galatasaray - 9 Dec 2026 VIEW INFO",
+      "match_name": "◷ UPCOMING Tomorrow 1:25 AM BDT SONYLIV SPORTS Napoli vs. Club Brugge VIEW INFO",
       "status": "SCHEDULED",
-      "raw_text": "◷ UPCOMING Wed, Dec 9 1:25 AM BDT SONYLIV SPORTS Athens FC vs Galatasaray - 9 Dec 2026 VIEW INFO"
+      "raw_text": "◷ UPCOMING Tomorrow 1:25 AM BDT SONYLIV SPORTS Napoli vs. Club Brugge VIEW INFO"
     },
     {
       "stream_name": "SonyLIV",
       "source_page": "https://sonylivbd.indiansserials.com/",
-      "match_name": "◷ UPCOMING Wed, Dec 9 1:25 AM BDT SONYLIV SPORTS FC Barcelona vs Manchester City - 9 Dec 2026 VIEW INFO",
+      "match_name": "◷ UPCOMING Tomorrow 1:25 AM BDT SONYLIV SPORTS Roma vs Sporting Clube DP - 9 Dec 2026 VIEW INFO",
       "status": "SCHEDULED",
-      "raw_text": "◷ UPCOMING Wed, Dec 9 1:25 AM BDT SONYLIV SPORTS FC Barcelona vs Manchester City - 9 Dec 2026 VIEW INFO"
+      "raw_text": "◷ UPCOMING Tomorrow 1:25 AM BDT SONYLIV SPORTS Roma vs Sporting Clube DP - 9 Dec 2026 VIEW INFO"
     },
     {
       "stream_name": "SonyLIV",
       "source_page": "https://sonylivbd.indiansserials.com/",
-      "match_name": "◷ UPCOMING Wed, Dec 9 1:25 AM BDT SONYLIV SPORTS FC Bayern München vs SK Slavia Praha - 9 Dec 2026 VIEW INFO",
+      "match_name": "◷ UPCOMING Tomorrow 4:30 PM BDT SONYLIV SPORTS Odisha FC vs FC Goa - 9 Dec 2026 VIEW INFO",
       "status": "SCHEDULED",
-      "raw_text": "◷ UPCOMING Wed, Dec 9 1:25 AM BDT SONYLIV SPORTS FC Bayern München vs SK Slavia Praha - 9 Dec 2026 VIEW INFO"
+      "raw_text": "◷ UPCOMING Tomorrow 4:30 PM BDT SONYLIV SPORTS Odisha FC vs FC Goa - 9 Dec 2026 VIEW INFO"
     },
     {
       "stream_name": "SonyLIV",
       "source_page": "https://sonylivbd.indiansserials.com/",
-      "match_name": "◷ UPCOMING Wed, Dec 9 1:25 AM BDT SONYLIV SPORTS Manchester United vs RB Leipzig - 9 Dec 2026 VIEW INFO",
+      "match_name": "◷ UPCOMING Tomorrow 6:25 PM BDT SONYLIV SPORTS PSV Eindhoven vs Atletico de Madrid - 9 Dec 2026 VIEW INFO",
       "status": "SCHEDULED",
-      "raw_text": "◷ UPCOMING Wed, Dec 9 1:25 AM BDT SONYLIV SPORTS Manchester United vs RB Leipzig - 9 Dec 2026 VIEW INFO"
+      "raw_text": "◷ UPCOMING Tomorrow 6:25 PM BDT SONYLIV SPORTS PSV Eindhoven vs Atletico de Madrid - 9 Dec 2026 VIEW INFO"
     },
     {
       "stream_name": "SonyLIV",
       "source_page": "https://sonylivbd.indiansserials.com/",
-      "match_name": "◷ UPCOMING Wed, Dec 9 1:25 AM BDT SONYLIV SPORTS Napoli vs Club Brugge - 9 Dec 2026 VIEW INFO",
+      "match_name": "◷ UPCOMING Tomorrow 7 PM BDT SONYLIV SPORTS Mohun Bagan Super Giant vs Bengaluru FC - 9 Dec 2026 VIEW INFO",
       "status": "SCHEDULED",
-      "raw_text": "◷ UPCOMING Wed, Dec 9 1:25 AM BDT SONYLIV SPORTS Napoli vs Club Brugge - 9 Dec 2026 VIEW INFO"
+      "raw_text": "◷ UPCOMING Tomorrow 7 PM BDT SONYLIV SPORTS Mohun Bagan Super Giant vs Bengaluru FC - 9 Dec 2026 VIEW INFO"
     },
     {
       "stream_name": "SonyLIV",
       "source_page": "https://sonylivbd.indiansserials.com/",
-      "match_name": "◷ UPCOMING Wed, Dec 9 1:25 AM BDT SONYLIV SPORTS Roma vs Sporting Clube DP - 9 Dec 2026 VIEW INFO",
+      "match_name": "◷ UPCOMING Tomorrow 8:25 PM BDT SONYLIV SPORTS Arsenal vs Real Madrid - 9 Dec 2026 VIEW INFO",
       "status": "SCHEDULED",
-      "raw_text": "◷ UPCOMING Wed, Dec 9 1:25 AM BDT SONYLIV SPORTS Roma vs Sporting Clube DP - 9 Dec 2026 VIEW INFO"
-    },
-    {
-      "stream_name": "SonyLIV",
-      "source_page": "https://sonylivbd.indiansserials.com/",
-      "match_name": "◷ UPCOMING Wed, Dec 9 4:30 PM BDT SONYLIV SPORTS Odisha FC vs FC Goa - 9 Dec 2026 VIEW INFO",
-      "status": "SCHEDULED",
-      "raw_text": "◷ UPCOMING Wed, Dec 9 4:30 PM BDT SONYLIV SPORTS Odisha FC vs FC Goa - 9 Dec 2026 VIEW INFO"
-    },
-    {
-      "stream_name": "SonyLIV",
-      "source_page": "https://sonylivbd.indiansserials.com/",
-      "match_name": "◷ UPCOMING Wed, Dec 9 6:25 PM BDT SONYLIV SPORTS PSV Eindhoven vs Atletico de Madrid - 9 Dec 2026 VIEW INFO",
-      "status": "SCHEDULED",
-      "raw_text": "◷ UPCOMING Wed, Dec 9 6:25 PM BDT SONYLIV SPORTS PSV Eindhoven vs Atletico de Madrid - 9 Dec 2026 VIEW INFO"
-    },
-    {
-      "stream_name": "SonyLIV",
-      "source_page": "https://sonylivbd.indiansserials.com/",
-      "match_name": "◷ UPCOMING Wed, Dec 9 7 PM BDT SONYLIV SPORTS Mohun Bagan Super Giant vs Bengaluru FC - 9 Dec 2026 VIEW INFO",
-      "status": "SCHEDULED",
-      "raw_text": "◷ UPCOMING Wed, Dec 9 7 PM BDT SONYLIV SPORTS Mohun Bagan Super Giant vs Bengaluru FC - 9 Dec 2026 VIEW INFO"
-    },
-    {
-      "stream_name": "SonyLIV",
-      "source_page": "https://sonylivbd.indiansserials.com/",
-      "match_name": "◷ UPCOMING Wed, Dec 9 8:25 PM BDT SONYLIV SPORTS Arsenal vs Real Madrid - 9 Dec 2026 VIEW INFO",
-      "status": "SCHEDULED",
-      "raw_text": "◷ UPCOMING Wed, Dec 9 8:25 PM BDT SONYLIV SPORTS Arsenal vs Real Madrid - 9 Dec 2026 VIEW INFO"
+      "raw_text": "◷ UPCOMING Tomorrow 8:25 PM BDT SONYLIV SPORTS Arsenal vs Real Madrid - 9 Dec 2026 VIEW INFO"
     },
     {
       "stream_name": "Willow TV",
@@ -442,6 +442,13 @@
     {
       "stream_name": "Willow TV",
       "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "Bangladesh tour of South Africa 2026 - 3rd T20I - South Africa vs Bangladesh",
+      "status": "UNKNOWN",
+      "raw_text": "Bangladesh tour of South Africa 2026 - 3rd T20I - South Africa vs Bangladesh"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
       "match_name": "Big Bash League 2026-27 - 1st Match - Melbourne Renegades vs Perth Scorchers",
       "status": "UNKNOWN",
       "raw_text": "Big Bash League 2026-27 - 1st Match - Melbourne Renegades vs Perth Scorchers"
@@ -459,13 +466,6 @@
       "match_name": "India vs. Sri Lanka",
       "status": "UNKNOWN",
       "raw_text": "India vs. Sri Lanka"
-    },
-    {
-      "stream_name": "Willow TV",
-      "source_page": "https://willowtv.rangdhonu.live/",
-      "match_name": "International League T20 2026 - 22nd Match - Mi Emirates vs Gulf Giants",
-      "status": "UNKNOWN",
-      "raw_text": "International League T20 2026 - 22nd Match - Mi Emirates vs Gulf Giants"
     },
     {
       "stream_name": "Willow TV",
@@ -508,6 +508,13 @@
       "match_name": "International League T20 2026 - 28th Match - Dubai Capitals vs Mi Emirates",
       "status": "UNKNOWN",
       "raw_text": "International League T20 2026 - 28th Match - Dubai Capitals vs Mi Emirates"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "International League T20 2026 - 29th Match - Desert Vipers vs Gulf Giants",
+      "status": "UNKNOWN",
+      "raw_text": "International League T20 2026 - 29th Match - Desert Vipers vs Gulf Giants"
     },
     {
       "stream_name": "Willow TV",
@@ -568,6 +575,13 @@
     {
       "stream_name": "Willow TV",
       "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "LIVE SPORTS EVENT Bangladesh tour of South Africa 2026 - 3rd T20I - South Africa vs Bangladesh VIEW INFO",
+      "status": "LIVE",
+      "raw_text": "LIVE SPORTS EVENT Bangladesh tour of South Africa 2026 - 3rd T20I - South Africa vs Bangladesh VIEW INFO"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
       "match_name": "LIVE SPORTS EVENT Big Bash League 2026-27 - 1st Match - Melbourne Renegades vs Perth Scorchers VIEW INFO",
       "status": "LIVE",
       "raw_text": "LIVE SPORTS EVENT Big Bash League 2026-27 - 1st Match - Melbourne Renegades vs Perth Scorchers VIEW INFO"
@@ -585,13 +599,6 @@
       "match_name": "LIVE SPORTS EVENT India vs. Sri Lanka VIEW INFO",
       "status": "LIVE",
       "raw_text": "LIVE SPORTS EVENT India vs. Sri Lanka VIEW INFO"
-    },
-    {
-      "stream_name": "Willow TV",
-      "source_page": "https://willowtv.rangdhonu.live/",
-      "match_name": "LIVE SPORTS EVENT International League T20 2026 - 22nd Match - Mi Emirates vs Gulf Giants VIEW INFO",
-      "status": "LIVE",
-      "raw_text": "LIVE SPORTS EVENT International League T20 2026 - 22nd Match - Mi Emirates vs Gulf Giants VIEW INFO"
     },
     {
       "stream_name": "Willow TV",
@@ -638,6 +645,13 @@
     {
       "stream_name": "Willow TV",
       "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "LIVE SPORTS EVENT International League T20 2026 - 29th Match - Desert Vipers vs Gulf Giants VIEW INFO",
+      "status": "LIVE",
+      "raw_text": "LIVE SPORTS EVENT International League T20 2026 - 29th Match - Desert Vipers vs Gulf Giants VIEW INFO"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
       "match_name": "LIVE SPORTS EVENT New Zealand tour of Australia 2026-27 - 1st Test - Australia vs New Zealand VIEW INFO",
       "status": "LIVE",
       "raw_text": "LIVE SPORTS EVENT New Zealand tour of Australia 2026-27 - 1st Test - Australia vs New Zealand VIEW INFO"
@@ -645,23 +659,9 @@
     {
       "stream_name": "Willow TV",
       "source_page": "https://willowtv.rangdhonu.live/",
-      "match_name": "LIVE SPORTS EVENT South Africa vs. Bangladesh VIEW INFO",
-      "status": "LIVE",
-      "raw_text": "LIVE SPORTS EVENT South Africa vs. Bangladesh VIEW INFO"
-    },
-    {
-      "stream_name": "Willow TV",
-      "source_page": "https://willowtv.rangdhonu.live/",
       "match_name": "New Zealand tour of Australia 2026-27 - 1st Test - Australia vs New Zealand",
       "status": "UNKNOWN",
       "raw_text": "New Zealand tour of Australia 2026-27 - 1st Test - Australia vs New Zealand"
-    },
-    {
-      "stream_name": "Willow TV",
-      "source_page": "https://willowtv.rangdhonu.live/",
-      "match_name": "South Africa vs. Bangladesh",
-      "status": "UNKNOWN",
-      "raw_text": "South Africa vs. Bangladesh"
     },
     {
       "stream_name": "Willow TV",
@@ -687,16 +687,9 @@
     {
       "stream_name": "Willow TV",
       "source_page": "https://willowtv.rangdhonu.live/",
-      "match_name": "◷ UPCOMING Live at 5:30 PM BDT LIVE SPORTS EVENT South Africa vs. Bangladesh VIEW INFO",
+      "match_name": "◷ UPCOMING Live at 8:30 PM BDT LIVE SPORTS EVENT International League T20 2026 - 23rd Match - Dubai Capitals vs Sharjah Warriorz VIEW INFO",
       "status": "LIVE",
-      "raw_text": "◷ UPCOMING Live at 5:30 PM BDT LIVE SPORTS EVENT South Africa vs. Bangladesh VIEW INFO"
-    },
-    {
-      "stream_name": "Willow TV",
-      "source_page": "https://willowtv.rangdhonu.live/",
-      "match_name": "◷ UPCOMING Live at 8:30 PM BDT LIVE SPORTS EVENT International League T20 2026 - 22nd Match - Mi Emirates vs Gulf Giants VIEW INFO",
-      "status": "LIVE",
-      "raw_text": "◷ UPCOMING Live at 8:30 PM BDT LIVE SPORTS EVENT International League T20 2026 - 22nd Match - Mi Emirates vs Gulf Giants VIEW INFO"
+      "raw_text": "◷ UPCOMING Live at 8:30 PM BDT LIVE SPORTS EVENT International League T20 2026 - 23rd Match - Dubai Capitals vs Sharjah Warriorz VIEW INFO"
     },
     {
       "stream_name": "Willow TV",
@@ -764,6 +757,20 @@
     {
       "stream_name": "Willow TV",
       "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "◷ UPCOMING Sun, Dec 13 6:30 PM BDT LIVE SPORTS EVENT Bangladesh tour of South Africa 2026 - 3rd T20I - South Africa vs Bangladesh VIEW INFO",
+      "status": "LIVE",
+      "raw_text": "◷ UPCOMING Sun, Dec 13 6:30 PM BDT LIVE SPORTS EVENT Bangladesh tour of South Africa 2026 - 3rd T20I - South Africa vs Bangladesh VIEW INFO"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "◷ UPCOMING Sun, Dec 13 8:30 PM BDT LIVE SPORTS EVENT International League T20 2026 - 29th Match - Desert Vipers vs Gulf Giants VIEW INFO",
+      "status": "LIVE",
+      "raw_text": "◷ UPCOMING Sun, Dec 13 8:30 PM BDT LIVE SPORTS EVENT International League T20 2026 - 29th Match - Desert Vipers vs Gulf Giants VIEW INFO"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
       "match_name": "◷ UPCOMING Thu, Dec 10 10 PM BDT LIVE SPORTS EVENT Bangladesh tour of South Africa 2026 - 1st T20I - South Africa vs Bangladesh VIEW INFO",
       "status": "LIVE",
       "raw_text": "◷ UPCOMING Thu, Dec 10 10 PM BDT LIVE SPORTS EVENT Bangladesh tour of South Africa 2026 - 1st T20I - South Africa vs Bangladesh VIEW INFO"
@@ -778,30 +785,23 @@
     {
       "stream_name": "Willow TV",
       "source_page": "https://willowtv.rangdhonu.live/",
-      "match_name": "◷ UPCOMING Tomorrow 8:30 PM BDT LIVE SPORTS EVENT International League T20 2026 - 23rd Match - Dubai Capitals vs Sharjah Warriorz VIEW INFO",
+      "match_name": "◷ UPCOMING Tomorrow 2 PM BDT LIVE SPORTS EVENT India Women tour of South Africa 2026 - One-off Test - South Africa Women vs India Women VIEW INFO",
       "status": "LIVE",
-      "raw_text": "◷ UPCOMING Tomorrow 8:30 PM BDT LIVE SPORTS EVENT International League T20 2026 - 23rd Match - Dubai Capitals vs Sharjah Warriorz VIEW INFO"
+      "raw_text": "◷ UPCOMING Tomorrow 2 PM BDT LIVE SPORTS EVENT India Women tour of South Africa 2026 - One-off Test - South Africa Women vs India Women VIEW INFO"
     },
     {
       "stream_name": "Willow TV",
       "source_page": "https://willowtv.rangdhonu.live/",
-      "match_name": "◷ UPCOMING Wed, Dec 9 2 PM BDT LIVE SPORTS EVENT India Women tour of South Africa 2026 - One-off Test - South Africa Women vs India Women VIEW INFO",
+      "match_name": "◷ UPCOMING Tomorrow 8:20 AM BDT LIVE SPORTS EVENT New Zealand tour of Australia 2026-27 - 1st Test - Australia vs New Zealand VIEW INFO",
       "status": "LIVE",
-      "raw_text": "◷ UPCOMING Wed, Dec 9 2 PM BDT LIVE SPORTS EVENT India Women tour of South Africa 2026 - One-off Test - South Africa Women vs India Women VIEW INFO"
+      "raw_text": "◷ UPCOMING Tomorrow 8:20 AM BDT LIVE SPORTS EVENT New Zealand tour of Australia 2026-27 - 1st Test - Australia vs New Zealand VIEW INFO"
     },
     {
       "stream_name": "Willow TV",
       "source_page": "https://willowtv.rangdhonu.live/",
-      "match_name": "◷ UPCOMING Wed, Dec 9 8:20 AM BDT LIVE SPORTS EVENT New Zealand tour of Australia 2026-27 - 1st Test - Australia vs New Zealand VIEW INFO",
+      "match_name": "◷ UPCOMING Tomorrow 8:30 PM BDT LIVE SPORTS EVENT International League T20 2026 - 24th Match - Sharjah Warriorz vs Abu Dhabi Knight Riders VIEW INFO",
       "status": "LIVE",
-      "raw_text": "◷ UPCOMING Wed, Dec 9 8:20 AM BDT LIVE SPORTS EVENT New Zealand tour of Australia 2026-27 - 1st Test - Australia vs New Zealand VIEW INFO"
-    },
-    {
-      "stream_name": "Willow TV",
-      "source_page": "https://willowtv.rangdhonu.live/",
-      "match_name": "◷ UPCOMING Wed, Dec 9 8:30 PM BDT LIVE SPORTS EVENT International League T20 2026 - 24th Match - Sharjah Warriorz vs Abu Dhabi Knight Riders VIEW INFO",
-      "status": "LIVE",
-      "raw_text": "◷ UPCOMING Wed, Dec 9 8:30 PM BDT LIVE SPORTS EVENT International League T20 2026 - 24th Match - Sharjah Warriorz vs Abu Dhabi Knight Riders VIEW INFO"
+      "raw_text": "◷ UPCOMING Tomorrow 8:30 PM BDT LIVE SPORTS EVENT International League T20 2026 - 24th Match - Sharjah Warriorz vs Abu Dhabi Knight Riders VIEW INFO"
     }
   ],
   "streams": [
@@ -822,115 +822,227 @@
       "detection_count": 2
     },
     {
-      "url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/2idyuu2ecl/out/v1/8b521304de804ce5a5ac4ff27eb85eb3/cenc.mpd",
+      "url": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/dhmigbxixm/out/v1/24b79fc879c149c580174579cbe6a87c/cenc.mpd",
       "kind": "encrypted_dash_manifest",
       "format": "DASH",
       "drm": "CENC",
       "status": 200,
       "content_type": "application/dash+xml",
-      "source_page": "https://primesports.indiansserials.com/",
-      "stream_name": "Prime Sports",
-      "page_title": "PRIME SPORTS - Live Channels",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "stream_name": "SonyLIV",
+      "page_title": "SONY LIV - Match Center",
       "detection_source": "automated_browser_observation",
       "match_name": null,
-      "first_seen_utc": "2026-12-07T10:10:30.447571+00:00",
-      "last_seen_utc": "2026-12-07T10:10:30.447571+00:00",
+      "first_seen_utc": "2026-12-07T23:58:08.207861+00:00",
+      "last_seen_utc": "2026-12-07T23:58:08.207861+00:00",
       "detection_count": 1
     },
     {
-      "url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/2idyuu2ecl/out/v1/8b521304de804ce5a5ac4ff27eb85eb3/cenc_audio_7_0_26599650.mp4?m=1742921302",
+      "url": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/dhmigbxixm/out/v1/24b79fc879c149c580174579cbe6a87c/cenc_audio_7_0_29098.mp4?m=1796479078",
       "kind": "encrypted_dash_segment",
       "format": null,
       "drm": null,
       "status": 200,
       "content_type": "video/mp4",
-      "source_page": "https://primesports.indiansserials.com/",
-      "stream_name": "Prime Sports",
-      "page_title": "PRIME SPORTS - Live Channels",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "stream_name": "SonyLIV",
+      "page_title": "SONY LIV - Match Center",
       "detection_source": "automated_browser_observation",
       "match_name": null,
-      "first_seen_utc": "2026-12-07T10:10:30.447571+00:00",
-      "last_seen_utc": "2026-12-07T10:10:30.447571+00:00",
+      "first_seen_utc": "2026-12-07T23:58:08.207861+00:00",
+      "last_seen_utc": "2026-12-07T23:58:08.207861+00:00",
       "detection_count": 1
     },
     {
-      "url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/2idyuu2ecl/out/v1/8b521304de804ce5a5ac4ff27eb85eb3/cenc_audio_7_0_26599651.mp4?m=1742921302",
+      "url": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/dhmigbxixm/out/v1/24b79fc879c149c580174579cbe6a87c/cenc_audio_7_0_29099.mp4?m=1796479078",
       "kind": "encrypted_dash_segment",
       "format": null,
       "drm": null,
       "status": 200,
       "content_type": "video/mp4",
-      "source_page": "https://primesports.indiansserials.com/",
-      "stream_name": "Prime Sports",
-      "page_title": "PRIME SPORTS - Live Channels",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "stream_name": "SonyLIV",
+      "page_title": "SONY LIV - Match Center",
       "detection_source": "automated_browser_observation",
       "match_name": null,
-      "first_seen_utc": "2026-12-07T10:10:30.447571+00:00",
-      "last_seen_utc": "2026-12-07T10:10:30.447571+00:00",
+      "first_seen_utc": "2026-12-07T23:58:08.207861+00:00",
+      "last_seen_utc": "2026-12-07T23:58:08.207861+00:00",
       "detection_count": 1
     },
     {
-      "url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/2idyuu2ecl/out/v1/8b521304de804ce5a5ac4ff27eb85eb3/cenc_audio_7_0_init.mp4?m=1742921302",
+      "url": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/dhmigbxixm/out/v1/24b79fc879c149c580174579cbe6a87c/cenc_audio_7_0_init.mp4?m=1796479078",
       "kind": "encrypted_dash_segment",
       "format": null,
       "drm": null,
       "status": 200,
       "content_type": "application/octet-stream",
-      "source_page": "https://primesports.indiansserials.com/",
-      "stream_name": "Prime Sports",
-      "page_title": "PRIME SPORTS - Live Channels",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "stream_name": "SonyLIV",
+      "page_title": "SONY LIV - Match Center",
       "detection_source": "automated_browser_observation",
       "match_name": null,
-      "first_seen_utc": "2026-12-07T10:10:30.447571+00:00",
-      "last_seen_utc": "2026-12-07T10:10:30.447571+00:00",
+      "first_seen_utc": "2026-12-07T23:58:08.207861+00:00",
+      "last_seen_utc": "2026-12-07T23:58:08.207861+00:00",
       "detection_count": 1
     },
     {
-      "url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/2idyuu2ecl/out/v1/8b521304de804ce5a5ac4ff27eb85eb3/cenc_video_6_0_26599650.mp4?m=1742921302",
+      "url": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/dhmigbxixm/out/v1/24b79fc879c149c580174579cbe6a87c/cenc_video_6_0_29098.mp4?m=1796479078",
       "kind": "encrypted_dash_segment",
       "format": null,
       "drm": null,
       "status": 200,
       "content_type": "video/mp4",
-      "source_page": "https://primesports.indiansserials.com/",
-      "stream_name": "Prime Sports",
-      "page_title": "PRIME SPORTS - Live Channels",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "stream_name": "SonyLIV",
+      "page_title": "SONY LIV - Match Center",
       "detection_source": "automated_browser_observation",
       "match_name": null,
-      "first_seen_utc": "2026-12-07T10:10:30.447571+00:00",
-      "last_seen_utc": "2026-12-07T10:10:30.447571+00:00",
+      "first_seen_utc": "2026-12-07T23:58:08.207861+00:00",
+      "last_seen_utc": "2026-12-07T23:58:08.207861+00:00",
       "detection_count": 1
     },
     {
-      "url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/2idyuu2ecl/out/v1/8b521304de804ce5a5ac4ff27eb85eb3/cenc_video_6_0_26599651.mp4?m=1742921302",
+      "url": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/dhmigbxixm/out/v1/24b79fc879c149c580174579cbe6a87c/cenc_video_6_0_29099.mp4?m=1796479078",
       "kind": "encrypted_dash_segment",
       "format": null,
       "drm": null,
       "status": 200,
       "content_type": "video/mp4",
-      "source_page": "https://primesports.indiansserials.com/",
-      "stream_name": "Prime Sports",
-      "page_title": "PRIME SPORTS - Live Channels",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "stream_name": "SonyLIV",
+      "page_title": "SONY LIV - Match Center",
       "detection_source": "automated_browser_observation",
       "match_name": null,
-      "first_seen_utc": "2026-12-07T10:10:30.447571+00:00",
-      "last_seen_utc": "2026-12-07T10:10:30.447571+00:00",
+      "first_seen_utc": "2026-12-07T23:58:08.207861+00:00",
+      "last_seen_utc": "2026-12-07T23:58:08.207861+00:00",
       "detection_count": 1
     },
     {
-      "url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/2idyuu2ecl/out/v1/8b521304de804ce5a5ac4ff27eb85eb3/cenc_video_6_0_init.mp4?m=1742921302",
+      "url": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/dhmigbxixm/out/v1/24b79fc879c149c580174579cbe6a87c/cenc_video_6_0_init.mp4?m=1796479078",
       "kind": "encrypted_dash_segment",
       "format": null,
       "drm": null,
       "status": 200,
       "content_type": "application/octet-stream",
-      "source_page": "https://primesports.indiansserials.com/",
-      "stream_name": "Prime Sports",
-      "page_title": "PRIME SPORTS - Live Channels",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "stream_name": "SonyLIV",
+      "page_title": "SONY LIV - Match Center",
       "detection_source": "automated_browser_observation",
       "match_name": null,
-      "first_seen_utc": "2026-12-07T10:10:30.447571+00:00",
-      "last_seen_utc": "2026-12-07T10:10:30.447571+00:00",
+      "first_seen_utc": "2026-12-07T23:58:08.207861+00:00",
+      "last_seen_utc": "2026-12-07T23:58:08.207861+00:00",
+      "detection_count": 1
+    },
+    {
+      "url": "https://ss-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/wvziwy47fn/out/v1/249b120b597f4e61ae1c136c8b250ee3/cenc.mpd",
+      "kind": "encrypted_dash_manifest",
+      "format": "DASH",
+      "drm": "CENC",
+      "status": 200,
+      "content_type": "application/dash+xml",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "stream_name": "SonyLIV",
+      "page_title": "SONY LIV - Match Center",
+      "detection_source": "automated_browser_observation",
+      "match_name": null,
+      "first_seen_utc": "2026-12-07T23:58:08.207861+00:00",
+      "last_seen_utc": "2026-12-07T23:58:08.207861+00:00",
+      "detection_count": 1
+    },
+    {
+      "url": "https://ss-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/wvziwy47fn/out/v1/249b120b597f4e61ae1c136c8b250ee3/cenc_audio_6_0_29138.mp4?m=1796478934",
+      "kind": "encrypted_dash_segment",
+      "format": null,
+      "drm": null,
+      "status": 200,
+      "content_type": "video/mp4",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "stream_name": "SonyLIV",
+      "page_title": "SONY LIV - Match Center",
+      "detection_source": "automated_browser_observation",
+      "match_name": null,
+      "first_seen_utc": "2026-12-07T23:58:08.207861+00:00",
+      "last_seen_utc": "2026-12-07T23:58:08.207861+00:00",
+      "detection_count": 1
+    },
+    {
+      "url": "https://ss-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/wvziwy47fn/out/v1/249b120b597f4e61ae1c136c8b250ee3/cenc_audio_6_0_29139.mp4?m=1796478934",
+      "kind": "encrypted_dash_segment",
+      "format": null,
+      "drm": null,
+      "status": 200,
+      "content_type": "video/mp4",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "stream_name": "SonyLIV",
+      "page_title": "SONY LIV - Match Center",
+      "detection_source": "automated_browser_observation",
+      "match_name": null,
+      "first_seen_utc": "2026-12-07T23:58:08.207861+00:00",
+      "last_seen_utc": "2026-12-07T23:58:08.207861+00:00",
+      "detection_count": 1
+    },
+    {
+      "url": "https://ss-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/wvziwy47fn/out/v1/249b120b597f4e61ae1c136c8b250ee3/cenc_audio_6_0_init.mp4?m=1796478934",
+      "kind": "encrypted_dash_segment",
+      "format": null,
+      "drm": null,
+      "status": 200,
+      "content_type": "application/octet-stream",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "stream_name": "SonyLIV",
+      "page_title": "SONY LIV - Match Center",
+      "detection_source": "automated_browser_observation",
+      "match_name": null,
+      "first_seen_utc": "2026-12-07T23:58:08.207861+00:00",
+      "last_seen_utc": "2026-12-07T23:58:08.207861+00:00",
+      "detection_count": 1
+    },
+    {
+      "url": "https://ss-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/wvziwy47fn/out/v1/249b120b597f4e61ae1c136c8b250ee3/cenc_video_7_0_29138.mp4?m=1796478934",
+      "kind": "encrypted_dash_segment",
+      "format": null,
+      "drm": null,
+      "status": 200,
+      "content_type": "video/mp4",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "stream_name": "SonyLIV",
+      "page_title": "SONY LIV - Match Center",
+      "detection_source": "automated_browser_observation",
+      "match_name": null,
+      "first_seen_utc": "2026-12-07T23:58:08.207861+00:00",
+      "last_seen_utc": "2026-12-07T23:58:08.207861+00:00",
+      "detection_count": 1
+    },
+    {
+      "url": "https://ss-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/wvziwy47fn/out/v1/249b120b597f4e61ae1c136c8b250ee3/cenc_video_7_0_29139.mp4?m=1796478934",
+      "kind": "encrypted_dash_segment",
+      "format": null,
+      "drm": null,
+      "status": 200,
+      "content_type": "video/mp4",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "stream_name": "SonyLIV",
+      "page_title": "SONY LIV - Match Center",
+      "detection_source": "automated_browser_observation",
+      "match_name": null,
+      "first_seen_utc": "2026-12-07T23:58:08.207861+00:00",
+      "last_seen_utc": "2026-12-07T23:58:08.207861+00:00",
+      "detection_count": 1
+    },
+    {
+      "url": "https://ss-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/wvziwy47fn/out/v1/249b120b597f4e61ae1c136c8b250ee3/cenc_video_7_0_init.mp4?m=1796478934",
+      "kind": "encrypted_dash_segment",
+      "format": null,
+      "drm": null,
+      "status": 200,
+      "content_type": "application/octet-stream",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "stream_name": "SonyLIV",
+      "page_title": "SONY LIV - Match Center",
+      "detection_source": "automated_browser_observation",
+      "match_name": null,
+      "first_seen_utc": "2026-12-07T23:58:08.207861+00:00",
+      "last_seen_utc": "2026-12-07T23:58:08.207861+00:00",
       "detection_count": 1
     }
   ]
