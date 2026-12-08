@@ -1,9 +1,9 @@
 {
-  "checked_at_utc": "2026-12-08T09:41:08.560566+00:00",
+  "checked_at_utc": "2026-12-08T21:42:31.062729+00:00",
   "manifest_count": 0,
-  "encrypted_dash_manifest_count": 4,
-  "segment_count": 28,
-  "event_count": 114,
+  "encrypted_dash_manifest_count": 10,
+  "segment_count": 63,
+  "event_count": 120,
   "events": [
     {
       "stream_name": "SonyLIV",
@@ -22,6 +22,13 @@
     {
       "stream_name": "SonyLIV",
       "source_page": "https://sonylivbd.indiansserials.com/",
+      "match_name": "Arsenal vs. Real Madrid",
+      "status": "UNKNOWN",
+      "raw_text": "Arsenal vs. Real Madrid"
+    },
+    {
+      "stream_name": "SonyLIV",
+      "source_page": "https://sonylivbd.indiansserials.com/",
       "match_name": "Aston Villa vs. PSG",
       "status": "UNKNOWN",
       "raw_text": "Aston Villa vs. PSG"
@@ -36,13 +43,6 @@
     {
       "stream_name": "SonyLIV",
       "source_page": "https://sonylivbd.indiansserials.com/",
-      "match_name": "Bayern Munich vs Slavia Praha - MD 6 - 8 Dec 2026",
-      "status": "UNKNOWN",
-      "raw_text": "Bayern Munich vs Slavia Praha - MD 6 - 8 Dec 2026"
-    },
-    {
-      "stream_name": "SonyLIV",
-      "source_page": "https://sonylivbd.indiansserials.com/",
       "match_name": "Bayern München vs. Slavia Praha",
       "status": "UNKNOWN",
       "raw_text": "Bayern München vs. Slavia Praha"
@@ -50,9 +50,30 @@
     {
       "stream_name": "SonyLIV",
       "source_page": "https://sonylivbd.indiansserials.com/",
-      "match_name": "Borussia Dortmund vs Inter Milan - 10 Dec 2026",
+      "match_name": "Betis vs. Calcio Como 1907",
       "status": "UNKNOWN",
-      "raw_text": "Borussia Dortmund vs Inter Milan - 10 Dec 2026"
+      "raw_text": "Betis vs. Calcio Como 1907"
+    },
+    {
+      "stream_name": "SonyLIV",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "match_name": "Dortmund vs. Inter",
+      "status": "UNKNOWN",
+      "raw_text": "Dortmund vs. Inter"
+    },
+    {
+      "stream_name": "SonyLIV",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "match_name": "LASK vs. Fenerbahçe",
+      "status": "UNKNOWN",
+      "raw_text": "LASK vs. Fenerbahçe"
+    },
+    {
+      "stream_name": "SonyLIV",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "match_name": "Liverpool vs. Porto",
+      "status": "UNKNOWN",
+      "raw_text": "Liverpool vs. Porto"
     },
     {
       "stream_name": "SonyLIV",
@@ -67,13 +88,6 @@
       "match_name": "Mohun Bagan Super Giant vs Bengaluru FC - 9 Dec 2026",
       "status": "UNKNOWN",
       "raw_text": "Mohun Bagan Super Giant vs Bengaluru FC - 9 Dec 2026"
-    },
-    {
-      "stream_name": "SonyLIV",
-      "source_page": "https://sonylivbd.indiansserials.com/",
-      "match_name": "Napoli vs Club Brugge - MD 6 - 8 Dec 2026",
-      "status": "UNKNOWN",
-      "raw_text": "Napoli vs Club Brugge - MD 6 - 8 Dec 2026"
     },
     {
       "stream_name": "SonyLIV",
@@ -99,9 +113,16 @@
     {
       "stream_name": "SonyLIV",
       "source_page": "https://sonylivbd.indiansserials.com/",
-      "match_name": "Real Betis vs Como - 9 Dec 2026",
+      "match_name": "PSV vs. Atlético Madrid",
       "status": "UNKNOWN",
-      "raw_text": "Real Betis vs Como - 9 Dec 2026"
+      "raw_text": "PSV vs. Atlético Madrid"
+    },
+    {
+      "stream_name": "SonyLIV",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "match_name": "Racing Club de Lens vs. Bodø/Glimt",
+      "status": "UNKNOWN",
+      "raw_text": "Racing Club de Lens vs. Bodø/Glimt"
     },
     {
       "stream_name": "SonyLIV",
@@ -113,9 +134,51 @@
     {
       "stream_name": "SonyLIV",
       "source_page": "https://sonylivbd.indiansserials.com/",
-      "match_name": "SONYLIV SPORTS AEK Athens vs. Galatasaray VIEW INFO",
-      "status": "UNKNOWN",
-      "raw_text": "SONYLIV SPORTS AEK Athens vs. Galatasaray VIEW INFO"
+      "match_name": "SONYLIV AEK Athens vs. Galatasaray WATCH LIVE",
+      "status": "LIVE",
+      "raw_text": "SONYLIV AEK Athens vs. Galatasaray WATCH LIVE"
+    },
+    {
+      "stream_name": "SonyLIV",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "match_name": "SONYLIV Aston Villa vs. PSG WATCH LIVE",
+      "status": "LIVE",
+      "raw_text": "SONYLIV Aston Villa vs. PSG WATCH LIVE"
+    },
+    {
+      "stream_name": "SonyLIV",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "match_name": "SONYLIV Barcelona vs. Manchester City WATCH LIVE",
+      "status": "LIVE",
+      "raw_text": "SONYLIV Barcelona vs. Manchester City WATCH LIVE"
+    },
+    {
+      "stream_name": "SonyLIV",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "match_name": "SONYLIV Bayern München vs. Slavia Praha WATCH LIVE",
+      "status": "LIVE",
+      "raw_text": "SONYLIV Bayern München vs. Slavia Praha WATCH LIVE"
+    },
+    {
+      "stream_name": "SonyLIV",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "match_name": "SONYLIV Manchester United vs. RB Leipzig WATCH LIVE",
+      "status": "LIVE",
+      "raw_text": "SONYLIV Manchester United vs. RB Leipzig WATCH LIVE"
+    },
+    {
+      "stream_name": "SonyLIV",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "match_name": "SONYLIV Napoli vs. Club Brugge WATCH LIVE",
+      "status": "LIVE",
+      "raw_text": "SONYLIV Napoli vs. Club Brugge WATCH LIVE"
+    },
+    {
+      "stream_name": "SonyLIV",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "match_name": "SONYLIV Roma vs. Sporting CP WATCH LIVE",
+      "status": "LIVE",
+      "raw_text": "SONYLIV Roma vs. Sporting CP WATCH LIVE"
     },
     {
       "stream_name": "SonyLIV",
@@ -127,44 +190,37 @@
     {
       "stream_name": "SonyLIV",
       "source_page": "https://sonylivbd.indiansserials.com/",
-      "match_name": "SONYLIV SPORTS Aston Villa vs. PSG VIEW INFO",
+      "match_name": "SONYLIV SPORTS Arsenal vs. Real Madrid VIEW INFO",
       "status": "UNKNOWN",
-      "raw_text": "SONYLIV SPORTS Aston Villa vs. PSG VIEW INFO"
+      "raw_text": "SONYLIV SPORTS Arsenal vs. Real Madrid VIEW INFO"
     },
     {
       "stream_name": "SonyLIV",
       "source_page": "https://sonylivbd.indiansserials.com/",
-      "match_name": "SONYLIV SPORTS Barcelona vs. Manchester City VIEW INFO",
+      "match_name": "SONYLIV SPORTS Betis vs. Calcio Como 1907 VIEW INFO",
       "status": "UNKNOWN",
-      "raw_text": "SONYLIV SPORTS Barcelona vs. Manchester City VIEW INFO"
+      "raw_text": "SONYLIV SPORTS Betis vs. Calcio Como 1907 VIEW INFO"
     },
     {
       "stream_name": "SonyLIV",
       "source_page": "https://sonylivbd.indiansserials.com/",
-      "match_name": "SONYLIV SPORTS Bayern Munich vs Slavia Praha - MD 6 - 8 Dec 2026 VIEW INFO",
+      "match_name": "SONYLIV SPORTS Dortmund vs. Inter VIEW INFO",
       "status": "UNKNOWN",
-      "raw_text": "SONYLIV SPORTS Bayern Munich vs Slavia Praha - MD 6 - 8 Dec 2026 VIEW INFO"
+      "raw_text": "SONYLIV SPORTS Dortmund vs. Inter VIEW INFO"
     },
     {
       "stream_name": "SonyLIV",
       "source_page": "https://sonylivbd.indiansserials.com/",
-      "match_name": "SONYLIV SPORTS Bayern München vs. Slavia Praha VIEW INFO",
+      "match_name": "SONYLIV SPORTS LASK vs. Fenerbahçe VIEW INFO",
       "status": "UNKNOWN",
-      "raw_text": "SONYLIV SPORTS Bayern München vs. Slavia Praha VIEW INFO"
+      "raw_text": "SONYLIV SPORTS LASK vs. Fenerbahçe VIEW INFO"
     },
     {
       "stream_name": "SonyLIV",
       "source_page": "https://sonylivbd.indiansserials.com/",
-      "match_name": "SONYLIV SPORTS Borussia Dortmund vs Inter Milan - 10 Dec 2026 VIEW INFO",
+      "match_name": "SONYLIV SPORTS Liverpool vs. Porto VIEW INFO",
       "status": "UNKNOWN",
-      "raw_text": "SONYLIV SPORTS Borussia Dortmund vs Inter Milan - 10 Dec 2026 VIEW INFO"
-    },
-    {
-      "stream_name": "SonyLIV",
-      "source_page": "https://sonylivbd.indiansserials.com/",
-      "match_name": "SONYLIV SPORTS Manchester United vs. RB Leipzig VIEW INFO",
-      "status": "UNKNOWN",
-      "raw_text": "SONYLIV SPORTS Manchester United vs. RB Leipzig VIEW INFO"
+      "raw_text": "SONYLIV SPORTS Liverpool vs. Porto VIEW INFO"
     },
     {
       "stream_name": "SonyLIV",
@@ -172,20 +228,6 @@
       "match_name": "SONYLIV SPORTS Mohun Bagan Super Giant vs Bengaluru FC - 9 Dec 2026 VIEW INFO",
       "status": "UNKNOWN",
       "raw_text": "SONYLIV SPORTS Mohun Bagan Super Giant vs Bengaluru FC - 9 Dec 2026 VIEW INFO"
-    },
-    {
-      "stream_name": "SonyLIV",
-      "source_page": "https://sonylivbd.indiansserials.com/",
-      "match_name": "SONYLIV SPORTS Napoli vs Club Brugge - MD 6 - 8 Dec 2026 VIEW INFO",
-      "status": "UNKNOWN",
-      "raw_text": "SONYLIV SPORTS Napoli vs Club Brugge - MD 6 - 8 Dec 2026 VIEW INFO"
-    },
-    {
-      "stream_name": "SonyLIV",
-      "source_page": "https://sonylivbd.indiansserials.com/",
-      "match_name": "SONYLIV SPORTS Napoli vs. Club Brugge VIEW INFO",
-      "status": "UNKNOWN",
-      "raw_text": "SONYLIV SPORTS Napoli vs. Club Brugge VIEW INFO"
     },
     {
       "stream_name": "SonyLIV",
@@ -204,184 +246,184 @@
     {
       "stream_name": "SonyLIV",
       "source_page": "https://sonylivbd.indiansserials.com/",
-      "match_name": "SONYLIV SPORTS Real Betis vs Como - 9 Dec 2026 VIEW INFO",
+      "match_name": "SONYLIV SPORTS PSV vs. Atlético Madrid VIEW INFO",
       "status": "UNKNOWN",
-      "raw_text": "SONYLIV SPORTS Real Betis vs Como - 9 Dec 2026 VIEW INFO"
+      "raw_text": "SONYLIV SPORTS PSV vs. Atlético Madrid VIEW INFO"
     },
     {
       "stream_name": "SonyLIV",
       "source_page": "https://sonylivbd.indiansserials.com/",
-      "match_name": "SONYLIV SPORTS Roma vs. Sporting CP VIEW INFO",
+      "match_name": "SONYLIV SPORTS Racing Club de Lens vs. Bodø/Glimt VIEW INFO",
       "status": "UNKNOWN",
-      "raw_text": "SONYLIV SPORTS Roma vs. Sporting CP VIEW INFO"
+      "raw_text": "SONYLIV SPORTS Racing Club de Lens vs. Bodø/Glimt VIEW INFO"
     },
     {
       "stream_name": "SonyLIV",
       "source_page": "https://sonylivbd.indiansserials.com/",
-      "match_name": "SONYLIV SPORTS Slovan Bratislava vs FC Shakhtar Donetsk - 9 Dec 2026 VIEW INFO",
+      "match_name": "SONYLIV SPORTS Slovan Bratislava vs. Shakhtar VIEW INFO",
       "status": "UNKNOWN",
-      "raw_text": "SONYLIV SPORTS Slovan Bratislava vs FC Shakhtar Donetsk - 9 Dec 2026 VIEW INFO"
+      "raw_text": "SONYLIV SPORTS Slovan Bratislava vs. Shakhtar VIEW INFO"
     },
     {
       "stream_name": "SonyLIV",
       "source_page": "https://sonylivbd.indiansserials.com/",
-      "match_name": "SONYLIV SPORTS Viking FK vs. Feyenoord VIEW INFO",
+      "match_name": "SONYLIV SPORTS Stuttgart vs. Lille VIEW INFO",
       "status": "UNKNOWN",
-      "raw_text": "SONYLIV SPORTS Viking FK vs. Feyenoord VIEW INFO"
+      "raw_text": "SONYLIV SPORTS Stuttgart vs. Lille VIEW INFO"
     },
     {
       "stream_name": "SonyLIV",
       "source_page": "https://sonylivbd.indiansserials.com/",
-      "match_name": "SONYLIV SPORTS Villarreal vs. Sabah VIEW INFO",
+      "match_name": "Slovan Bratislava vs. Shakhtar",
       "status": "UNKNOWN",
-      "raw_text": "SONYLIV SPORTS Villarreal vs. Sabah VIEW INFO"
+      "raw_text": "Slovan Bratislava vs. Shakhtar"
     },
     {
       "stream_name": "SonyLIV",
       "source_page": "https://sonylivbd.indiansserials.com/",
-      "match_name": "Slovan Bratislava vs FC Shakhtar Donetsk - 9 Dec 2026",
+      "match_name": "Stuttgart vs. Lille",
       "status": "UNKNOWN",
-      "raw_text": "Slovan Bratislava vs FC Shakhtar Donetsk - 9 Dec 2026"
+      "raw_text": "Stuttgart vs. Lille"
     },
     {
       "stream_name": "SonyLIV",
       "source_page": "https://sonylivbd.indiansserials.com/",
-      "match_name": "Viking FK vs. Feyenoord",
-      "status": "UNKNOWN",
-      "raw_text": "Viking FK vs. Feyenoord"
-    },
-    {
-      "stream_name": "SonyLIV",
-      "source_page": "https://sonylivbd.indiansserials.com/",
-      "match_name": "Villarreal vs. Sabah",
-      "status": "UNKNOWN",
-      "raw_text": "Villarreal vs. Sabah"
-    },
-    {
-      "stream_name": "SonyLIV",
-      "source_page": "https://sonylivbd.indiansserials.com/",
-      "match_name": "◷ UPCOMING Live at 11:10 PM BDT SONYLIV SPORTS Viking FK vs. Feyenoord VIEW INFO",
+      "match_name": "● LIVE NOW SONYLIV AEK Athens vs. Galatasaray WATCH LIVE",
       "status": "LIVE",
-      "raw_text": "◷ UPCOMING Live at 11:10 PM BDT SONYLIV SPORTS Viking FK vs. Feyenoord VIEW INFO"
+      "raw_text": "● LIVE NOW SONYLIV AEK Athens vs. Galatasaray WATCH LIVE"
     },
     {
       "stream_name": "SonyLIV",
       "source_page": "https://sonylivbd.indiansserials.com/",
-      "match_name": "◷ UPCOMING Live at 11:10 PM BDT SONYLIV SPORTS Villarreal vs. Sabah VIEW INFO",
+      "match_name": "● LIVE NOW SONYLIV Aston Villa vs. PSG WATCH LIVE",
       "status": "LIVE",
-      "raw_text": "◷ UPCOMING Live at 11:10 PM BDT SONYLIV SPORTS Villarreal vs. Sabah VIEW INFO"
+      "raw_text": "● LIVE NOW SONYLIV Aston Villa vs. PSG WATCH LIVE"
     },
     {
       "stream_name": "SonyLIV",
       "source_page": "https://sonylivbd.indiansserials.com/",
-      "match_name": "◷ UPCOMING Live at 6:25 PM BDT SONYLIV SPORTS Napoli vs Club Brugge - MD 6 - 8 Dec 2026 VIEW INFO",
+      "match_name": "● LIVE NOW SONYLIV Barcelona vs. Manchester City WATCH LIVE",
       "status": "LIVE",
-      "raw_text": "◷ UPCOMING Live at 6:25 PM BDT SONYLIV SPORTS Napoli vs Club Brugge - MD 6 - 8 Dec 2026 VIEW INFO"
+      "raw_text": "● LIVE NOW SONYLIV Barcelona vs. Manchester City WATCH LIVE"
     },
     {
       "stream_name": "SonyLIV",
       "source_page": "https://sonylivbd.indiansserials.com/",
-      "match_name": "◷ UPCOMING Live at 8:25 PM BDT SONYLIV SPORTS Bayern Munich vs Slavia Praha - MD 6 - 8 Dec 2026 VIEW INFO",
+      "match_name": "● LIVE NOW SONYLIV Bayern München vs. Slavia Praha WATCH LIVE",
       "status": "LIVE",
-      "raw_text": "◷ UPCOMING Live at 8:25 PM BDT SONYLIV SPORTS Bayern Munich vs Slavia Praha - MD 6 - 8 Dec 2026 VIEW INFO"
+      "raw_text": "● LIVE NOW SONYLIV Bayern München vs. Slavia Praha WATCH LIVE"
     },
     {
       "stream_name": "SonyLIV",
       "source_page": "https://sonylivbd.indiansserials.com/",
-      "match_name": "◷ UPCOMING Thu, Dec 10 1:25 AM BDT SONYLIV SPORTS Borussia Dortmund vs Inter Milan - 10 Dec 2026 VIEW INFO",
-      "status": "SCHEDULED",
-      "raw_text": "◷ UPCOMING Thu, Dec 10 1:25 AM BDT SONYLIV SPORTS Borussia Dortmund vs Inter Milan - 10 Dec 2026 VIEW INFO"
+      "match_name": "● LIVE NOW SONYLIV Manchester United vs. RB Leipzig WATCH LIVE",
+      "status": "LIVE",
+      "raw_text": "● LIVE NOW SONYLIV Manchester United vs. RB Leipzig WATCH LIVE"
     },
     {
       "stream_name": "SonyLIV",
       "source_page": "https://sonylivbd.indiansserials.com/",
-      "match_name": "◷ UPCOMING Tomorrow 11:10 PM BDT SONYLIV SPORTS Real Betis vs Como - 9 Dec 2026 VIEW INFO",
-      "status": "SCHEDULED",
-      "raw_text": "◷ UPCOMING Tomorrow 11:10 PM BDT SONYLIV SPORTS Real Betis vs Como - 9 Dec 2026 VIEW INFO"
+      "match_name": "● LIVE NOW SONYLIV Napoli vs. Club Brugge WATCH LIVE",
+      "status": "LIVE",
+      "raw_text": "● LIVE NOW SONYLIV Napoli vs. Club Brugge WATCH LIVE"
     },
     {
       "stream_name": "SonyLIV",
       "source_page": "https://sonylivbd.indiansserials.com/",
-      "match_name": "◷ UPCOMING Tomorrow 11:10 PM BDT SONYLIV SPORTS Slovan Bratislava vs FC Shakhtar Donetsk - 9 Dec 2026 VIEW INFO",
-      "status": "SCHEDULED",
-      "raw_text": "◷ UPCOMING Tomorrow 11:10 PM BDT SONYLIV SPORTS Slovan Bratislava vs FC Shakhtar Donetsk - 9 Dec 2026 VIEW INFO"
+      "match_name": "● LIVE NOW SONYLIV Roma vs. Sporting CP WATCH LIVE",
+      "status": "LIVE",
+      "raw_text": "● LIVE NOW SONYLIV Roma vs. Sporting CP WATCH LIVE"
     },
     {
       "stream_name": "SonyLIV",
       "source_page": "https://sonylivbd.indiansserials.com/",
-      "match_name": "◷ UPCOMING Tomorrow 1:25 AM BDT SONYLIV SPORTS AEK Athens vs. Galatasaray VIEW INFO",
-      "status": "SCHEDULED",
-      "raw_text": "◷ UPCOMING Tomorrow 1:25 AM BDT SONYLIV SPORTS AEK Athens vs. Galatasaray VIEW INFO"
+      "match_name": "◷ UPCOMING Live at 11:10 PM BDT SONYLIV SPORTS Betis vs. Calcio Como 1907 VIEW INFO",
+      "status": "LIVE",
+      "raw_text": "◷ UPCOMING Live at 11:10 PM BDT SONYLIV SPORTS Betis vs. Calcio Como 1907 VIEW INFO"
     },
     {
       "stream_name": "SonyLIV",
       "source_page": "https://sonylivbd.indiansserials.com/",
-      "match_name": "◷ UPCOMING Tomorrow 1:25 AM BDT SONYLIV SPORTS Aston Villa vs. PSG VIEW INFO",
-      "status": "SCHEDULED",
-      "raw_text": "◷ UPCOMING Tomorrow 1:25 AM BDT SONYLIV SPORTS Aston Villa vs. PSG VIEW INFO"
+      "match_name": "◷ UPCOMING Live at 11:10 PM BDT SONYLIV SPORTS Slovan Bratislava vs. Shakhtar VIEW INFO",
+      "status": "LIVE",
+      "raw_text": "◷ UPCOMING Live at 11:10 PM BDT SONYLIV SPORTS Slovan Bratislava vs. Shakhtar VIEW INFO"
     },
     {
       "stream_name": "SonyLIV",
       "source_page": "https://sonylivbd.indiansserials.com/",
-      "match_name": "◷ UPCOMING Tomorrow 1:25 AM BDT SONYLIV SPORTS Barcelona vs. Manchester City VIEW INFO",
-      "status": "SCHEDULED",
-      "raw_text": "◷ UPCOMING Tomorrow 1:25 AM BDT SONYLIV SPORTS Barcelona vs. Manchester City VIEW INFO"
+      "match_name": "◷ UPCOMING Live at 4:30 PM BDT SONYLIV SPORTS Odisha FC vs FC Goa - 9 Dec 2026 VIEW INFO",
+      "status": "LIVE",
+      "raw_text": "◷ UPCOMING Live at 4:30 PM BDT SONYLIV SPORTS Odisha FC vs FC Goa - 9 Dec 2026 VIEW INFO"
     },
     {
       "stream_name": "SonyLIV",
       "source_page": "https://sonylivbd.indiansserials.com/",
-      "match_name": "◷ UPCOMING Tomorrow 1:25 AM BDT SONYLIV SPORTS Bayern München vs. Slavia Praha VIEW INFO",
-      "status": "SCHEDULED",
-      "raw_text": "◷ UPCOMING Tomorrow 1:25 AM BDT SONYLIV SPORTS Bayern München vs. Slavia Praha VIEW INFO"
+      "match_name": "◷ UPCOMING Live at 6:25 PM BDT SONYLIV SPORTS Arsenal vs Real Madrid - 9 Dec 2026 VIEW INFO",
+      "status": "LIVE",
+      "raw_text": "◷ UPCOMING Live at 6:25 PM BDT SONYLIV SPORTS Arsenal vs Real Madrid - 9 Dec 2026 VIEW INFO"
     },
     {
       "stream_name": "SonyLIV",
       "source_page": "https://sonylivbd.indiansserials.com/",
-      "match_name": "◷ UPCOMING Tomorrow 1:25 AM BDT SONYLIV SPORTS Manchester United vs. RB Leipzig VIEW INFO",
-      "status": "SCHEDULED",
-      "raw_text": "◷ UPCOMING Tomorrow 1:25 AM BDT SONYLIV SPORTS Manchester United vs. RB Leipzig VIEW INFO"
+      "match_name": "◷ UPCOMING Live at 7 PM BDT SONYLIV SPORTS Mohun Bagan Super Giant vs Bengaluru FC - 9 Dec 2026 VIEW INFO",
+      "status": "LIVE",
+      "raw_text": "◷ UPCOMING Live at 7 PM BDT SONYLIV SPORTS Mohun Bagan Super Giant vs Bengaluru FC - 9 Dec 2026 VIEW INFO"
     },
     {
       "stream_name": "SonyLIV",
       "source_page": "https://sonylivbd.indiansserials.com/",
-      "match_name": "◷ UPCOMING Tomorrow 1:25 AM BDT SONYLIV SPORTS Napoli vs. Club Brugge VIEW INFO",
-      "status": "SCHEDULED",
-      "raw_text": "◷ UPCOMING Tomorrow 1:25 AM BDT SONYLIV SPORTS Napoli vs. Club Brugge VIEW INFO"
+      "match_name": "◷ UPCOMING Live at 8:25 PM BDT SONYLIV SPORTS PSV Eindhoven vs Atletico de Madrid - 9 Dec 2026 VIEW INFO",
+      "status": "LIVE",
+      "raw_text": "◷ UPCOMING Live at 8:25 PM BDT SONYLIV SPORTS PSV Eindhoven vs Atletico de Madrid - 9 Dec 2026 VIEW INFO"
     },
     {
       "stream_name": "SonyLIV",
       "source_page": "https://sonylivbd.indiansserials.com/",
-      "match_name": "◷ UPCOMING Tomorrow 1:25 AM BDT SONYLIV SPORTS Roma vs. Sporting CP VIEW INFO",
+      "match_name": "◷ UPCOMING Tomorrow 1:25 AM BDT SONYLIV SPORTS Arsenal vs. Real Madrid VIEW INFO",
       "status": "SCHEDULED",
-      "raw_text": "◷ UPCOMING Tomorrow 1:25 AM BDT SONYLIV SPORTS Roma vs. Sporting CP VIEW INFO"
+      "raw_text": "◷ UPCOMING Tomorrow 1:25 AM BDT SONYLIV SPORTS Arsenal vs. Real Madrid VIEW INFO"
     },
     {
       "stream_name": "SonyLIV",
       "source_page": "https://sonylivbd.indiansserials.com/",
-      "match_name": "◷ UPCOMING Tomorrow 4:30 PM BDT SONYLIV SPORTS Odisha FC vs FC Goa - 9 Dec 2026 VIEW INFO",
+      "match_name": "◷ UPCOMING Tomorrow 1:25 AM BDT SONYLIV SPORTS Dortmund vs. Inter VIEW INFO",
       "status": "SCHEDULED",
-      "raw_text": "◷ UPCOMING Tomorrow 4:30 PM BDT SONYLIV SPORTS Odisha FC vs FC Goa - 9 Dec 2026 VIEW INFO"
+      "raw_text": "◷ UPCOMING Tomorrow 1:25 AM BDT SONYLIV SPORTS Dortmund vs. Inter VIEW INFO"
     },
     {
       "stream_name": "SonyLIV",
       "source_page": "https://sonylivbd.indiansserials.com/",
-      "match_name": "◷ UPCOMING Tomorrow 6:25 PM BDT SONYLIV SPORTS Arsenal vs Real Madrid - 9 Dec 2026 VIEW INFO",
+      "match_name": "◷ UPCOMING Tomorrow 1:25 AM BDT SONYLIV SPORTS LASK vs. Fenerbahçe VIEW INFO",
       "status": "SCHEDULED",
-      "raw_text": "◷ UPCOMING Tomorrow 6:25 PM BDT SONYLIV SPORTS Arsenal vs Real Madrid - 9 Dec 2026 VIEW INFO"
+      "raw_text": "◷ UPCOMING Tomorrow 1:25 AM BDT SONYLIV SPORTS LASK vs. Fenerbahçe VIEW INFO"
     },
     {
       "stream_name": "SonyLIV",
       "source_page": "https://sonylivbd.indiansserials.com/",
-      "match_name": "◷ UPCOMING Tomorrow 7 PM BDT SONYLIV SPORTS Mohun Bagan Super Giant vs Bengaluru FC - 9 Dec 2026 VIEW INFO",
+      "match_name": "◷ UPCOMING Tomorrow 1:25 AM BDT SONYLIV SPORTS Liverpool vs. Porto VIEW INFO",
       "status": "SCHEDULED",
-      "raw_text": "◷ UPCOMING Tomorrow 7 PM BDT SONYLIV SPORTS Mohun Bagan Super Giant vs Bengaluru FC - 9 Dec 2026 VIEW INFO"
+      "raw_text": "◷ UPCOMING Tomorrow 1:25 AM BDT SONYLIV SPORTS Liverpool vs. Porto VIEW INFO"
     },
     {
       "stream_name": "SonyLIV",
       "source_page": "https://sonylivbd.indiansserials.com/",
-      "match_name": "◷ UPCOMING Tomorrow 8:25 PM BDT SONYLIV SPORTS PSV Eindhoven vs Atletico de Madrid - 9 Dec 2026 VIEW INFO",
+      "match_name": "◷ UPCOMING Tomorrow 1:25 AM BDT SONYLIV SPORTS PSV vs. Atlético Madrid VIEW INFO",
       "status": "SCHEDULED",
-      "raw_text": "◷ UPCOMING Tomorrow 8:25 PM BDT SONYLIV SPORTS PSV Eindhoven vs Atletico de Madrid - 9 Dec 2026 VIEW INFO"
+      "raw_text": "◷ UPCOMING Tomorrow 1:25 AM BDT SONYLIV SPORTS PSV vs. Atlético Madrid VIEW INFO"
+    },
+    {
+      "stream_name": "SonyLIV",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "match_name": "◷ UPCOMING Tomorrow 1:25 AM BDT SONYLIV SPORTS Racing Club de Lens vs. Bodø/Glimt VIEW INFO",
+      "status": "SCHEDULED",
+      "raw_text": "◷ UPCOMING Tomorrow 1:25 AM BDT SONYLIV SPORTS Racing Club de Lens vs. Bodø/Glimt VIEW INFO"
+    },
+    {
+      "stream_name": "SonyLIV",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "match_name": "◷ UPCOMING Tomorrow 1:25 AM BDT SONYLIV SPORTS Stuttgart vs. Lille VIEW INFO",
+      "status": "SCHEDULED",
+      "raw_text": "◷ UPCOMING Tomorrow 1:25 AM BDT SONYLIV SPORTS Stuttgart vs. Lille VIEW INFO"
     },
     {
       "stream_name": "Willow TV",
@@ -428,6 +470,13 @@
     {
       "stream_name": "Willow TV",
       "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "ACC Women's U19 Asia Cup 2026 - 7th Match - Sri Lanka Women U19 vs United Arab Emirates Women U19",
+      "status": "UNKNOWN",
+      "raw_text": "ACC Women's U19 Asia Cup 2026 - 7th Match - Sri Lanka Women U19 vs United Arab Emirates Women U19"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
       "match_name": "Bangladesh tour of South Africa 2026 - 1st T20I - South Africa vs Bangladesh",
       "status": "UNKNOWN",
       "raw_text": "Bangladesh tour of South Africa 2026 - 1st T20I - South Africa vs Bangladesh"
@@ -466,13 +515,6 @@
       "match_name": "India vs. Sri Lanka",
       "status": "UNKNOWN",
       "raw_text": "India vs. Sri Lanka"
-    },
-    {
-      "stream_name": "Willow TV",
-      "source_page": "https://willowtv.rangdhonu.live/",
-      "match_name": "International League T20 2026 - 23rd Match - Dubai Capitals vs Sharjah Warriorz",
-      "status": "UNKNOWN",
-      "raw_text": "International League T20 2026 - 23rd Match - Dubai Capitals vs Sharjah Warriorz"
     },
     {
       "stream_name": "Willow TV",
@@ -561,6 +603,13 @@
     {
       "stream_name": "Willow TV",
       "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "LIVE SPORTS EVENT ACC Women's U19 Asia Cup 2026 - 7th Match - Sri Lanka Women U19 vs United Arab Emirates Women U19 VIEW INFO",
+      "status": "LIVE",
+      "raw_text": "LIVE SPORTS EVENT ACC Women's U19 Asia Cup 2026 - 7th Match - Sri Lanka Women U19 vs United Arab Emirates Women U19 VIEW INFO"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
       "match_name": "LIVE SPORTS EVENT Bangladesh tour of South Africa 2026 - 1st T20I - South Africa vs Bangladesh VIEW INFO",
       "status": "LIVE",
       "raw_text": "LIVE SPORTS EVENT Bangladesh tour of South Africa 2026 - 1st T20I - South Africa vs Bangladesh VIEW INFO"
@@ -599,13 +648,6 @@
       "match_name": "LIVE SPORTS EVENT India vs. Sri Lanka VIEW INFO",
       "status": "LIVE",
       "raw_text": "LIVE SPORTS EVENT India vs. Sri Lanka VIEW INFO"
-    },
-    {
-      "stream_name": "Willow TV",
-      "source_page": "https://willowtv.rangdhonu.live/",
-      "match_name": "LIVE SPORTS EVENT International League T20 2026 - 23rd Match - Dubai Capitals vs Sharjah Warriorz VIEW INFO",
-      "status": "LIVE",
-      "raw_text": "LIVE SPORTS EVENT International League T20 2026 - 23rd Match - Dubai Capitals vs Sharjah Warriorz VIEW INFO"
     },
     {
       "stream_name": "Willow TV",
@@ -687,9 +729,30 @@
     {
       "stream_name": "Willow TV",
       "source_page": "https://willowtv.rangdhonu.live/",
-      "match_name": "◷ UPCOMING Live at 8:30 PM BDT LIVE SPORTS EVENT International League T20 2026 - 23rd Match - Dubai Capitals vs Sharjah Warriorz VIEW INFO",
+      "match_name": "◷ UPCOMING Live at 2 PM BDT LIVE SPORTS EVENT India Women tour of South Africa 2026 - One-off Test - South Africa Women vs India Women VIEW INFO",
       "status": "LIVE",
-      "raw_text": "◷ UPCOMING Live at 8:30 PM BDT LIVE SPORTS EVENT International League T20 2026 - 23rd Match - Dubai Capitals vs Sharjah Warriorz VIEW INFO"
+      "raw_text": "◷ UPCOMING Live at 2 PM BDT LIVE SPORTS EVENT India Women tour of South Africa 2026 - One-off Test - South Africa Women vs India Women VIEW INFO"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "◷ UPCOMING Live at 8:20 AM BDT LIVE SPORTS EVENT New Zealand tour of Australia 2026-27 - 1st Test - Australia vs New Zealand VIEW INFO",
+      "status": "LIVE",
+      "raw_text": "◷ UPCOMING Live at 8:20 AM BDT LIVE SPORTS EVENT New Zealand tour of Australia 2026-27 - 1st Test - Australia vs New Zealand VIEW INFO"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "◷ UPCOMING Live at 8:30 PM BDT LIVE SPORTS EVENT International League T20 2026 - 24th Match - Sharjah Warriorz vs Abu Dhabi Knight Riders VIEW INFO",
+      "status": "LIVE",
+      "raw_text": "◷ UPCOMING Live at 8:30 PM BDT LIVE SPORTS EVENT International League T20 2026 - 24th Match - Sharjah Warriorz vs Abu Dhabi Knight Riders VIEW INFO"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "◷ UPCOMING Mon, Dec 14 10:30 AM BDT LIVE SPORTS EVENT ACC Women's U19 Asia Cup 2026 - 7th Match - Sri Lanka Women U19 vs United Arab Emirates Women U19 VIEW INFO",
+      "status": "LIVE",
+      "raw_text": "◷ UPCOMING Mon, Dec 14 10:30 AM BDT LIVE SPORTS EVENT ACC Women's U19 Asia Cup 2026 - 7th Match - Sri Lanka Women U19 vs United Arab Emirates Women U19 VIEW INFO"
     },
     {
       "stream_name": "Willow TV",
@@ -771,42 +834,21 @@
     {
       "stream_name": "Willow TV",
       "source_page": "https://willowtv.rangdhonu.live/",
-      "match_name": "◷ UPCOMING Thu, Dec 10 10 PM BDT LIVE SPORTS EVENT Bangladesh tour of South Africa 2026 - 1st T20I - South Africa vs Bangladesh VIEW INFO",
+      "match_name": "◷ UPCOMING Tomorrow 10 PM BDT LIVE SPORTS EVENT Bangladesh tour of South Africa 2026 - 1st T20I - South Africa vs Bangladesh VIEW INFO",
       "status": "LIVE",
-      "raw_text": "◷ UPCOMING Thu, Dec 10 10 PM BDT LIVE SPORTS EVENT Bangladesh tour of South Africa 2026 - 1st T20I - South Africa vs Bangladesh VIEW INFO"
+      "raw_text": "◷ UPCOMING Tomorrow 10 PM BDT LIVE SPORTS EVENT Bangladesh tour of South Africa 2026 - 1st T20I - South Africa vs Bangladesh VIEW INFO"
     },
     {
       "stream_name": "Willow TV",
       "source_page": "https://willowtv.rangdhonu.live/",
-      "match_name": "◷ UPCOMING Thu, Dec 10 8:30 PM BDT LIVE SPORTS EVENT International League T20 2026 - 25th Match - Dubai Capitals vs Gulf Giants VIEW INFO",
+      "match_name": "◷ UPCOMING Tomorrow 8:30 PM BDT LIVE SPORTS EVENT International League T20 2026 - 25th Match - Dubai Capitals vs Gulf Giants VIEW INFO",
       "status": "LIVE",
-      "raw_text": "◷ UPCOMING Thu, Dec 10 8:30 PM BDT LIVE SPORTS EVENT International League T20 2026 - 25th Match - Dubai Capitals vs Gulf Giants VIEW INFO"
-    },
-    {
-      "stream_name": "Willow TV",
-      "source_page": "https://willowtv.rangdhonu.live/",
-      "match_name": "◷ UPCOMING Tomorrow 2 PM BDT LIVE SPORTS EVENT India Women tour of South Africa 2026 - One-off Test - South Africa Women vs India Women VIEW INFO",
-      "status": "LIVE",
-      "raw_text": "◷ UPCOMING Tomorrow 2 PM BDT LIVE SPORTS EVENT India Women tour of South Africa 2026 - One-off Test - South Africa Women vs India Women VIEW INFO"
-    },
-    {
-      "stream_name": "Willow TV",
-      "source_page": "https://willowtv.rangdhonu.live/",
-      "match_name": "◷ UPCOMING Tomorrow 8:20 AM BDT LIVE SPORTS EVENT New Zealand tour of Australia 2026-27 - 1st Test - Australia vs New Zealand VIEW INFO",
-      "status": "LIVE",
-      "raw_text": "◷ UPCOMING Tomorrow 8:20 AM BDT LIVE SPORTS EVENT New Zealand tour of Australia 2026-27 - 1st Test - Australia vs New Zealand VIEW INFO"
-    },
-    {
-      "stream_name": "Willow TV",
-      "source_page": "https://willowtv.rangdhonu.live/",
-      "match_name": "◷ UPCOMING Tomorrow 8:30 PM BDT LIVE SPORTS EVENT International League T20 2026 - 24th Match - Sharjah Warriorz vs Abu Dhabi Knight Riders VIEW INFO",
-      "status": "LIVE",
-      "raw_text": "◷ UPCOMING Tomorrow 8:30 PM BDT LIVE SPORTS EVENT International League T20 2026 - 24th Match - Sharjah Warriorz vs Abu Dhabi Knight Riders VIEW INFO"
+      "raw_text": "◷ UPCOMING Tomorrow 8:30 PM BDT LIVE SPORTS EVENT International League T20 2026 - 25th Match - Dubai Capitals vs Gulf Giants VIEW INFO"
     }
   ],
   "streams": [
     {
-      "url": "https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/dhmigbxixm/out/v1/24b79fc879c149c580174579cbe6a87c/cenc.mpd",
+      "url": "https://a96aivottlinear-a.akamaihd.net/OTTB/fra-nitro/live/clients/dash/enc/iltz4gxm1c/out/v1/dd19d5ee281b4b19b32b17e803ddfd0e/cenc.mpd",
       "kind": "encrypted_dash_manifest",
       "format": "DASH",
       "drm": "CENC",
@@ -817,12 +859,12 @@
       "page_title": "SONY LIV - Match Center",
       "detection_source": "automated_browser_observation",
       "match_name": null,
-      "first_seen_utc": "2026-12-08T09:41:08.560566+00:00",
-      "last_seen_utc": "2026-12-08T09:41:08.560566+00:00",
+      "first_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "last_seen_utc": "2026-12-08T21:42:31.062729+00:00",
       "detection_count": 1
     },
     {
-      "url": "https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/dhmigbxixm/out/v1/24b79fc879c149c580174579cbe6a87c/cenc_audio_7_0_46729.mp4?m=1796479078",
+      "url": "https://a96aivottlinear-a.akamaihd.net/OTTB/fra-nitro/live/clients/dash/enc/iltz4gxm1c/out/v1/dd19d5ee281b4b19b32b17e803ddfd0e/cenc_audio_5_0_9319.mp4?m=1796498808",
       "kind": "encrypted_dash_segment",
       "format": null,
       "drm": null,
@@ -833,12 +875,12 @@
       "page_title": "SONY LIV - Match Center",
       "detection_source": "automated_browser_observation",
       "match_name": null,
-      "first_seen_utc": "2026-12-08T09:41:08.560566+00:00",
-      "last_seen_utc": "2026-12-08T09:41:08.560566+00:00",
+      "first_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "last_seen_utc": "2026-12-08T21:42:31.062729+00:00",
       "detection_count": 1
     },
     {
-      "url": "https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/dhmigbxixm/out/v1/24b79fc879c149c580174579cbe6a87c/cenc_audio_7_0_46730.mp4?m=1796479078",
+      "url": "https://a96aivottlinear-a.akamaihd.net/OTTB/fra-nitro/live/clients/dash/enc/iltz4gxm1c/out/v1/dd19d5ee281b4b19b32b17e803ddfd0e/cenc_audio_5_0_9320.mp4?m=1796498808",
       "kind": "encrypted_dash_segment",
       "format": null,
       "drm": null,
@@ -849,12 +891,12 @@
       "page_title": "SONY LIV - Match Center",
       "detection_source": "automated_browser_observation",
       "match_name": null,
-      "first_seen_utc": "2026-12-08T09:41:08.560566+00:00",
-      "last_seen_utc": "2026-12-08T09:41:08.560566+00:00",
+      "first_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "last_seen_utc": "2026-12-08T21:42:31.062729+00:00",
       "detection_count": 1
     },
     {
-      "url": "https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/dhmigbxixm/out/v1/24b79fc879c149c580174579cbe6a87c/cenc_audio_7_0_46731.mp4?m=1796479078",
+      "url": "https://a96aivottlinear-a.akamaihd.net/OTTB/fra-nitro/live/clients/dash/enc/iltz4gxm1c/out/v1/dd19d5ee281b4b19b32b17e803ddfd0e/cenc_audio_5_0_9321.mp4?m=1796498808",
       "kind": "encrypted_dash_segment",
       "format": null,
       "drm": null,
@@ -865,12 +907,108 @@
       "page_title": "SONY LIV - Match Center",
       "detection_source": "automated_browser_observation",
       "match_name": null,
-      "first_seen_utc": "2026-12-08T09:41:08.560566+00:00",
-      "last_seen_utc": "2026-12-08T09:41:08.560566+00:00",
+      "first_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "last_seen_utc": "2026-12-08T21:42:31.062729+00:00",
       "detection_count": 1
     },
     {
-      "url": "https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/dhmigbxixm/out/v1/24b79fc879c149c580174579cbe6a87c/cenc_audio_7_0_46732.mp4?m=1796479078",
+      "url": "https://a96aivottlinear-a.akamaihd.net/OTTB/fra-nitro/live/clients/dash/enc/iltz4gxm1c/out/v1/dd19d5ee281b4b19b32b17e803ddfd0e/cenc_audio_5_0_9465.mp4?m=1796498808",
+      "kind": "encrypted_dash_segment",
+      "format": null,
+      "drm": null,
+      "status": 200,
+      "content_type": "video/mp4",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "stream_name": "SonyLIV",
+      "page_title": "SONY LIV - Match Center",
+      "detection_source": "automated_browser_observation",
+      "match_name": null,
+      "first_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "last_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "detection_count": 1
+    },
+    {
+      "url": "https://a96aivottlinear-a.akamaihd.net/OTTB/fra-nitro/live/clients/dash/enc/iltz4gxm1c/out/v1/dd19d5ee281b4b19b32b17e803ddfd0e/cenc_audio_5_0_init.mp4?m=1796498808",
+      "kind": "encrypted_dash_segment",
+      "format": null,
+      "drm": null,
+      "status": 200,
+      "content_type": "video/mp4",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "stream_name": "SonyLIV",
+      "page_title": "SONY LIV - Match Center",
+      "detection_source": "automated_browser_observation",
+      "match_name": null,
+      "first_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "last_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "detection_count": 1
+    },
+    {
+      "url": "https://a96aivottlinear-a.akamaihd.net/OTTB/fra-nitro/live/clients/dash/enc/iltz4gxm1c/out/v1/dd19d5ee281b4b19b32b17e803ddfd0e/cenc_video_4_0_9319.mp4?m=1796498808",
+      "kind": "encrypted_dash_segment",
+      "format": null,
+      "drm": null,
+      "status": 200,
+      "content_type": "video/mp4",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "stream_name": "SonyLIV",
+      "page_title": "SONY LIV - Match Center",
+      "detection_source": "automated_browser_observation",
+      "match_name": null,
+      "first_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "last_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "detection_count": 1
+    },
+    {
+      "url": "https://a96aivottlinear-a.akamaihd.net/OTTB/fra-nitro/live/clients/dash/enc/iltz4gxm1c/out/v1/dd19d5ee281b4b19b32b17e803ddfd0e/cenc_video_4_0_9320.mp4?m=1796498808",
+      "kind": "encrypted_dash_segment",
+      "format": null,
+      "drm": null,
+      "status": 200,
+      "content_type": "video/mp4",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "stream_name": "SonyLIV",
+      "page_title": "SONY LIV - Match Center",
+      "detection_source": "automated_browser_observation",
+      "match_name": null,
+      "first_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "last_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "detection_count": 1
+    },
+    {
+      "url": "https://a96aivottlinear-a.akamaihd.net/OTTB/fra-nitro/live/clients/dash/enc/iltz4gxm1c/out/v1/dd19d5ee281b4b19b32b17e803ddfd0e/cenc_video_4_0_init.mp4?m=1796498808",
+      "kind": "encrypted_dash_segment",
+      "format": null,
+      "drm": null,
+      "status": 200,
+      "content_type": "video/mp4",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "stream_name": "SonyLIV",
+      "page_title": "SONY LIV - Match Center",
+      "detection_source": "automated_browser_observation",
+      "match_name": null,
+      "first_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "last_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "detection_count": 1
+    },
+    {
+      "url": "https://a96aivottlinear-a.akamaihd.net/OTTB/fra-nitro/live/clients/dash/enc/iltz4gxm1c/out/v1/dd19d5ee281b4b19b32b17e803ddfd0e/cenc_video_7_0_9319.mp4?m=1796498808",
+      "kind": "encrypted_dash_segment",
+      "format": null,
+      "drm": null,
+      "status": 200,
+      "content_type": "video/mp4",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "stream_name": "SonyLIV",
+      "page_title": "SONY LIV - Match Center",
+      "detection_source": "automated_browser_observation",
+      "match_name": null,
+      "first_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "last_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "detection_count": 1
+    },
+    {
+      "url": "https://a96aivottlinear-a.akamaihd.net/OTTB/fra-nitro/live/clients/dash/enc/iltz4gxm1c/out/v1/dd19d5ee281b4b19b32b17e803ddfd0e/cenc_video_7_0_9465.mp4?m=1796498808",
       "kind": "encrypted_dash_segment",
       "format": null,
       "drm": null,
@@ -881,28 +1019,12 @@
       "page_title": "SONY LIV - Match Center",
       "detection_source": "automated_browser_observation",
       "match_name": null,
-      "first_seen_utc": "2026-12-08T09:41:08.560566+00:00",
-      "last_seen_utc": "2026-12-08T09:41:08.560566+00:00",
+      "first_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "last_seen_utc": "2026-12-08T21:42:31.062729+00:00",
       "detection_count": 1
     },
     {
-      "url": "https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/dhmigbxixm/out/v1/24b79fc879c149c580174579cbe6a87c/cenc_audio_7_0_46875.mp4?m=1796479078",
-      "kind": "encrypted_dash_segment",
-      "format": null,
-      "drm": null,
-      "status": null,
-      "content_type": "",
-      "source_page": "https://sonylivbd.indiansserials.com/",
-      "stream_name": "SonyLIV",
-      "page_title": "SONY LIV - Match Center",
-      "detection_source": "automated_browser_observation",
-      "match_name": null,
-      "first_seen_utc": "2026-12-08T09:41:08.560566+00:00",
-      "last_seen_utc": "2026-12-08T09:41:08.560566+00:00",
-      "detection_count": 1
-    },
-    {
-      "url": "https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/dhmigbxixm/out/v1/24b79fc879c149c580174579cbe6a87c/cenc_audio_7_0_init.mp4?m=1796479078",
+      "url": "https://a96aivottlinear-a.akamaihd.net/OTTB/fra-nitro/live/clients/dash/enc/iltz4gxm1c/out/v1/dd19d5ee281b4b19b32b17e803ddfd0e/cenc_video_7_0_init.mp4?m=1796498808",
       "kind": "encrypted_dash_segment",
       "format": null,
       "drm": null,
@@ -913,140 +1035,12 @@
       "page_title": "SONY LIV - Match Center",
       "detection_source": "automated_browser_observation",
       "match_name": null,
-      "first_seen_utc": "2026-12-08T09:41:08.560566+00:00",
-      "last_seen_utc": "2026-12-08T09:41:08.560566+00:00",
+      "first_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "last_seen_utc": "2026-12-08T21:42:31.062729+00:00",
       "detection_count": 1
     },
     {
-      "url": "https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/dhmigbxixm/out/v1/24b79fc879c149c580174579cbe6a87c/cenc_video_3_0_46729.mp4?m=1796479078",
-      "kind": "encrypted_dash_segment",
-      "format": null,
-      "drm": null,
-      "status": 200,
-      "content_type": "video/mp4",
-      "source_page": "https://sonylivbd.indiansserials.com/",
-      "stream_name": "SonyLIV",
-      "page_title": "SONY LIV - Match Center",
-      "detection_source": "automated_browser_observation",
-      "match_name": null,
-      "first_seen_utc": "2026-12-08T09:41:08.560566+00:00",
-      "last_seen_utc": "2026-12-08T09:41:08.560566+00:00",
-      "detection_count": 1
-    },
-    {
-      "url": "https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/dhmigbxixm/out/v1/24b79fc879c149c580174579cbe6a87c/cenc_video_3_0_46730.mp4?m=1796479078",
-      "kind": "encrypted_dash_segment",
-      "format": null,
-      "drm": null,
-      "status": 200,
-      "content_type": "video/mp4",
-      "source_page": "https://sonylivbd.indiansserials.com/",
-      "stream_name": "SonyLIV",
-      "page_title": "SONY LIV - Match Center",
-      "detection_source": "automated_browser_observation",
-      "match_name": null,
-      "first_seen_utc": "2026-12-08T09:41:08.560566+00:00",
-      "last_seen_utc": "2026-12-08T09:41:08.560566+00:00",
-      "detection_count": 1
-    },
-    {
-      "url": "https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/dhmigbxixm/out/v1/24b79fc879c149c580174579cbe6a87c/cenc_video_3_0_46731.mp4?m=1796479078",
-      "kind": "encrypted_dash_segment",
-      "format": null,
-      "drm": null,
-      "status": 200,
-      "content_type": "video/mp4",
-      "source_page": "https://sonylivbd.indiansserials.com/",
-      "stream_name": "SonyLIV",
-      "page_title": "SONY LIV - Match Center",
-      "detection_source": "automated_browser_observation",
-      "match_name": null,
-      "first_seen_utc": "2026-12-08T09:41:08.560566+00:00",
-      "last_seen_utc": "2026-12-08T09:41:08.560566+00:00",
-      "detection_count": 1
-    },
-    {
-      "url": "https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/dhmigbxixm/out/v1/24b79fc879c149c580174579cbe6a87c/cenc_video_3_0_46732.mp4?m=1796479078",
-      "kind": "encrypted_dash_segment",
-      "format": null,
-      "drm": null,
-      "status": null,
-      "content_type": "",
-      "source_page": "https://sonylivbd.indiansserials.com/",
-      "stream_name": "SonyLIV",
-      "page_title": "SONY LIV - Match Center",
-      "detection_source": "automated_browser_observation",
-      "match_name": null,
-      "first_seen_utc": "2026-12-08T09:41:08.560566+00:00",
-      "last_seen_utc": "2026-12-08T09:41:08.560566+00:00",
-      "detection_count": 1
-    },
-    {
-      "url": "https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/dhmigbxixm/out/v1/24b79fc879c149c580174579cbe6a87c/cenc_video_3_0_init.mp4?m=1796479078",
-      "kind": "encrypted_dash_segment",
-      "format": null,
-      "drm": null,
-      "status": 200,
-      "content_type": "video/mp4",
-      "source_page": "https://sonylivbd.indiansserials.com/",
-      "stream_name": "SonyLIV",
-      "page_title": "SONY LIV - Match Center",
-      "detection_source": "automated_browser_observation",
-      "match_name": null,
-      "first_seen_utc": "2026-12-08T09:41:08.560566+00:00",
-      "last_seen_utc": "2026-12-08T09:41:08.560566+00:00",
-      "detection_count": 1
-    },
-    {
-      "url": "https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/dhmigbxixm/out/v1/24b79fc879c149c580174579cbe6a87c/cenc_video_6_0_46729.mp4?m=1796479078",
-      "kind": "encrypted_dash_segment",
-      "format": null,
-      "drm": null,
-      "status": 200,
-      "content_type": "video/mp4",
-      "source_page": "https://sonylivbd.indiansserials.com/",
-      "stream_name": "SonyLIV",
-      "page_title": "SONY LIV - Match Center",
-      "detection_source": "automated_browser_observation",
-      "match_name": null,
-      "first_seen_utc": "2026-12-08T09:41:08.560566+00:00",
-      "last_seen_utc": "2026-12-08T09:41:08.560566+00:00",
-      "detection_count": 1
-    },
-    {
-      "url": "https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/dhmigbxixm/out/v1/24b79fc879c149c580174579cbe6a87c/cenc_video_6_0_46875.mp4?m=1796479078",
-      "kind": "encrypted_dash_segment",
-      "format": null,
-      "drm": null,
-      "status": null,
-      "content_type": "",
-      "source_page": "https://sonylivbd.indiansserials.com/",
-      "stream_name": "SonyLIV",
-      "page_title": "SONY LIV - Match Center",
-      "detection_source": "automated_browser_observation",
-      "match_name": null,
-      "first_seen_utc": "2026-12-08T09:41:08.560566+00:00",
-      "last_seen_utc": "2026-12-08T09:41:08.560566+00:00",
-      "detection_count": 1
-    },
-    {
-      "url": "https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/dhmigbxixm/out/v1/24b79fc879c149c580174579cbe6a87c/cenc_video_6_0_init.mp4?m=1796479078",
-      "kind": "encrypted_dash_segment",
-      "format": null,
-      "drm": null,
-      "status": 200,
-      "content_type": "video/mp4",
-      "source_page": "https://sonylivbd.indiansserials.com/",
-      "stream_name": "SonyLIV",
-      "page_title": "SONY LIV - Match Center",
-      "detection_source": "automated_browser_observation",
-      "match_name": null,
-      "first_seen_utc": "2026-12-08T09:41:08.560566+00:00",
-      "last_seen_utc": "2026-12-08T09:41:08.560566+00:00",
-      "detection_count": 1
-    },
-    {
-      "url": "https://dash-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/wvziwy47fn/out/v1/249b120b597f4e61ae1c136c8b250ee3/cenc.mpd",
+      "url": "https://dash-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/adv4vaywq5/out/v1/314b0cc5fc6643ae95c7e47b5c40c167/cenc.mpd",
       "kind": "encrypted_dash_manifest",
       "format": "DASH",
       "drm": "CENC",
@@ -1057,12 +1051,12 @@
       "page_title": "SONY LIV - Match Center",
       "detection_source": "automated_browser_observation",
       "match_name": null,
-      "first_seen_utc": "2026-12-08T09:41:08.560566+00:00",
-      "last_seen_utc": "2026-12-08T09:41:08.560566+00:00",
+      "first_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "last_seen_utc": "2026-12-08T21:42:31.062729+00:00",
       "detection_count": 1
     },
     {
-      "url": "https://dash-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/wvziwy47fn/out/v1/249b120b597f4e61ae1c136c8b250ee3/cenc_audio_6_0_46949.mp4?m=1796478934",
+      "url": "https://dash-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/adv4vaywq5/out/v1/314b0cc5fc6643ae95c7e47b5c40c167/cenc_audio_7_0_9372.mp4?m=1796498820",
       "kind": "encrypted_dash_segment",
       "format": null,
       "drm": null,
@@ -1073,12 +1067,12 @@
       "page_title": "SONY LIV - Match Center",
       "detection_source": "automated_browser_observation",
       "match_name": null,
-      "first_seen_utc": "2026-12-08T09:41:08.560566+00:00",
-      "last_seen_utc": "2026-12-08T09:41:08.560566+00:00",
+      "first_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "last_seen_utc": "2026-12-08T21:42:31.062729+00:00",
       "detection_count": 1
     },
     {
-      "url": "https://dash-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/wvziwy47fn/out/v1/249b120b597f4e61ae1c136c8b250ee3/cenc_audio_6_0_46950.mp4?m=1796478934",
+      "url": "https://dash-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/adv4vaywq5/out/v1/314b0cc5fc6643ae95c7e47b5c40c167/cenc_audio_7_0_9373.mp4?m=1796498820",
       "kind": "encrypted_dash_segment",
       "format": null,
       "drm": null,
@@ -1089,12 +1083,12 @@
       "page_title": "SONY LIV - Match Center",
       "detection_source": "automated_browser_observation",
       "match_name": null,
-      "first_seen_utc": "2026-12-08T09:41:08.560566+00:00",
-      "last_seen_utc": "2026-12-08T09:41:08.560566+00:00",
+      "first_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "last_seen_utc": "2026-12-08T21:42:31.062729+00:00",
       "detection_count": 1
     },
     {
-      "url": "https://dash-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/wvziwy47fn/out/v1/249b120b597f4e61ae1c136c8b250ee3/cenc_audio_6_0_init.mp4?m=1796478934",
+      "url": "https://dash-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/adv4vaywq5/out/v1/314b0cc5fc6643ae95c7e47b5c40c167/cenc_audio_7_0_init.mp4?m=1796498820",
       "kind": "encrypted_dash_segment",
       "format": null,
       "drm": null,
@@ -1105,12 +1099,12 @@
       "page_title": "SONY LIV - Match Center",
       "detection_source": "automated_browser_observation",
       "match_name": null,
-      "first_seen_utc": "2026-12-08T09:41:08.560566+00:00",
-      "last_seen_utc": "2026-12-08T09:41:08.560566+00:00",
+      "first_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "last_seen_utc": "2026-12-08T21:42:31.062729+00:00",
       "detection_count": 1
     },
     {
-      "url": "https://dash-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/wvziwy47fn/out/v1/249b120b597f4e61ae1c136c8b250ee3/cenc_video_3_0_46949.mp4?m=1796478934",
+      "url": "https://dash-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/adv4vaywq5/out/v1/314b0cc5fc6643ae95c7e47b5c40c167/cenc_video_6_0_9372.mp4?m=1796498820",
       "kind": "encrypted_dash_segment",
       "format": null,
       "drm": null,
@@ -1121,12 +1115,12 @@
       "page_title": "SONY LIV - Match Center",
       "detection_source": "automated_browser_observation",
       "match_name": null,
-      "first_seen_utc": "2026-12-08T09:41:08.560566+00:00",
-      "last_seen_utc": "2026-12-08T09:41:08.560566+00:00",
+      "first_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "last_seen_utc": "2026-12-08T21:42:31.062729+00:00",
       "detection_count": 1
     },
     {
-      "url": "https://dash-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/wvziwy47fn/out/v1/249b120b597f4e61ae1c136c8b250ee3/cenc_video_3_0_46950.mp4?m=1796478934",
+      "url": "https://dash-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/adv4vaywq5/out/v1/314b0cc5fc6643ae95c7e47b5c40c167/cenc_video_6_0_9373.mp4?m=1796498820",
       "kind": "encrypted_dash_segment",
       "format": null,
       "drm": null,
@@ -1137,12 +1131,124 @@
       "page_title": "SONY LIV - Match Center",
       "detection_source": "automated_browser_observation",
       "match_name": null,
-      "first_seen_utc": "2026-12-08T09:41:08.560566+00:00",
-      "last_seen_utc": "2026-12-08T09:41:08.560566+00:00",
+      "first_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "last_seen_utc": "2026-12-08T21:42:31.062729+00:00",
       "detection_count": 1
     },
     {
-      "url": "https://dash-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/wvziwy47fn/out/v1/249b120b597f4e61ae1c136c8b250ee3/cenc_video_3_0_init.mp4?m=1796478934",
+      "url": "https://dash-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/adv4vaywq5/out/v1/314b0cc5fc6643ae95c7e47b5c40c167/cenc_video_6_0_init.mp4?m=1796498820",
+      "kind": "encrypted_dash_segment",
+      "format": null,
+      "drm": null,
+      "status": 200,
+      "content_type": "video/mp4",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "stream_name": "SonyLIV",
+      "page_title": "SONY LIV - Match Center",
+      "detection_source": "automated_browser_observation",
+      "match_name": null,
+      "first_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "last_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "detection_count": 1
+    },
+    {
+      "url": "https://dash-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/foxr32lgj5/out/v1/a6570d7c4151498d8f10e59b32f43044/cenc.mpd",
+      "kind": "encrypted_dash_manifest",
+      "format": "DASH",
+      "drm": "CENC",
+      "status": 200,
+      "content_type": "application/dash+xml",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "stream_name": "SonyLIV",
+      "page_title": "SONY LIV - Match Center",
+      "detection_source": "automated_browser_observation",
+      "match_name": null,
+      "first_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "last_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "detection_count": 1
+    },
+    {
+      "url": "https://dash-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/foxr32lgj5/out/v1/a6570d7c4151498d8f10e59b32f43044/cenc_audio_7_0_9447.mp4?m=1796498867",
+      "kind": "encrypted_dash_segment",
+      "format": null,
+      "drm": null,
+      "status": 200,
+      "content_type": "video/mp4",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "stream_name": "SonyLIV",
+      "page_title": "SONY LIV - Match Center",
+      "detection_source": "automated_browser_observation",
+      "match_name": null,
+      "first_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "last_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "detection_count": 1
+    },
+    {
+      "url": "https://dash-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/foxr32lgj5/out/v1/a6570d7c4151498d8f10e59b32f43044/cenc_audio_7_0_9448.mp4?m=1796498867",
+      "kind": "encrypted_dash_segment",
+      "format": null,
+      "drm": null,
+      "status": 200,
+      "content_type": "video/mp4",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "stream_name": "SonyLIV",
+      "page_title": "SONY LIV - Match Center",
+      "detection_source": "automated_browser_observation",
+      "match_name": null,
+      "first_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "last_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "detection_count": 1
+    },
+    {
+      "url": "https://dash-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/foxr32lgj5/out/v1/a6570d7c4151498d8f10e59b32f43044/cenc_audio_7_0_init.mp4?m=1796498867",
+      "kind": "encrypted_dash_segment",
+      "format": null,
+      "drm": null,
+      "status": 200,
+      "content_type": "video/mp4",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "stream_name": "SonyLIV",
+      "page_title": "SONY LIV - Match Center",
+      "detection_source": "automated_browser_observation",
+      "match_name": null,
+      "first_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "last_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "detection_count": 1
+    },
+    {
+      "url": "https://dash-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/foxr32lgj5/out/v1/a6570d7c4151498d8f10e59b32f43044/cenc_video_6_0_9447.mp4?m=1796498867",
+      "kind": "encrypted_dash_segment",
+      "format": null,
+      "drm": null,
+      "status": 200,
+      "content_type": "video/mp4",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "stream_name": "SonyLIV",
+      "page_title": "SONY LIV - Match Center",
+      "detection_source": "automated_browser_observation",
+      "match_name": null,
+      "first_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "last_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "detection_count": 1
+    },
+    {
+      "url": "https://dash-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/foxr32lgj5/out/v1/a6570d7c4151498d8f10e59b32f43044/cenc_video_6_0_9448.mp4?m=1796498867",
+      "kind": "encrypted_dash_segment",
+      "format": null,
+      "drm": null,
+      "status": 200,
+      "content_type": "video/mp4",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "stream_name": "SonyLIV",
+      "page_title": "SONY LIV - Match Center",
+      "detection_source": "automated_browser_observation",
+      "match_name": null,
+      "first_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "last_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "detection_count": 1
+    },
+    {
+      "url": "https://dash-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/foxr32lgj5/out/v1/a6570d7c4151498d8f10e59b32f43044/cenc_video_6_0_init.mp4?m=1796498867",
       "kind": "encrypted_dash_segment",
       "format": null,
       "drm": null,
@@ -1153,40 +1259,8 @@
       "page_title": "SONY LIV - Match Center",
       "detection_source": "automated_browser_observation",
       "match_name": null,
-      "first_seen_utc": "2026-12-08T09:41:08.560566+00:00",
-      "last_seen_utc": "2026-12-08T09:41:08.560566+00:00",
-      "detection_count": 1
-    },
-    {
-      "url": "https://dash-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/wvziwy47fn/out/v1/249b120b597f4e61ae1c136c8b250ee3/cenc_video_7_0_46949.mp4?m=1796478934",
-      "kind": "encrypted_dash_segment",
-      "format": null,
-      "drm": null,
-      "status": 200,
-      "content_type": "video/mp4",
-      "source_page": "https://sonylivbd.indiansserials.com/",
-      "stream_name": "SonyLIV",
-      "page_title": "SONY LIV - Match Center",
-      "detection_source": "automated_browser_observation",
-      "match_name": null,
-      "first_seen_utc": "2026-12-08T09:41:08.560566+00:00",
-      "last_seen_utc": "2026-12-08T09:41:08.560566+00:00",
-      "detection_count": 1
-    },
-    {
-      "url": "https://dash-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/wvziwy47fn/out/v1/249b120b597f4e61ae1c136c8b250ee3/cenc_video_7_0_init.mp4?m=1796478934",
-      "kind": "encrypted_dash_segment",
-      "format": null,
-      "drm": null,
-      "status": 200,
-      "content_type": "application/octet-stream",
-      "source_page": "https://sonylivbd.indiansserials.com/",
-      "stream_name": "SonyLIV",
-      "page_title": "SONY LIV - Match Center",
-      "detection_source": "automated_browser_observation",
-      "match_name": null,
-      "first_seen_utc": "2026-12-08T09:41:08.560566+00:00",
-      "last_seen_utc": "2026-12-08T09:41:08.560566+00:00",
+      "first_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "last_seen_utc": "2026-12-08T21:42:31.062729+00:00",
       "detection_count": 1
     },
     {
@@ -1206,23 +1280,135 @@
       "detection_count": 2
     },
     {
+      "url": "https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/ccqyzjzfc2/out/v1/f616a1a7b32f44baa6835624f254b97f/cenc.mpd",
+      "kind": "encrypted_dash_manifest",
+      "format": "DASH",
+      "drm": "CENC",
+      "status": 200,
+      "content_type": "application/dash+xml",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "stream_name": "SonyLIV",
+      "page_title": "SONY LIV - Match Center",
+      "detection_source": "automated_browser_observation",
+      "match_name": null,
+      "first_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "last_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "detection_count": 1
+    },
+    {
+      "url": "https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/ccqyzjzfc2/out/v1/f616a1a7b32f44baa6835624f254b97f/cenc_audio_7_0_9398.mp4?m=1796498767",
+      "kind": "encrypted_dash_segment",
+      "format": null,
+      "drm": null,
+      "status": 200,
+      "content_type": "video/mp4",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "stream_name": "SonyLIV",
+      "page_title": "SONY LIV - Match Center",
+      "detection_source": "automated_browser_observation",
+      "match_name": null,
+      "first_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "last_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "detection_count": 1
+    },
+    {
+      "url": "https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/ccqyzjzfc2/out/v1/f616a1a7b32f44baa6835624f254b97f/cenc_audio_7_0_9399.mp4?m=1796498767",
+      "kind": "encrypted_dash_segment",
+      "format": null,
+      "drm": null,
+      "status": 200,
+      "content_type": "video/mp4",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "stream_name": "SonyLIV",
+      "page_title": "SONY LIV - Match Center",
+      "detection_source": "automated_browser_observation",
+      "match_name": null,
+      "first_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "last_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "detection_count": 1
+    },
+    {
+      "url": "https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/ccqyzjzfc2/out/v1/f616a1a7b32f44baa6835624f254b97f/cenc_audio_7_0_init.mp4?m=1796498767",
+      "kind": "encrypted_dash_segment",
+      "format": null,
+      "drm": null,
+      "status": 200,
+      "content_type": "application/octet-stream",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "stream_name": "SonyLIV",
+      "page_title": "SONY LIV - Match Center",
+      "detection_source": "automated_browser_observation",
+      "match_name": null,
+      "first_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "last_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "detection_count": 1
+    },
+    {
+      "url": "https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/ccqyzjzfc2/out/v1/f616a1a7b32f44baa6835624f254b97f/cenc_video_6_0_9398.mp4?m=1796498767",
+      "kind": "encrypted_dash_segment",
+      "format": null,
+      "drm": null,
+      "status": 200,
+      "content_type": "video/mp4",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "stream_name": "SonyLIV",
+      "page_title": "SONY LIV - Match Center",
+      "detection_source": "automated_browser_observation",
+      "match_name": null,
+      "first_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "last_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "detection_count": 1
+    },
+    {
+      "url": "https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/ccqyzjzfc2/out/v1/f616a1a7b32f44baa6835624f254b97f/cenc_video_6_0_9399.mp4?m=1796498767",
+      "kind": "encrypted_dash_segment",
+      "format": null,
+      "drm": null,
+      "status": 200,
+      "content_type": "video/mp4",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "stream_name": "SonyLIV",
+      "page_title": "SONY LIV - Match Center",
+      "detection_source": "automated_browser_observation",
+      "match_name": null,
+      "first_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "last_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "detection_count": 1
+    },
+    {
+      "url": "https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/ccqyzjzfc2/out/v1/f616a1a7b32f44baa6835624f254b97f/cenc_video_6_0_init.mp4?m=1796498767",
+      "kind": "encrypted_dash_segment",
+      "format": null,
+      "drm": null,
+      "status": 200,
+      "content_type": "application/octet-stream",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "stream_name": "SonyLIV",
+      "page_title": "SONY LIV - Match Center",
+      "detection_source": "automated_browser_observation",
+      "match_name": null,
+      "first_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "last_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "detection_count": 1
+    },
+    {
       "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/g4ydvmoa9t/out/v1/73c73d5ac64146c2b7b133cac333a24c/cenc.mpd",
       "kind": "encrypted_dash_manifest",
       "format": "DASH",
       "drm": "CENC",
-      "status": null,
-      "content_type": "",
+      "status": 200,
+      "content_type": "application/dash+xml",
       "source_page": "https://primesports.indiansserials.com/",
       "stream_name": "Prime Sports",
       "page_title": "PRIME SPORTS - Live Channels",
       "detection_source": "automated_browser_observation",
       "match_name": null,
       "first_seen_utc": "2026-12-08T09:41:08.560566+00:00",
-      "last_seen_utc": "2026-12-08T09:41:08.560566+00:00",
-      "detection_count": 1
+      "last_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "detection_count": 2
     },
     {
-      "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/g4ydvmoa9t/out/v1/73c73d5ac64146c2b7b133cac333a24c/cenc_audio_6_0_26638159.mp4?m=1742921249",
+      "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/g4ydvmoa9t/out/v1/73c73d5ac64146c2b7b133cac333a24c/cenc_audio_6_0_26659951.mp4?m=1742921249",
       "kind": "encrypted_dash_segment",
       "format": null,
       "drm": null,
@@ -1233,12 +1419,12 @@
       "page_title": "PRIME SPORTS - Live Channels",
       "detection_source": "automated_browser_observation",
       "match_name": null,
-      "first_seen_utc": "2026-12-08T09:41:08.560566+00:00",
-      "last_seen_utc": "2026-12-08T09:41:08.560566+00:00",
+      "first_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "last_seen_utc": "2026-12-08T21:42:31.062729+00:00",
       "detection_count": 1
     },
     {
-      "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/g4ydvmoa9t/out/v1/73c73d5ac64146c2b7b133cac333a24c/cenc_audio_6_0_26638160.mp4?m=1742921249",
+      "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/g4ydvmoa9t/out/v1/73c73d5ac64146c2b7b133cac333a24c/cenc_audio_6_0_26659952.mp4?m=1742921249",
       "kind": "encrypted_dash_segment",
       "format": null,
       "drm": null,
@@ -1249,8 +1435,24 @@
       "page_title": "PRIME SPORTS - Live Channels",
       "detection_source": "automated_browser_observation",
       "match_name": null,
-      "first_seen_utc": "2026-12-08T09:41:08.560566+00:00",
-      "last_seen_utc": "2026-12-08T09:41:08.560566+00:00",
+      "first_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "last_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "detection_count": 1
+    },
+    {
+      "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/g4ydvmoa9t/out/v1/73c73d5ac64146c2b7b133cac333a24c/cenc_audio_6_0_26659953.mp4?m=1742921249",
+      "kind": "encrypted_dash_segment",
+      "format": null,
+      "drm": null,
+      "status": 200,
+      "content_type": "video/mp4",
+      "source_page": "https://primesports.indiansserials.com/",
+      "stream_name": "Prime Sports",
+      "page_title": "PRIME SPORTS - Live Channels",
+      "detection_source": "automated_browser_observation",
+      "match_name": null,
+      "first_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "last_seen_utc": "2026-12-08T21:42:31.062729+00:00",
       "detection_count": 1
     },
     {
@@ -1266,11 +1468,11 @@
       "detection_source": "automated_browser_observation",
       "match_name": null,
       "first_seen_utc": "2026-12-08T09:41:08.560566+00:00",
-      "last_seen_utc": "2026-12-08T09:41:08.560566+00:00",
-      "detection_count": 1
+      "last_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "detection_count": 2
     },
     {
-      "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/g4ydvmoa9t/out/v1/73c73d5ac64146c2b7b133cac333a24c/cenc_video_8_0_26638159.mp4?m=1742921249",
+      "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/g4ydvmoa9t/out/v1/73c73d5ac64146c2b7b133cac333a24c/cenc_video_8_0_26659952.mp4?m=1742921249",
       "kind": "encrypted_dash_segment",
       "format": null,
       "drm": null,
@@ -1281,12 +1483,12 @@
       "page_title": "PRIME SPORTS - Live Channels",
       "detection_source": "automated_browser_observation",
       "match_name": null,
-      "first_seen_utc": "2026-12-08T09:41:08.560566+00:00",
-      "last_seen_utc": "2026-12-08T09:41:08.560566+00:00",
+      "first_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "last_seen_utc": "2026-12-08T21:42:31.062729+00:00",
       "detection_count": 1
     },
     {
-      "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/g4ydvmoa9t/out/v1/73c73d5ac64146c2b7b133cac333a24c/cenc_video_8_0_26638160.mp4?m=1742921249",
+      "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/g4ydvmoa9t/out/v1/73c73d5ac64146c2b7b133cac333a24c/cenc_video_8_0_26659953.mp4?m=1742921249",
       "kind": "encrypted_dash_segment",
       "format": null,
       "drm": null,
@@ -1297,8 +1499,8 @@
       "page_title": "PRIME SPORTS - Live Channels",
       "detection_source": "automated_browser_observation",
       "match_name": null,
-      "first_seen_utc": "2026-12-08T09:41:08.560566+00:00",
-      "last_seen_utc": "2026-12-08T09:41:08.560566+00:00",
+      "first_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "last_seen_utc": "2026-12-08T21:42:31.062729+00:00",
       "detection_count": 1
     },
     {
@@ -1314,7 +1516,503 @@
       "detection_source": "automated_browser_observation",
       "match_name": null,
       "first_seen_utc": "2026-12-08T09:41:08.560566+00:00",
-      "last_seen_utc": "2026-12-08T09:41:08.560566+00:00",
+      "last_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "detection_count": 2
+    },
+    {
+      "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc.mpd",
+      "kind": "encrypted_dash_manifest",
+      "format": "DASH",
+      "drm": "CENC",
+      "status": 200,
+      "content_type": "application/dash+xml",
+      "source_page": "https://primesports.indiansserials.com/",
+      "stream_name": "Prime Sports",
+      "page_title": "PRIME SPORTS - Live Channels",
+      "detection_source": "automated_browser_observation",
+      "match_name": null,
+      "first_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "last_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "detection_count": 1
+    },
+    {
+      "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc_audio_7_0_27209726.mp4?m=1742489763",
+      "kind": "encrypted_dash_segment",
+      "format": null,
+      "drm": null,
+      "status": 200,
+      "content_type": "video/mp4",
+      "source_page": "https://primesports.indiansserials.com/",
+      "stream_name": "Prime Sports",
+      "page_title": "PRIME SPORTS - Live Channels",
+      "detection_source": "automated_browser_observation",
+      "match_name": null,
+      "first_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "last_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "detection_count": 1
+    },
+    {
+      "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc_audio_7_0_27209727.mp4?m=1742489763",
+      "kind": "encrypted_dash_segment",
+      "format": null,
+      "drm": null,
+      "status": 200,
+      "content_type": "video/mp4",
+      "source_page": "https://primesports.indiansserials.com/",
+      "stream_name": "Prime Sports",
+      "page_title": "PRIME SPORTS - Live Channels",
+      "detection_source": "automated_browser_observation",
+      "match_name": null,
+      "first_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "last_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "detection_count": 1
+    },
+    {
+      "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc_audio_7_0_init.mp4?m=1742489763",
+      "kind": "encrypted_dash_segment",
+      "format": null,
+      "drm": null,
+      "status": 200,
+      "content_type": "application/octet-stream",
+      "source_page": "https://primesports.indiansserials.com/",
+      "stream_name": "Prime Sports",
+      "page_title": "PRIME SPORTS - Live Channels",
+      "detection_source": "automated_browser_observation",
+      "match_name": null,
+      "first_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "last_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "detection_count": 1
+    },
+    {
+      "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc_video_6_0_27209726.mp4?m=1742489763",
+      "kind": "encrypted_dash_segment",
+      "format": null,
+      "drm": null,
+      "status": 200,
+      "content_type": "video/mp4",
+      "source_page": "https://primesports.indiansserials.com/",
+      "stream_name": "Prime Sports",
+      "page_title": "PRIME SPORTS - Live Channels",
+      "detection_source": "automated_browser_observation",
+      "match_name": null,
+      "first_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "last_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "detection_count": 1
+    },
+    {
+      "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc_video_6_0_27209727.mp4?m=1742489763",
+      "kind": "encrypted_dash_segment",
+      "format": null,
+      "drm": null,
+      "status": 200,
+      "content_type": "video/mp4",
+      "source_page": "https://primesports.indiansserials.com/",
+      "stream_name": "Prime Sports",
+      "page_title": "PRIME SPORTS - Live Channels",
+      "detection_source": "automated_browser_observation",
+      "match_name": null,
+      "first_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "last_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "detection_count": 1
+    },
+    {
+      "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc_video_6_0_init.mp4?m=1742489763",
+      "kind": "encrypted_dash_segment",
+      "format": null,
+      "drm": null,
+      "status": 200,
+      "content_type": "application/octet-stream",
+      "source_page": "https://primesports.indiansserials.com/",
+      "stream_name": "Prime Sports",
+      "page_title": "PRIME SPORTS - Live Channels",
+      "detection_source": "automated_browser_observation",
+      "match_name": null,
+      "first_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "last_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "detection_count": 1
+    },
+    {
+      "url": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/ffo6ac62fy/out/v1/049f7ddcff27413b9cf22cbb79b7d8af/cenc.mpd",
+      "kind": "encrypted_dash_manifest",
+      "format": "DASH",
+      "drm": "CENC",
+      "status": 200,
+      "content_type": "application/dash+xml",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "stream_name": "SonyLIV",
+      "page_title": "SONY LIV - Match Center",
+      "detection_source": "automated_browser_observation",
+      "match_name": null,
+      "first_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "last_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "detection_count": 1
+    },
+    {
+      "url": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/ffo6ac62fy/out/v1/049f7ddcff27413b9cf22cbb79b7d8af/cenc_audio_7_0_9386.mp4?m=1796498836",
+      "kind": "encrypted_dash_segment",
+      "format": null,
+      "drm": null,
+      "status": 200,
+      "content_type": "video/mp4",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "stream_name": "SonyLIV",
+      "page_title": "SONY LIV - Match Center",
+      "detection_source": "automated_browser_observation",
+      "match_name": null,
+      "first_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "last_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "detection_count": 1
+    },
+    {
+      "url": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/ffo6ac62fy/out/v1/049f7ddcff27413b9cf22cbb79b7d8af/cenc_audio_7_0_9387.mp4?m=1796498836",
+      "kind": "encrypted_dash_segment",
+      "format": null,
+      "drm": null,
+      "status": 200,
+      "content_type": "video/mp4",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "stream_name": "SonyLIV",
+      "page_title": "SONY LIV - Match Center",
+      "detection_source": "automated_browser_observation",
+      "match_name": null,
+      "first_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "last_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "detection_count": 1
+    },
+    {
+      "url": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/ffo6ac62fy/out/v1/049f7ddcff27413b9cf22cbb79b7d8af/cenc_audio_7_0_init.mp4?m=1796498836",
+      "kind": "encrypted_dash_segment",
+      "format": null,
+      "drm": null,
+      "status": 200,
+      "content_type": "application/octet-stream",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "stream_name": "SonyLIV",
+      "page_title": "SONY LIV - Match Center",
+      "detection_source": "automated_browser_observation",
+      "match_name": null,
+      "first_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "last_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "detection_count": 1
+    },
+    {
+      "url": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/ffo6ac62fy/out/v1/049f7ddcff27413b9cf22cbb79b7d8af/cenc_video_6_0_9386.mp4?m=1796498836",
+      "kind": "encrypted_dash_segment",
+      "format": null,
+      "drm": null,
+      "status": 200,
+      "content_type": "video/mp4",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "stream_name": "SonyLIV",
+      "page_title": "SONY LIV - Match Center",
+      "detection_source": "automated_browser_observation",
+      "match_name": null,
+      "first_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "last_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "detection_count": 1
+    },
+    {
+      "url": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/ffo6ac62fy/out/v1/049f7ddcff27413b9cf22cbb79b7d8af/cenc_video_6_0_9387.mp4?m=1796498836",
+      "kind": "encrypted_dash_segment",
+      "format": null,
+      "drm": null,
+      "status": 200,
+      "content_type": "video/mp4",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "stream_name": "SonyLIV",
+      "page_title": "SONY LIV - Match Center",
+      "detection_source": "automated_browser_observation",
+      "match_name": null,
+      "first_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "last_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "detection_count": 1
+    },
+    {
+      "url": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/ffo6ac62fy/out/v1/049f7ddcff27413b9cf22cbb79b7d8af/cenc_video_6_0_init.mp4?m=1796498836",
+      "kind": "encrypted_dash_segment",
+      "format": null,
+      "drm": null,
+      "status": 200,
+      "content_type": "application/octet-stream",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "stream_name": "SonyLIV",
+      "page_title": "SONY LIV - Match Center",
+      "detection_source": "automated_browser_observation",
+      "match_name": null,
+      "first_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "last_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "detection_count": 1
+    },
+    {
+      "url": "https://ss-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/uhgqrzuagc/out/v1/5af2a12cd9d14834a4a230674d4df84b/cenc.mpd",
+      "kind": "encrypted_dash_manifest",
+      "format": "DASH",
+      "drm": "CENC",
+      "status": 200,
+      "content_type": "application/dash+xml",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "stream_name": "SonyLIV",
+      "page_title": "SONY LIV - Match Center",
+      "detection_source": "automated_browser_observation",
+      "match_name": null,
+      "first_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "last_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "detection_count": 1
+    },
+    {
+      "url": "https://ss-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/uhgqrzuagc/out/v1/5af2a12cd9d14834a4a230674d4df84b/cenc_audio_5_0_9422.mp4?m=1796498786",
+      "kind": "encrypted_dash_segment",
+      "format": null,
+      "drm": null,
+      "status": 200,
+      "content_type": "video/mp4",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "stream_name": "SonyLIV",
+      "page_title": "SONY LIV - Match Center",
+      "detection_source": "automated_browser_observation",
+      "match_name": null,
+      "first_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "last_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "detection_count": 1
+    },
+    {
+      "url": "https://ss-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/uhgqrzuagc/out/v1/5af2a12cd9d14834a4a230674d4df84b/cenc_audio_5_0_9423.mp4?m=1796498786",
+      "kind": "encrypted_dash_segment",
+      "format": null,
+      "drm": null,
+      "status": 200,
+      "content_type": "video/mp4",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "stream_name": "SonyLIV",
+      "page_title": "SONY LIV - Match Center",
+      "detection_source": "automated_browser_observation",
+      "match_name": null,
+      "first_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "last_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "detection_count": 1
+    },
+    {
+      "url": "https://ss-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/uhgqrzuagc/out/v1/5af2a12cd9d14834a4a230674d4df84b/cenc_audio_5_0_9424.mp4?m=1796498786",
+      "kind": "encrypted_dash_segment",
+      "format": null,
+      "drm": null,
+      "status": 200,
+      "content_type": "video/mp4",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "stream_name": "SonyLIV",
+      "page_title": "SONY LIV - Match Center",
+      "detection_source": "automated_browser_observation",
+      "match_name": null,
+      "first_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "last_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "detection_count": 1
+    },
+    {
+      "url": "https://ss-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/uhgqrzuagc/out/v1/5af2a12cd9d14834a4a230674d4df84b/cenc_audio_5_0_init.mp4?m=1796498786",
+      "kind": "encrypted_dash_segment",
+      "format": null,
+      "drm": null,
+      "status": 200,
+      "content_type": "application/octet-stream",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "stream_name": "SonyLIV",
+      "page_title": "SONY LIV - Match Center",
+      "detection_source": "automated_browser_observation",
+      "match_name": null,
+      "first_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "last_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "detection_count": 1
+    },
+    {
+      "url": "https://ss-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/uhgqrzuagc/out/v1/5af2a12cd9d14834a4a230674d4df84b/cenc_video_7_0_9423.mp4?m=1796498786",
+      "kind": "encrypted_dash_segment",
+      "format": null,
+      "drm": null,
+      "status": 200,
+      "content_type": "video/mp4",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "stream_name": "SonyLIV",
+      "page_title": "SONY LIV - Match Center",
+      "detection_source": "automated_browser_observation",
+      "match_name": null,
+      "first_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "last_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "detection_count": 1
+    },
+    {
+      "url": "https://ss-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/uhgqrzuagc/out/v1/5af2a12cd9d14834a4a230674d4df84b/cenc_video_7_0_9424.mp4?m=1796498786",
+      "kind": "encrypted_dash_segment",
+      "format": null,
+      "drm": null,
+      "status": 200,
+      "content_type": "video/mp4",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "stream_name": "SonyLIV",
+      "page_title": "SONY LIV - Match Center",
+      "detection_source": "automated_browser_observation",
+      "match_name": null,
+      "first_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "last_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "detection_count": 1
+    },
+    {
+      "url": "https://ss-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/uhgqrzuagc/out/v1/5af2a12cd9d14834a4a230674d4df84b/cenc_video_7_0_init.mp4?m=1796498786",
+      "kind": "encrypted_dash_segment",
+      "format": null,
+      "drm": null,
+      "status": 200,
+      "content_type": "application/octet-stream",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "stream_name": "SonyLIV",
+      "page_title": "SONY LIV - Match Center",
+      "detection_source": "automated_browser_observation",
+      "match_name": null,
+      "first_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "last_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "detection_count": 1
+    },
+    {
+      "url": "https://ss-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/inmyyn6tds/out/v1/177454a1fb2e40a4b8eb0aa355777669/cenc.mpd",
+      "kind": "encrypted_dash_manifest",
+      "format": "DASH",
+      "drm": "CENC",
+      "status": 200,
+      "content_type": "application/dash+xml",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "stream_name": "SonyLIV",
+      "page_title": "SONY LIV - Match Center",
+      "detection_source": "automated_browser_observation",
+      "match_name": null,
+      "first_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "last_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "detection_count": 1
+    },
+    {
+      "url": "https://ss-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/inmyyn6tds/out/v1/177454a1fb2e40a4b8eb0aa355777669/cenc_audio_7_0_9376.mp4?m=1796498857",
+      "kind": "encrypted_dash_segment",
+      "format": null,
+      "drm": null,
+      "status": 200,
+      "content_type": "video/mp4",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "stream_name": "SonyLIV",
+      "page_title": "SONY LIV - Match Center",
+      "detection_source": "automated_browser_observation",
+      "match_name": null,
+      "first_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "last_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "detection_count": 1
+    },
+    {
+      "url": "https://ss-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/inmyyn6tds/out/v1/177454a1fb2e40a4b8eb0aa355777669/cenc_audio_7_0_9377.mp4?m=1796498857",
+      "kind": "encrypted_dash_segment",
+      "format": null,
+      "drm": null,
+      "status": 200,
+      "content_type": "video/mp4",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "stream_name": "SonyLIV",
+      "page_title": "SONY LIV - Match Center",
+      "detection_source": "automated_browser_observation",
+      "match_name": null,
+      "first_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "last_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "detection_count": 1
+    },
+    {
+      "url": "https://ss-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/inmyyn6tds/out/v1/177454a1fb2e40a4b8eb0aa355777669/cenc_audio_7_0_init.mp4?m=1796498857",
+      "kind": "encrypted_dash_segment",
+      "format": null,
+      "drm": null,
+      "status": 200,
+      "content_type": "application/octet-stream",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "stream_name": "SonyLIV",
+      "page_title": "SONY LIV - Match Center",
+      "detection_source": "automated_browser_observation",
+      "match_name": null,
+      "first_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "last_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "detection_count": 1
+    },
+    {
+      "url": "https://ss-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/inmyyn6tds/out/v1/177454a1fb2e40a4b8eb0aa355777669/cenc_video_5_0_9376.mp4?m=1796498857",
+      "kind": "encrypted_dash_segment",
+      "format": null,
+      "drm": null,
+      "status": 200,
+      "content_type": "video/mp4",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "stream_name": "SonyLIV",
+      "page_title": "SONY LIV - Match Center",
+      "detection_source": "automated_browser_observation",
+      "match_name": null,
+      "first_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "last_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "detection_count": 1
+    },
+    {
+      "url": "https://ss-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/inmyyn6tds/out/v1/177454a1fb2e40a4b8eb0aa355777669/cenc_video_5_0_9377.mp4?m=1796498857",
+      "kind": "encrypted_dash_segment",
+      "format": null,
+      "drm": null,
+      "status": 200,
+      "content_type": "video/mp4",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "stream_name": "SonyLIV",
+      "page_title": "SONY LIV - Match Center",
+      "detection_source": "automated_browser_observation",
+      "match_name": null,
+      "first_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "last_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "detection_count": 1
+    },
+    {
+      "url": "https://ss-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/inmyyn6tds/out/v1/177454a1fb2e40a4b8eb0aa355777669/cenc_video_5_0_init.mp4?m=1796498857",
+      "kind": "encrypted_dash_segment",
+      "format": null,
+      "drm": null,
+      "status": 200,
+      "content_type": "video/mp4",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "stream_name": "SonyLIV",
+      "page_title": "SONY LIV - Match Center",
+      "detection_source": "automated_browser_observation",
+      "match_name": null,
+      "first_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "last_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "detection_count": 1
+    },
+    {
+      "url": "https://ss-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/inmyyn6tds/out/v1/177454a1fb2e40a4b8eb0aa355777669/cenc_video_6_0_9376.mp4?m=1796498857",
+      "kind": "encrypted_dash_segment",
+      "format": null,
+      "drm": null,
+      "status": 200,
+      "content_type": "video/mp4",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "stream_name": "SonyLIV",
+      "page_title": "SONY LIV - Match Center",
+      "detection_source": "automated_browser_observation",
+      "match_name": null,
+      "first_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "last_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "detection_count": 1
+    },
+    {
+      "url": "https://ss-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/inmyyn6tds/out/v1/177454a1fb2e40a4b8eb0aa355777669/cenc_video_6_0_init.mp4?m=1796498857",
+      "kind": "encrypted_dash_segment",
+      "format": null,
+      "drm": null,
+      "status": 200,
+      "content_type": "application/octet-stream",
+      "source_page": "https://sonylivbd.indiansserials.com/",
+      "stream_name": "SonyLIV",
+      "page_title": "SONY LIV - Match Center",
+      "detection_source": "automated_browser_observation",
+      "match_name": null,
+      "first_seen_utc": "2026-12-08T21:42:31.062729+00:00",
+      "last_seen_utc": "2026-12-08T21:42:31.062729+00:00",
       "detection_count": 1
     }
   ]
