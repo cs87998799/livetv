@@ -1,52 +1,10 @@
 {
-  "checked_at_utc": "2026-12-14T06:39:04.652315+00:00",
-  "manifest_count": 0,
-  "encrypted_dash_manifest_count": 4,
-  "segment_count": 21,
-  "event_count": 74,
+  "checked_at_utc": "2026-12-15T03:05:00.309555+00:00",
+  "manifest_count": 1,
+  "encrypted_dash_manifest_count": 1,
+  "segment_count": 8,
+  "event_count": 66,
   "events": [
-    {
-      "stream_name": "Prime Sports",
-      "source_page": "https://primesports.indiansserials.com/",
-      "match_name": "ACC Women's U19 Asia Cup 2026 - 7th Match - Sri Lanka Women U19 vs United Arab Emirates Women U19",
-      "status": "UNKNOWN",
-      "raw_text": "ACC Women's U19 Asia Cup 2026 - 7th Match - Sri Lanka Women U19 vs United Arab Emirates Women U19"
-    },
-    {
-      "stream_name": "Prime Sports",
-      "source_page": "https://primesports.indiansserials.com/",
-      "match_name": "ACC Women's U19 Asia Cup 2026 - 7th Match - Sri Lanka Women U19 vs United Arab Emirates Women U19 Prime Video Sports WATCH LIVE",
-      "status": "LIVE",
-      "raw_text": "ACC Women's U19 Asia Cup 2026 - 7th Match - Sri Lanka Women U19 vs United Arab Emirates Women U19 Prime Video Sports WATCH LIVE"
-    },
-    {
-      "stream_name": "Prime Sports",
-      "source_page": "https://primesports.indiansserials.com/",
-      "match_name": "Sri Lanka U19 vs. United States U19",
-      "status": "UNKNOWN",
-      "raw_text": "Sri Lanka U19 vs. United States U19"
-    },
-    {
-      "stream_name": "Prime Sports",
-      "source_page": "https://primesports.indiansserials.com/",
-      "match_name": "Sri Lanka U19 vs. United States U19 Prime Video Sports WATCH LIVE",
-      "status": "LIVE",
-      "raw_text": "Sri Lanka U19 vs. United States U19 Prime Video Sports WATCH LIVE"
-    },
-    {
-      "stream_name": "Prime Sports",
-      "source_page": "https://primesports.indiansserials.com/",
-      "match_name": "● LIVE NOW ACC Women's U19 Asia Cup 2026 - 7th Match - Sri Lanka Women U19 vs United Arab Emirates Women U19 Prime Video Sports WATCH LIVE",
-      "status": "LIVE",
-      "raw_text": "● LIVE NOW ACC Women's U19 Asia Cup 2026 - 7th Match - Sri Lanka Women U19 vs United Arab Emirates Women U19 Prime Video Sports WATCH LIVE"
-    },
-    {
-      "stream_name": "Prime Sports",
-      "source_page": "https://primesports.indiansserials.com/",
-      "match_name": "● LIVE NOW Sri Lanka U19 vs. United States U19 Prime Video Sports WATCH LIVE",
-      "status": "LIVE",
-      "raw_text": "● LIVE NOW Sri Lanka U19 vs. United States U19 Prime Video Sports WATCH LIVE"
-    },
     {
       "stream_name": "SonyLIV",
       "source_page": "https://sonylivbd.indiansserials.com/",
@@ -176,20 +134,6 @@
     {
       "stream_name": "Willow TV",
       "source_page": "https://willowtv.rangdhonu.live/",
-      "match_name": "ACC Women's U19 Asia Cup 2026 - 7th Match - Sri Lanka Women U19 vs United Arab Emirates Women U19",
-      "status": "UNKNOWN",
-      "raw_text": "ACC Women's U19 Asia Cup 2026 - 7th Match - Sri Lanka Women U19 vs United Arab Emirates Women U19"
-    },
-    {
-      "stream_name": "Willow TV",
-      "source_page": "https://willowtv.rangdhonu.live/",
-      "match_name": "ACC Women's U19 Asia Cup 2026 - 8th Match - Bangladesh Women U19 vs Nepal Women U19",
-      "status": "UNKNOWN",
-      "raw_text": "ACC Women's U19 Asia Cup 2026 - 8th Match - Bangladesh Women U19 vs Nepal Women U19"
-    },
-    {
-      "stream_name": "Willow TV",
-      "source_page": "https://willowtv.rangdhonu.live/",
       "match_name": "ACC Women's U19 Asia Cup 2026 - 9th Match - India Women U19 vs Thailand Women U19",
       "status": "UNKNOWN",
       "raw_text": "ACC Women's U19 Asia Cup 2026 - 9th Match - India Women U19 vs Thailand Women U19"
@@ -239,9 +183,16 @@
     {
       "stream_name": "Willow TV",
       "source_page": "https://willowtv.rangdhonu.live/",
-      "match_name": "CRICKET ACC Women's U19 Asia Cup 2026 - 7th Match - Sri Lanka Women U19 vs United Arab Emirates Women U19 WATCH LIVE",
-      "status": "LIVE",
-      "raw_text": "CRICKET ACC Women's U19 Asia Cup 2026 - 7th Match - Sri Lanka Women U19 vs United Arab Emirates Women U19 WATCH LIVE"
+      "match_name": "Big Bash League 2026-27 - 8th Match - Melbourne Stars vs Brisbane Heat",
+      "status": "UNKNOWN",
+      "raw_text": "Big Bash League 2026-27 - 8th Match - Melbourne Stars vs Brisbane Heat"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "Big Bash League 2026-27 - 9th Match - Sydney Sixers vs Melbourne Renegades",
+      "status": "UNKNOWN",
+      "raw_text": "Big Bash League 2026-27 - 9th Match - Sydney Sixers vs Melbourne Renegades"
     },
     {
       "stream_name": "Willow TV",
@@ -256,13 +207,6 @@
       "match_name": "India vs. Sri Lanka",
       "status": "UNKNOWN",
       "raw_text": "India vs. Sri Lanka"
-    },
-    {
-      "stream_name": "Willow TV",
-      "source_page": "https://willowtv.rangdhonu.live/",
-      "match_name": "International League T20 2026 - 30th Match - Abu Dhabi Knight Riders vs Dubai Capitals",
-      "status": "UNKNOWN",
-      "raw_text": "International League T20 2026 - 30th Match - Abu Dhabi Knight Riders vs Dubai Capitals"
     },
     {
       "stream_name": "Willow TV",
@@ -284,13 +228,6 @@
       "match_name": "LIVE SPORTS EVENT ACC Women's U19 Asia Cup 2026 - 12th Match - Sri Lanka Women U19 vs Nepal Women U19 VIEW INFO",
       "status": "LIVE",
       "raw_text": "LIVE SPORTS EVENT ACC Women's U19 Asia Cup 2026 - 12th Match - Sri Lanka Women U19 vs Nepal Women U19 VIEW INFO"
-    },
-    {
-      "stream_name": "Willow TV",
-      "source_page": "https://willowtv.rangdhonu.live/",
-      "match_name": "LIVE SPORTS EVENT ACC Women's U19 Asia Cup 2026 - 8th Match - Bangladesh Women U19 vs Nepal Women U19 VIEW INFO",
-      "status": "LIVE",
-      "raw_text": "LIVE SPORTS EVENT ACC Women's U19 Asia Cup 2026 - 8th Match - Bangladesh Women U19 vs Nepal Women U19 VIEW INFO"
     },
     {
       "stream_name": "Willow TV",
@@ -344,6 +281,20 @@
     {
       "stream_name": "Willow TV",
       "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "LIVE SPORTS EVENT Big Bash League 2026-27 - 8th Match - Melbourne Stars vs Brisbane Heat VIEW INFO",
+      "status": "LIVE",
+      "raw_text": "LIVE SPORTS EVENT Big Bash League 2026-27 - 8th Match - Melbourne Stars vs Brisbane Heat VIEW INFO"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "LIVE SPORTS EVENT Big Bash League 2026-27 - 9th Match - Sydney Sixers vs Melbourne Renegades VIEW INFO",
+      "status": "LIVE",
+      "raw_text": "LIVE SPORTS EVENT Big Bash League 2026-27 - 9th Match - Sydney Sixers vs Melbourne Renegades VIEW INFO"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
       "match_name": "LIVE SPORTS EVENT England tour of South Africa 2026-27 - 1st Test - South Africa vs England VIEW INFO",
       "status": "LIVE",
       "raw_text": "LIVE SPORTS EVENT England tour of South Africa 2026-27 - 1st Test - South Africa vs England VIEW INFO"
@@ -354,13 +305,6 @@
       "match_name": "LIVE SPORTS EVENT India vs. Sri Lanka VIEW INFO",
       "status": "LIVE",
       "raw_text": "LIVE SPORTS EVENT India vs. Sri Lanka VIEW INFO"
-    },
-    {
-      "stream_name": "Willow TV",
-      "source_page": "https://willowtv.rangdhonu.live/",
-      "match_name": "LIVE SPORTS EVENT International League T20 2026 - 30th Match - Abu Dhabi Knight Riders vs Dubai Capitals VIEW INFO",
-      "status": "LIVE",
-      "raw_text": "LIVE SPORTS EVENT International League T20 2026 - 30th Match - Abu Dhabi Knight Riders vs Dubai Capitals VIEW INFO"
     },
     {
       "stream_name": "Willow TV",
@@ -393,13 +337,6 @@
     {
       "stream_name": "Willow TV",
       "source_page": "https://willowtv.rangdhonu.live/",
-      "match_name": "● LIVE NOW CRICKET ACC Women's U19 Asia Cup 2026 - 7th Match - Sri Lanka Women U19 vs United Arab Emirates Women U19 WATCH LIVE",
-      "status": "LIVE",
-      "raw_text": "● LIVE NOW CRICKET ACC Women's U19 Asia Cup 2026 - 7th Match - Sri Lanka Women U19 vs United Arab Emirates Women U19 WATCH LIVE"
-    },
-    {
-      "stream_name": "Willow TV",
-      "source_page": "https://willowtv.rangdhonu.live/",
       "match_name": "◷ UPCOMING Fri, Dec 18 2:15 PM BDT LIVE SPORTS EVENT Big Bash League 2026-27 - 5th Match - Melbourne Stars vs Adelaide Strikers VIEW INFO",
       "status": "LIVE",
       "raw_text": "◷ UPCOMING Fri, Dec 18 2:15 PM BDT LIVE SPORTS EVENT Big Bash League 2026-27 - 5th Match - Melbourne Stars vs Adelaide Strikers VIEW INFO"
@@ -407,16 +344,30 @@
     {
       "stream_name": "Willow TV",
       "source_page": "https://willowtv.rangdhonu.live/",
-      "match_name": "◷ UPCOMING Live at 3 PM BDT LIVE SPORTS EVENT ACC Women's U19 Asia Cup 2026 - 8th Match - Bangladesh Women U19 vs Nepal Women U19 VIEW INFO",
+      "match_name": "◷ UPCOMING Live at 10:30 AM BDT LIVE SPORTS EVENT ACC Women's U19 Asia Cup 2026 - 9th Match - India Women U19 vs Thailand Women U19 VIEW INFO",
       "status": "LIVE",
-      "raw_text": "◷ UPCOMING Live at 3 PM BDT LIVE SPORTS EVENT ACC Women's U19 Asia Cup 2026 - 8th Match - Bangladesh Women U19 vs Nepal Women U19 VIEW INFO"
+      "raw_text": "◷ UPCOMING Live at 10:30 AM BDT LIVE SPORTS EVENT ACC Women's U19 Asia Cup 2026 - 9th Match - India Women U19 vs Thailand Women U19 VIEW INFO"
     },
     {
       "stream_name": "Willow TV",
       "source_page": "https://willowtv.rangdhonu.live/",
-      "match_name": "◷ UPCOMING Live at 8:30 PM BDT LIVE SPORTS EVENT International League T20 2026 - 30th Match - Abu Dhabi Knight Riders vs Dubai Capitals VIEW INFO",
+      "match_name": "◷ UPCOMING Live at 2:15 PM BDT LIVE SPORTS EVENT Big Bash League 2026-27 - 2nd Match - Brisbane Heat vs Sydney Sixers VIEW INFO",
       "status": "LIVE",
-      "raw_text": "◷ UPCOMING Live at 8:30 PM BDT LIVE SPORTS EVENT International League T20 2026 - 30th Match - Abu Dhabi Knight Riders vs Dubai Capitals VIEW INFO"
+      "raw_text": "◷ UPCOMING Live at 2:15 PM BDT LIVE SPORTS EVENT Big Bash League 2026-27 - 2nd Match - Brisbane Heat vs Sydney Sixers VIEW INFO"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "◷ UPCOMING Live at 3 PM BDT LIVE SPORTS EVENT ACC Women's U19 Asia Cup 2026 - 10th Match - Pakistan Women U19 vs Indonesia Women U19 VIEW INFO",
+      "status": "LIVE",
+      "raw_text": "◷ UPCOMING Live at 3 PM BDT LIVE SPORTS EVENT ACC Women's U19 Asia Cup 2026 - 10th Match - Pakistan Women U19 vs Indonesia Women U19 VIEW INFO"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "◷ UPCOMING Mon, Dec 21 2:15 PM BDT LIVE SPORTS EVENT Big Bash League 2026-27 - 8th Match - Melbourne Stars vs Brisbane Heat VIEW INFO",
+      "status": "LIVE",
+      "raw_text": "◷ UPCOMING Mon, Dec 21 2:15 PM BDT LIVE SPORTS EVENT Big Bash League 2026-27 - 8th Match - Melbourne Stars vs Brisbane Heat VIEW INFO"
     },
     {
       "stream_name": "Willow TV",
@@ -470,61 +421,198 @@
     {
       "stream_name": "Willow TV",
       "source_page": "https://willowtv.rangdhonu.live/",
-      "match_name": "◷ UPCOMING Tomorrow 10:30 AM BDT LIVE SPORTS EVENT ACC Women's U19 Asia Cup 2026 - 9th Match - India Women U19 vs Thailand Women U19 VIEW INFO",
+      "match_name": "◷ UPCOMING Tomorrow 10:30 AM BDT LIVE SPORTS EVENT ACC Women's U19 Asia Cup 2026 - 11th Match - Bangladesh Women U19 vs United Arab Emirates Women U19 VIEW INFO",
       "status": "LIVE",
-      "raw_text": "◷ UPCOMING Tomorrow 10:30 AM BDT LIVE SPORTS EVENT ACC Women's U19 Asia Cup 2026 - 9th Match - India Women U19 vs Thailand Women U19 VIEW INFO"
+      "raw_text": "◷ UPCOMING Tomorrow 10:30 AM BDT LIVE SPORTS EVENT ACC Women's U19 Asia Cup 2026 - 11th Match - Bangladesh Women U19 vs United Arab Emirates Women U19 VIEW INFO"
     },
     {
       "stream_name": "Willow TV",
       "source_page": "https://willowtv.rangdhonu.live/",
-      "match_name": "◷ UPCOMING Tomorrow 2:15 PM BDT LIVE SPORTS EVENT Big Bash League 2026-27 - 2nd Match - Brisbane Heat vs Sydney Sixers VIEW INFO",
+      "match_name": "◷ UPCOMING Tomorrow 2 PM BDT LIVE SPORTS EVENT South Africa Women vs. India Women VIEW INFO",
       "status": "LIVE",
-      "raw_text": "◷ UPCOMING Tomorrow 2:15 PM BDT LIVE SPORTS EVENT Big Bash League 2026-27 - 2nd Match - Brisbane Heat vs Sydney Sixers VIEW INFO"
+      "raw_text": "◷ UPCOMING Tomorrow 2 PM BDT LIVE SPORTS EVENT South Africa Women vs. India Women VIEW INFO"
     },
     {
       "stream_name": "Willow TV",
       "source_page": "https://willowtv.rangdhonu.live/",
-      "match_name": "◷ UPCOMING Tomorrow 3 PM BDT LIVE SPORTS EVENT ACC Women's U19 Asia Cup 2026 - 10th Match - Pakistan Women U19 vs Indonesia Women U19 VIEW INFO",
+      "match_name": "◷ UPCOMING Tomorrow 2:15 PM BDT LIVE SPORTS EVENT Big Bash League 2026-27 - 3rd Match - Sydney Thunder vs Adelaide Strikers VIEW INFO",
       "status": "LIVE",
-      "raw_text": "◷ UPCOMING Tomorrow 3 PM BDT LIVE SPORTS EVENT ACC Women's U19 Asia Cup 2026 - 10th Match - Pakistan Women U19 vs Indonesia Women U19 VIEW INFO"
+      "raw_text": "◷ UPCOMING Tomorrow 2:15 PM BDT LIVE SPORTS EVENT Big Bash League 2026-27 - 3rd Match - Sydney Thunder vs Adelaide Strikers VIEW INFO"
     },
     {
       "stream_name": "Willow TV",
       "source_page": "https://willowtv.rangdhonu.live/",
-      "match_name": "◷ UPCOMING Wed, Dec 16 10:30 AM BDT LIVE SPORTS EVENT ACC Women's U19 Asia Cup 2026 - 11th Match - Bangladesh Women U19 vs United Arab Emirates Women U19 VIEW INFO",
+      "match_name": "◷ UPCOMING Tomorrow 2:30 PM BDT LIVE SPORTS EVENT India vs. Sri Lanka VIEW INFO",
       "status": "LIVE",
-      "raw_text": "◷ UPCOMING Wed, Dec 16 10:30 AM BDT LIVE SPORTS EVENT ACC Women's U19 Asia Cup 2026 - 11th Match - Bangladesh Women U19 vs United Arab Emirates Women U19 VIEW INFO"
+      "raw_text": "◷ UPCOMING Tomorrow 2:30 PM BDT LIVE SPORTS EVENT India vs. Sri Lanka VIEW INFO"
     },
     {
       "stream_name": "Willow TV",
       "source_page": "https://willowtv.rangdhonu.live/",
-      "match_name": "◷ UPCOMING Wed, Dec 16 2 PM BDT LIVE SPORTS EVENT South Africa Women vs. India Women VIEW INFO",
+      "match_name": "◷ UPCOMING Tomorrow 3 PM BDT LIVE SPORTS EVENT ACC Women's U19 Asia Cup 2026 - 12th Match - Sri Lanka Women U19 vs Nepal Women U19 VIEW INFO",
       "status": "LIVE",
-      "raw_text": "◷ UPCOMING Wed, Dec 16 2 PM BDT LIVE SPORTS EVENT South Africa Women vs. India Women VIEW INFO"
+      "raw_text": "◷ UPCOMING Tomorrow 3 PM BDT LIVE SPORTS EVENT ACC Women's U19 Asia Cup 2026 - 12th Match - Sri Lanka Women U19 vs Nepal Women U19 VIEW INFO"
     },
     {
       "stream_name": "Willow TV",
       "source_page": "https://willowtv.rangdhonu.live/",
-      "match_name": "◷ UPCOMING Wed, Dec 16 2:15 PM BDT LIVE SPORTS EVENT Big Bash League 2026-27 - 3rd Match - Sydney Thunder vs Adelaide Strikers VIEW INFO",
+      "match_name": "◷ UPCOMING Tue, Dec 22 2:15 PM BDT LIVE SPORTS EVENT Big Bash League 2026-27 - 9th Match - Sydney Sixers vs Melbourne Renegades VIEW INFO",
       "status": "LIVE",
-      "raw_text": "◷ UPCOMING Wed, Dec 16 2:15 PM BDT LIVE SPORTS EVENT Big Bash League 2026-27 - 3rd Match - Sydney Thunder vs Adelaide Strikers VIEW INFO"
+      "raw_text": "◷ UPCOMING Tue, Dec 22 2:15 PM BDT LIVE SPORTS EVENT Big Bash League 2026-27 - 9th Match - Sydney Sixers vs Melbourne Renegades VIEW INFO"
     },
     {
       "stream_name": "Willow TV",
       "source_page": "https://willowtv.rangdhonu.live/",
-      "match_name": "◷ UPCOMING Wed, Dec 16 2:30 PM BDT LIVE SPORTS EVENT India vs. Sri Lanka VIEW INFO",
+      "match_name": "◷ UPCOMING Tue, Dec 22 6 PM BDT LIVE SPORTS EVENT South Africa Women vs. India Women VIEW INFO",
       "status": "LIVE",
-      "raw_text": "◷ UPCOMING Wed, Dec 16 2:30 PM BDT LIVE SPORTS EVENT India vs. Sri Lanka VIEW INFO"
-    },
-    {
-      "stream_name": "Willow TV",
-      "source_page": "https://willowtv.rangdhonu.live/",
-      "match_name": "◷ UPCOMING Wed, Dec 16 3 PM BDT LIVE SPORTS EVENT ACC Women's U19 Asia Cup 2026 - 12th Match - Sri Lanka Women U19 vs Nepal Women U19 VIEW INFO",
-      "status": "LIVE",
-      "raw_text": "◷ UPCOMING Wed, Dec 16 3 PM BDT LIVE SPORTS EVENT ACC Women's U19 Asia Cup 2026 - 12th Match - Sri Lanka Women U19 vs Nepal Women U19 VIEW INFO"
+      "raw_text": "◷ UPCOMING Tue, Dec 22 6 PM BDT LIVE SPORTS EVENT South Africa Women vs. India Women VIEW INFO"
     }
   ],
   "streams": [
+    {
+      "url": "https://abcq7hdaaaaaaaamglurv4zuzapdz.ta-enf.emt-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WIymAWpwcmltZXZpZGVvBBprNDwFBhprIHWFA2pjbG91ZGZyb250AngoZmlkOjAxYTI3NmNiLTEwN2MtNzE3ZS05ZmNmLTJkZmNmZThjYTczNBkBOKEFoQJ4My90cDVtaDNvam53L291dC92MS9jNjZmMjM0NzE1NDE0MzQ0YTA1MmNmMjlmMzkwMTZjZFggd4LmhOvvY_bYW_iiStjekdOvJm9cRQf3Qkn0VP_NLD4/CMH/f6038b88aa69447da4a3e793b671fb13/iad-nitro/startover/clients/dash/manipulated-manifest-iad-prod/enc/tp5mh3ojnw/out/v1/c66f234715414344a052cf29f39016cd/cenc_audio_7_0_11192195.mp4?m=1775003920",
+      "kind": "media_segment",
+      "format": null,
+      "drm": null,
+      "status": 200,
+      "content_type": "video/mp4",
+      "source_page": "https://primesports.indiansserials.com/",
+      "stream_name": "Prime Sports",
+      "page_title": "PRIME SPORTS - Live Channels",
+      "detection_source": "automated_browser_observation",
+      "match_name": null,
+      "first_seen_utc": "2026-12-15T03:05:00.309555+00:00",
+      "last_seen_utc": "2026-12-15T03:05:00.309555+00:00",
+      "detection_count": 1
+    },
+    {
+      "url": "https://abcq7hdaaaaaaaamglurv4zuzapdz.ta-enf.emt-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WIymAWpwcmltZXZpZGVvBBprNDwFBhprIHWFA2pjbG91ZGZyb250AngoZmlkOjAxYTI3NmNiLTEwN2MtNzE3ZS05ZmNmLTJkZmNmZThjYTczNBkBOKEFoQJ4My90cDVtaDNvam53L291dC92MS9jNjZmMjM0NzE1NDE0MzQ0YTA1MmNmMjlmMzkwMTZjZFggd4LmhOvvY_bYW_iiStjekdOvJm9cRQf3Qkn0VP_NLD4/CMH/f6038b88aa69447da4a3e793b671fb13/iad-nitro/startover/clients/dash/manipulated-manifest-iad-prod/enc/tp5mh3ojnw/out/v1/c66f234715414344a052cf29f39016cd/cenc_audio_7_0_11192196.mp4?m=1775003920",
+      "kind": "media_segment",
+      "format": null,
+      "drm": null,
+      "status": 200,
+      "content_type": "video/mp4",
+      "source_page": "https://primesports.indiansserials.com/",
+      "stream_name": "Prime Sports",
+      "page_title": "PRIME SPORTS - Live Channels",
+      "detection_source": "automated_browser_observation",
+      "match_name": null,
+      "first_seen_utc": "2026-12-15T03:05:00.309555+00:00",
+      "last_seen_utc": "2026-12-15T03:05:00.309555+00:00",
+      "detection_count": 1
+    },
+    {
+      "url": "https://abcq7hdaaaaaaaamglurv4zuzapdz.ta-enf.emt-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WIymAWpwcmltZXZpZGVvBBprNDwFBhprIHWFA2pjbG91ZGZyb250AngoZmlkOjAxYTI3NmNiLTEwN2MtNzE3ZS05ZmNmLTJkZmNmZThjYTczNBkBOKEFoQJ4My90cDVtaDNvam53L291dC92MS9jNjZmMjM0NzE1NDE0MzQ0YTA1MmNmMjlmMzkwMTZjZFggd4LmhOvvY_bYW_iiStjekdOvJm9cRQf3Qkn0VP_NLD4/CMH/f6038b88aa69447da4a3e793b671fb13/iad-nitro/startover/clients/dash/manipulated-manifest-iad-prod/enc/tp5mh3ojnw/out/v1/c66f234715414344a052cf29f39016cd/cenc_audio_7_0_init.mp4?m=1775003920",
+      "kind": "media_segment",
+      "format": null,
+      "drm": null,
+      "status": 200,
+      "content_type": "application/octet-stream",
+      "source_page": "https://primesports.indiansserials.com/",
+      "stream_name": "Prime Sports",
+      "page_title": "PRIME SPORTS - Live Channels",
+      "detection_source": "automated_browser_observation",
+      "match_name": null,
+      "first_seen_utc": "2026-12-15T03:05:00.309555+00:00",
+      "last_seen_utc": "2026-12-15T03:05:00.309555+00:00",
+      "detection_count": 1
+    },
+    {
+      "url": "https://abcq7hdaaaaaaaamglurv4zuzapdz.ta-enf.emt-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WIymAWpwcmltZXZpZGVvBBprNDwFBhprIHWFA2pjbG91ZGZyb250AngoZmlkOjAxYTI3NmNiLTEwN2MtNzE3ZS05ZmNmLTJkZmNmZThjYTczNBkBOKEFoQJ4My90cDVtaDNvam53L291dC92MS9jNjZmMjM0NzE1NDE0MzQ0YTA1MmNmMjlmMzkwMTZjZFggd4LmhOvvY_bYW_iiStjekdOvJm9cRQf3Qkn0VP_NLD4/CMH/f6038b88aa69447da4a3e793b671fb13/iad-nitro/startover/clients/dash/manipulated-manifest-iad-prod/enc/tp5mh3ojnw/out/v1/c66f234715414344a052cf29f39016cd/cenc_video_5_0_11192315.mp4?m=1775003920",
+      "kind": "encrypted_dash_segment",
+      "format": null,
+      "drm": null,
+      "status": 200,
+      "content_type": "video/mp4",
+      "source_page": "https://primesports.indiansserials.com/",
+      "stream_name": "Prime Sports",
+      "page_title": "PRIME SPORTS - Live Channels",
+      "detection_source": "automated_browser_observation",
+      "match_name": null,
+      "first_seen_utc": "2026-12-15T03:05:00.309555+00:00",
+      "last_seen_utc": "2026-12-15T03:05:00.309555+00:00",
+      "detection_count": 1
+    },
+    {
+      "url": "https://abcq7hdaaaaaaaamglurv4zuzapdz.ta-enf.emt-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WIymAWpwcmltZXZpZGVvBBprNDwFBhprIHWFA2pjbG91ZGZyb250AngoZmlkOjAxYTI3NmNiLTEwN2MtNzE3ZS05ZmNmLTJkZmNmZThjYTczNBkBOKEFoQJ4My90cDVtaDNvam53L291dC92MS9jNjZmMjM0NzE1NDE0MzQ0YTA1MmNmMjlmMzkwMTZjZFggd4LmhOvvY_bYW_iiStjekdOvJm9cRQf3Qkn0VP_NLD4/CMH/f6038b88aa69447da4a3e793b671fb13/iad-nitro/startover/clients/dash/manipulated-manifest-iad-prod/enc/tp5mh3ojnw/out/v1/c66f234715414344a052cf29f39016cd/cenc_video_5_0_11192316.mp4?m=1775003920",
+      "kind": "encrypted_dash_segment",
+      "format": null,
+      "drm": null,
+      "status": 200,
+      "content_type": "video/mp4",
+      "source_page": "https://primesports.indiansserials.com/",
+      "stream_name": "Prime Sports",
+      "page_title": "PRIME SPORTS - Live Channels",
+      "detection_source": "automated_browser_observation",
+      "match_name": null,
+      "first_seen_utc": "2026-12-15T03:05:00.309555+00:00",
+      "last_seen_utc": "2026-12-15T03:05:00.309555+00:00",
+      "detection_count": 1
+    },
+    {
+      "url": "https://abcq7hdaaaaaaaamglurv4zuzapdz.ta-enf.emt-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WIymAWpwcmltZXZpZGVvBBprNDwFBhprIHWFA2pjbG91ZGZyb250AngoZmlkOjAxYTI3NmNiLTEwN2MtNzE3ZS05ZmNmLTJkZmNmZThjYTczNBkBOKEFoQJ4My90cDVtaDNvam53L291dC92MS9jNjZmMjM0NzE1NDE0MzQ0YTA1MmNmMjlmMzkwMTZjZFggd4LmhOvvY_bYW_iiStjekdOvJm9cRQf3Qkn0VP_NLD4/CMH/f6038b88aa69447da4a3e793b671fb13/iad-nitro/startover/clients/dash/manipulated-manifest-iad-prod/enc/tp5mh3ojnw/out/v1/c66f234715414344a052cf29f39016cd/cenc_video_5_0_init.mp4?m=1775003920",
+      "kind": "encrypted_dash_segment",
+      "format": null,
+      "drm": null,
+      "status": 200,
+      "content_type": "video/mp4",
+      "source_page": "https://primesports.indiansserials.com/",
+      "stream_name": "Prime Sports",
+      "page_title": "PRIME SPORTS - Live Channels",
+      "detection_source": "automated_browser_observation",
+      "match_name": null,
+      "first_seen_utc": "2026-12-15T03:05:00.309555+00:00",
+      "last_seen_utc": "2026-12-15T03:05:00.309555+00:00",
+      "detection_count": 1
+    },
+    {
+      "url": "https://abcq7hdaaaaaaaamglurv4zuzapdz.ta-enf.emt-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WIymAWpwcmltZXZpZGVvBBprNDwFBhprIHWFA2pjbG91ZGZyb250AngoZmlkOjAxYTI3NmNiLTEwN2MtNzE3ZS05ZmNmLTJkZmNmZThjYTczNBkBOKEFoQJ4My90cDVtaDNvam53L291dC92MS9jNjZmMjM0NzE1NDE0MzQ0YTA1MmNmMjlmMzkwMTZjZFggd4LmhOvvY_bYW_iiStjekdOvJm9cRQf3Qkn0VP_NLD4/CMH/f6038b88aa69447da4a3e793b671fb13/iad-nitro/startover/clients/dash/manipulated-manifest-iad-prod/enc/tp5mh3ojnw/out/v1/c66f234715414344a052cf29f39016cd/cenc_video_6_0_11192315.mp4?m=1775003920",
+      "kind": "encrypted_dash_segment",
+      "format": null,
+      "drm": null,
+      "status": 200,
+      "content_type": "video/mp4",
+      "source_page": "https://primesports.indiansserials.com/",
+      "stream_name": "Prime Sports",
+      "page_title": "PRIME SPORTS - Live Channels",
+      "detection_source": "automated_browser_observation",
+      "match_name": null,
+      "first_seen_utc": "2026-12-15T03:05:00.309555+00:00",
+      "last_seen_utc": "2026-12-15T03:05:00.309555+00:00",
+      "detection_count": 1
+    },
+    {
+      "url": "https://abcq7hdaaaaaaaamglurv4zuzapdz.ta-enf.emt-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WIymAWpwcmltZXZpZGVvBBprNDwFBhprIHWFA2pjbG91ZGZyb250AngoZmlkOjAxYTI3NmNiLTEwN2MtNzE3ZS05ZmNmLTJkZmNmZThjYTczNBkBOKEFoQJ4My90cDVtaDNvam53L291dC92MS9jNjZmMjM0NzE1NDE0MzQ0YTA1MmNmMjlmMzkwMTZjZFggd4LmhOvvY_bYW_iiStjekdOvJm9cRQf3Qkn0VP_NLD4/CMH/f6038b88aa69447da4a3e793b671fb13/iad-nitro/startover/clients/dash/manipulated-manifest-iad-prod/enc/tp5mh3ojnw/out/v1/c66f234715414344a052cf29f39016cd/cenc_video_6_0_init.mp4?m=1775003920",
+      "kind": "encrypted_dash_segment",
+      "format": null,
+      "drm": null,
+      "status": 200,
+      "content_type": "video/mp4",
+      "source_page": "https://primesports.indiansserials.com/",
+      "stream_name": "Prime Sports",
+      "page_title": "PRIME SPORTS - Live Channels",
+      "detection_source": "automated_browser_observation",
+      "match_name": null,
+      "first_seen_utc": "2026-12-15T03:05:00.309555+00:00",
+      "last_seen_utc": "2026-12-15T03:05:00.309555+00:00",
+      "detection_count": 1
+    },
+    {
+      "url": "https://abcq7hdaaaaaaaamglurv4zuzapdz.ta-enf.emt-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WIymAWpwcmltZXZpZGVvBBprNDwFBhprIHWFA2pjbG91ZGZyb250AngoZmlkOjAxYTI3NmNiLTEwN2MtNzE3ZS05ZmNmLTJkZmNmZThjYTczNBkBOKEFoQJ4My90cDVtaDNvam53L291dC92MS9jNjZmMjM0NzE1NDE0MzQ0YTA1MmNmMjlmMzkwMTZjZFggd4LmhOvvY_bYW_iiStjekdOvJm9cRQf3Qkn0VP_NLD4/CMH/f6038b88aa69447da4a3e793b671fb13/v1/dash/791992545818/imdb_amagi_amzn1_dv_live_csid_6336badc-8cb2-43b0-8106-8e7dfe05ae41_us-east-1_cmh_dash_h264/startover/clients/dash/manipulated-manifest-iad-prod/enc/tp5mh3ojnw/out/v1/c66f234715414344a052cf29f39016cd/c3609c8b-198a-46de-9ea9-66d499e213a1-cenc.mpd?aws.sessionId=0e993d04-c86e-424e-843e-7d0e191e4075",
+      "kind": "manifest",
+      "format": "DASH",
+      "drm": null,
+      "status": null,
+      "content_type": "",
+      "source_page": "https://primesports.indiansserials.com/",
+      "stream_name": "Prime Sports",
+      "page_title": "PRIME SPORTS - Live Channels",
+      "detection_source": "automated_browser_observation",
+      "match_name": null,
+      "first_seen_utc": "2026-12-15T03:05:00.309555+00:00",
+      "last_seen_utc": "2026-12-15T03:05:00.309555+00:00",
+      "detection_count": 1
+    },
     {
       "url": "https://hls-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd",
       "kind": "encrypted_dash_manifest",
@@ -540,390 +628,6 @@
       "first_seen_utc": "2026-11-30T19:35:20.752238+00:00",
       "last_seen_utc": "2026-11-30T20:11:38.829161+00:00",
       "detection_count": 2
-    },
-    {
-      "url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/jcjmdnkrqe/out/v1/688e67968dc249d9a492e7cbbd7aa6e5/cenc.mpd",
-      "kind": "encrypted_dash_manifest",
-      "format": "DASH",
-      "drm": "CENC",
-      "status": 200,
-      "content_type": "application/dash+xml",
-      "source_page": "https://primesports.indiansserials.com/",
-      "stream_name": "Prime Sports",
-      "page_title": "PRIME SPORTS - Live Channels",
-      "detection_source": "automated_browser_observation",
-      "match_name": null,
-      "first_seen_utc": "2026-12-14T06:39:04.652315+00:00",
-      "last_seen_utc": "2026-12-14T06:39:04.652315+00:00",
-      "detection_count": 1
-    },
-    {
-      "url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/jcjmdnkrqe/out/v1/688e67968dc249d9a492e7cbbd7aa6e5/cenc_audio_7_0_9249.mp4?m=1796963515",
-      "kind": "encrypted_dash_segment",
-      "format": null,
-      "drm": null,
-      "status": 200,
-      "content_type": "video/mp4",
-      "source_page": "https://primesports.indiansserials.com/",
-      "stream_name": "Prime Sports",
-      "page_title": "PRIME SPORTS - Live Channels",
-      "detection_source": "automated_browser_observation",
-      "match_name": null,
-      "first_seen_utc": "2026-12-14T06:39:04.652315+00:00",
-      "last_seen_utc": "2026-12-14T06:39:04.652315+00:00",
-      "detection_count": 1
-    },
-    {
-      "url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/jcjmdnkrqe/out/v1/688e67968dc249d9a492e7cbbd7aa6e5/cenc_audio_7_0_9250.mp4?m=1796963515",
-      "kind": "encrypted_dash_segment",
-      "format": null,
-      "drm": null,
-      "status": 200,
-      "content_type": "video/mp4",
-      "source_page": "https://primesports.indiansserials.com/",
-      "stream_name": "Prime Sports",
-      "page_title": "PRIME SPORTS - Live Channels",
-      "detection_source": "automated_browser_observation",
-      "match_name": null,
-      "first_seen_utc": "2026-12-14T06:39:04.652315+00:00",
-      "last_seen_utc": "2026-12-14T06:39:04.652315+00:00",
-      "detection_count": 1
-    },
-    {
-      "url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/jcjmdnkrqe/out/v1/688e67968dc249d9a492e7cbbd7aa6e5/cenc_audio_7_0_9251.mp4?m=1796963515",
-      "kind": "encrypted_dash_segment",
-      "format": null,
-      "drm": null,
-      "status": 200,
-      "content_type": "video/mp4",
-      "source_page": "https://primesports.indiansserials.com/",
-      "stream_name": "Prime Sports",
-      "page_title": "PRIME SPORTS - Live Channels",
-      "detection_source": "automated_browser_observation",
-      "match_name": null,
-      "first_seen_utc": "2026-12-14T06:39:04.652315+00:00",
-      "last_seen_utc": "2026-12-14T06:39:04.652315+00:00",
-      "detection_count": 1
-    },
-    {
-      "url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/jcjmdnkrqe/out/v1/688e67968dc249d9a492e7cbbd7aa6e5/cenc_audio_7_0_init.mp4?m=1796963515",
-      "kind": "encrypted_dash_segment",
-      "format": null,
-      "drm": null,
-      "status": 200,
-      "content_type": "application/octet-stream",
-      "source_page": "https://primesports.indiansserials.com/",
-      "stream_name": "Prime Sports",
-      "page_title": "PRIME SPORTS - Live Channels",
-      "detection_source": "automated_browser_observation",
-      "match_name": null,
-      "first_seen_utc": "2026-12-14T06:39:04.652315+00:00",
-      "last_seen_utc": "2026-12-14T06:39:04.652315+00:00",
-      "detection_count": 1
-    },
-    {
-      "url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/jcjmdnkrqe/out/v1/688e67968dc249d9a492e7cbbd7aa6e5/cenc_video_6_0_9250.mp4?m=1796963515",
-      "kind": "encrypted_dash_segment",
-      "format": null,
-      "drm": null,
-      "status": 200,
-      "content_type": "video/mp4",
-      "source_page": "https://primesports.indiansserials.com/",
-      "stream_name": "Prime Sports",
-      "page_title": "PRIME SPORTS - Live Channels",
-      "detection_source": "automated_browser_observation",
-      "match_name": null,
-      "first_seen_utc": "2026-12-14T06:39:04.652315+00:00",
-      "last_seen_utc": "2026-12-14T06:39:04.652315+00:00",
-      "detection_count": 1
-    },
-    {
-      "url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/jcjmdnkrqe/out/v1/688e67968dc249d9a492e7cbbd7aa6e5/cenc_video_6_0_9251.mp4?m=1796963515",
-      "kind": "encrypted_dash_segment",
-      "format": null,
-      "drm": null,
-      "status": 200,
-      "content_type": "video/mp4",
-      "source_page": "https://primesports.indiansserials.com/",
-      "stream_name": "Prime Sports",
-      "page_title": "PRIME SPORTS - Live Channels",
-      "detection_source": "automated_browser_observation",
-      "match_name": null,
-      "first_seen_utc": "2026-12-14T06:39:04.652315+00:00",
-      "last_seen_utc": "2026-12-14T06:39:04.652315+00:00",
-      "detection_count": 1
-    },
-    {
-      "url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/jcjmdnkrqe/out/v1/688e67968dc249d9a492e7cbbd7aa6e5/cenc_video_6_0_init.mp4?m=1796963515",
-      "kind": "encrypted_dash_segment",
-      "format": null,
-      "drm": null,
-      "status": 200,
-      "content_type": "application/octet-stream",
-      "source_page": "https://primesports.indiansserials.com/",
-      "stream_name": "Prime Sports",
-      "page_title": "PRIME SPORTS - Live Channels",
-      "detection_source": "automated_browser_observation",
-      "match_name": null,
-      "first_seen_utc": "2026-12-14T06:39:04.652315+00:00",
-      "last_seen_utc": "2026-12-14T06:39:04.652315+00:00",
-      "detection_count": 1
-    },
-    {
-      "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd",
-      "kind": "encrypted_dash_manifest",
-      "format": "DASH",
-      "drm": "CENC",
-      "status": 200,
-      "content_type": "application/dash+xml",
-      "source_page": "https://primesports.indiansserials.com/",
-      "stream_name": "Prime Sports",
-      "page_title": "PRIME SPORTS - Live Channels",
-      "detection_source": "automated_browser_observation",
-      "match_name": null,
-      "first_seen_utc": "2026-12-14T06:39:04.652315+00:00",
-      "last_seen_utc": "2026-12-14T06:39:04.652315+00:00",
-      "detection_count": 1
-    },
-    {
-      "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc_audio_4_0_33690321.mp4?m=1770799669",
-      "kind": "encrypted_dash_segment",
-      "format": null,
-      "drm": null,
-      "status": 200,
-      "content_type": "video/mp4",
-      "source_page": "https://primesports.indiansserials.com/",
-      "stream_name": "Prime Sports",
-      "page_title": "PRIME SPORTS - Live Channels",
-      "detection_source": "automated_browser_observation",
-      "match_name": null,
-      "first_seen_utc": "2026-12-14T06:39:04.652315+00:00",
-      "last_seen_utc": "2026-12-14T06:39:04.652315+00:00",
-      "detection_count": 1
-    },
-    {
-      "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc_audio_4_0_33690322.mp4?m=1770799669",
-      "kind": "encrypted_dash_segment",
-      "format": null,
-      "drm": null,
-      "status": 200,
-      "content_type": "video/mp4",
-      "source_page": "https://primesports.indiansserials.com/",
-      "stream_name": "Prime Sports",
-      "page_title": "PRIME SPORTS - Live Channels",
-      "detection_source": "automated_browser_observation",
-      "match_name": null,
-      "first_seen_utc": "2026-12-14T06:39:04.652315+00:00",
-      "last_seen_utc": "2026-12-14T06:39:04.652315+00:00",
-      "detection_count": 1
-    },
-    {
-      "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc_audio_4_0_init.mp4?m=1770799669",
-      "kind": "encrypted_dash_segment",
-      "format": null,
-      "drm": null,
-      "status": 200,
-      "content_type": "application/octet-stream",
-      "source_page": "https://primesports.indiansserials.com/",
-      "stream_name": "Prime Sports",
-      "page_title": "PRIME SPORTS - Live Channels",
-      "detection_source": "automated_browser_observation",
-      "match_name": null,
-      "first_seen_utc": "2026-12-14T06:39:04.652315+00:00",
-      "last_seen_utc": "2026-12-14T06:39:04.652315+00:00",
-      "detection_count": 1
-    },
-    {
-      "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc_video_8_0_33690321.mp4?m=1770799669",
-      "kind": "encrypted_dash_segment",
-      "format": null,
-      "drm": null,
-      "status": 200,
-      "content_type": "video/mp4",
-      "source_page": "https://primesports.indiansserials.com/",
-      "stream_name": "Prime Sports",
-      "page_title": "PRIME SPORTS - Live Channels",
-      "detection_source": "automated_browser_observation",
-      "match_name": null,
-      "first_seen_utc": "2026-12-14T06:39:04.652315+00:00",
-      "last_seen_utc": "2026-12-14T06:39:04.652315+00:00",
-      "detection_count": 1
-    },
-    {
-      "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc_video_8_0_33690322.mp4?m=1770799669",
-      "kind": "encrypted_dash_segment",
-      "format": null,
-      "drm": null,
-      "status": 200,
-      "content_type": "video/mp4",
-      "source_page": "https://primesports.indiansserials.com/",
-      "stream_name": "Prime Sports",
-      "page_title": "PRIME SPORTS - Live Channels",
-      "detection_source": "automated_browser_observation",
-      "match_name": null,
-      "first_seen_utc": "2026-12-14T06:39:04.652315+00:00",
-      "last_seen_utc": "2026-12-14T06:39:04.652315+00:00",
-      "detection_count": 1
-    },
-    {
-      "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc_video_8_0_init.mp4?m=1770799669",
-      "kind": "encrypted_dash_segment",
-      "format": null,
-      "drm": null,
-      "status": 200,
-      "content_type": "application/octet-stream",
-      "source_page": "https://primesports.indiansserials.com/",
-      "stream_name": "Prime Sports",
-      "page_title": "PRIME SPORTS - Live Channels",
-      "detection_source": "automated_browser_observation",
-      "match_name": null,
-      "first_seen_utc": "2026-12-14T06:39:04.652315+00:00",
-      "last_seen_utc": "2026-12-14T06:39:04.652315+00:00",
-      "detection_count": 1
-    },
-    {
-      "url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/jcjmdnkrqe/out/v1/688e67968dc249d9a492e7cbbd7aa6e5/cenc.mpd",
-      "kind": "encrypted_dash_manifest",
-      "format": "DASH",
-      "drm": "CENC",
-      "status": 200,
-      "content_type": "application/dash+xml",
-      "source_page": "https://willowtv.rangdhonu.live/",
-      "stream_name": "Willow TV",
-      "page_title": "WILLOW LIVE - Match Center",
-      "detection_source": "automated_browser_observation",
-      "match_name": null,
-      "first_seen_utc": "2026-12-14T06:39:04.652315+00:00",
-      "last_seen_utc": "2026-12-14T06:39:04.652315+00:00",
-      "detection_count": 1
-    },
-    {
-      "url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/jcjmdnkrqe/out/v1/688e67968dc249d9a492e7cbbd7aa6e5/cenc_audio_7_0_9235.mp4?m=1796963515",
-      "kind": "encrypted_dash_segment",
-      "format": null,
-      "drm": null,
-      "status": 200,
-      "content_type": "video/mp4",
-      "source_page": "https://willowtv.rangdhonu.live/",
-      "stream_name": "Willow TV",
-      "page_title": "WILLOW LIVE - Match Center",
-      "detection_source": "automated_browser_observation",
-      "match_name": null,
-      "first_seen_utc": "2026-12-14T06:39:04.652315+00:00",
-      "last_seen_utc": "2026-12-14T06:39:04.652315+00:00",
-      "detection_count": 1
-    },
-    {
-      "url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/jcjmdnkrqe/out/v1/688e67968dc249d9a492e7cbbd7aa6e5/cenc_audio_7_0_9236.mp4?m=1796963515",
-      "kind": "encrypted_dash_segment",
-      "format": null,
-      "drm": null,
-      "status": 200,
-      "content_type": "video/mp4",
-      "source_page": "https://willowtv.rangdhonu.live/",
-      "stream_name": "Willow TV",
-      "page_title": "WILLOW LIVE - Match Center",
-      "detection_source": "automated_browser_observation",
-      "match_name": null,
-      "first_seen_utc": "2026-12-14T06:39:04.652315+00:00",
-      "last_seen_utc": "2026-12-14T06:39:04.652315+00:00",
-      "detection_count": 1
-    },
-    {
-      "url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/jcjmdnkrqe/out/v1/688e67968dc249d9a492e7cbbd7aa6e5/cenc_audio_7_0_init.mp4?m=1796963515",
-      "kind": "encrypted_dash_segment",
-      "format": null,
-      "drm": null,
-      "status": 200,
-      "content_type": "application/octet-stream",
-      "source_page": "https://willowtv.rangdhonu.live/",
-      "stream_name": "Willow TV",
-      "page_title": "WILLOW LIVE - Match Center",
-      "detection_source": "automated_browser_observation",
-      "match_name": null,
-      "first_seen_utc": "2026-12-14T06:39:04.652315+00:00",
-      "last_seen_utc": "2026-12-14T06:39:04.652315+00:00",
-      "detection_count": 1
-    },
-    {
-      "url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/jcjmdnkrqe/out/v1/688e67968dc249d9a492e7cbbd7aa6e5/cenc_video_5_0_9235.mp4?m=1796963515",
-      "kind": "encrypted_dash_segment",
-      "format": null,
-      "drm": null,
-      "status": 200,
-      "content_type": "video/mp4",
-      "source_page": "https://willowtv.rangdhonu.live/",
-      "stream_name": "Willow TV",
-      "page_title": "WILLOW LIVE - Match Center",
-      "detection_source": "automated_browser_observation",
-      "match_name": null,
-      "first_seen_utc": "2026-12-14T06:39:04.652315+00:00",
-      "last_seen_utc": "2026-12-14T06:39:04.652315+00:00",
-      "detection_count": 1
-    },
-    {
-      "url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/jcjmdnkrqe/out/v1/688e67968dc249d9a492e7cbbd7aa6e5/cenc_video_5_0_9236.mp4?m=1796963515",
-      "kind": "encrypted_dash_segment",
-      "format": null,
-      "drm": null,
-      "status": 200,
-      "content_type": "video/mp4",
-      "source_page": "https://willowtv.rangdhonu.live/",
-      "stream_name": "Willow TV",
-      "page_title": "WILLOW LIVE - Match Center",
-      "detection_source": "automated_browser_observation",
-      "match_name": null,
-      "first_seen_utc": "2026-12-14T06:39:04.652315+00:00",
-      "last_seen_utc": "2026-12-14T06:39:04.652315+00:00",
-      "detection_count": 1
-    },
-    {
-      "url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/jcjmdnkrqe/out/v1/688e67968dc249d9a492e7cbbd7aa6e5/cenc_video_5_0_init.mp4?m=1796963515",
-      "kind": "encrypted_dash_segment",
-      "format": null,
-      "drm": null,
-      "status": 200,
-      "content_type": "application/octet-stream",
-      "source_page": "https://willowtv.rangdhonu.live/",
-      "stream_name": "Willow TV",
-      "page_title": "WILLOW LIVE - Match Center",
-      "detection_source": "automated_browser_observation",
-      "match_name": null,
-      "first_seen_utc": "2026-12-14T06:39:04.652315+00:00",
-      "last_seen_utc": "2026-12-14T06:39:04.652315+00:00",
-      "detection_count": 1
-    },
-    {
-      "url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/jcjmdnkrqe/out/v1/688e67968dc249d9a492e7cbbd7aa6e5/cenc_video_6_0_9235.mp4?m=1796963515",
-      "kind": "encrypted_dash_segment",
-      "format": null,
-      "drm": null,
-      "status": 200,
-      "content_type": "video/mp4",
-      "source_page": "https://willowtv.rangdhonu.live/",
-      "stream_name": "Willow TV",
-      "page_title": "WILLOW LIVE - Match Center",
-      "detection_source": "automated_browser_observation",
-      "match_name": null,
-      "first_seen_utc": "2026-12-14T06:39:04.652315+00:00",
-      "last_seen_utc": "2026-12-14T06:39:04.652315+00:00",
-      "detection_count": 1
-    },
-    {
-      "url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/jcjmdnkrqe/out/v1/688e67968dc249d9a492e7cbbd7aa6e5/cenc_video_6_0_init.mp4?m=1796963515",
-      "kind": "encrypted_dash_segment",
-      "format": null,
-      "drm": null,
-      "status": 200,
-      "content_type": "application/octet-stream",
-      "source_page": "https://willowtv.rangdhonu.live/",
-      "stream_name": "Willow TV",
-      "page_title": "WILLOW LIVE - Match Center",
-      "detection_source": "automated_browser_observation",
-      "match_name": null,
-      "first_seen_utc": "2026-12-14T06:39:04.652315+00:00",
-      "last_seen_utc": "2026-12-14T06:39:04.652315+00:00",
-      "detection_count": 1
     }
   ]
 }
