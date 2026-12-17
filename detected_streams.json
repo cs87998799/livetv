@@ -1,51 +1,72 @@
 {
-  "checked_at_utc": "2026-12-16T20:09:28.774987+00:00",
+  "checked_at_utc": "2026-12-17T01:32:02.877060+00:00",
   "manifest_count": 0,
-  "encrypted_dash_manifest_count": 3,
-  "segment_count": 14,
-  "event_count": 77,
+  "encrypted_dash_manifest_count": 5,
+  "segment_count": 24,
+  "event_count": 80,
   "events": [
     {
       "stream_name": "Prime Sports",
       "source_page": "https://primesports.indiansserials.com/",
-      "match_name": "Palace vs. Sunderland",
+      "match_name": "Australia vs. New Zealand",
       "status": "UNKNOWN",
-      "raw_text": "Palace vs. Sunderland"
+      "raw_text": "Australia vs. New Zealand"
     },
     {
       "stream_name": "Prime Sports",
       "source_page": "https://primesports.indiansserials.com/",
-      "match_name": "Palace vs. Sunderland Prime Video Sports WATCH LIVE",
+      "match_name": "Australia vs. New Zealand Prime Video Sports WATCH LIVE",
       "status": "LIVE",
-      "raw_text": "Palace vs. Sunderland Prime Video Sports WATCH LIVE"
+      "raw_text": "Australia vs. New Zealand Prime Video Sports WATCH LIVE"
     },
     {
       "stream_name": "Prime Sports",
       "source_page": "https://primesports.indiansserials.com/",
-      "match_name": "Panathinaikos Aktor vs. Crvena Zvezda Meridianbet",
+      "match_name": "Duke vs. UCLA",
       "status": "UNKNOWN",
-      "raw_text": "Panathinaikos Aktor vs. Crvena Zvezda Meridianbet"
+      "raw_text": "Duke vs. UCLA"
     },
     {
       "stream_name": "Prime Sports",
       "source_page": "https://primesports.indiansserials.com/",
-      "match_name": "Panathinaikos Aktor vs. Crvena Zvezda Meridianbet Prime Video Sports WATCH LIVE",
+      "match_name": "Duke vs. UCLA Prime Video Sports WATCH LIVE",
       "status": "LIVE",
-      "raw_text": "Panathinaikos Aktor vs. Crvena Zvezda Meridianbet Prime Video Sports WATCH LIVE"
+      "raw_text": "Duke vs. UCLA Prime Video Sports WATCH LIVE"
     },
     {
       "stream_name": "Prime Sports",
       "source_page": "https://primesports.indiansserials.com/",
-      "match_name": "● LIVE NOW Palace vs. Sunderland Prime Video Sports WATCH LIVE",
-      "status": "LIVE",
-      "raw_text": "● LIVE NOW Palace vs. Sunderland Prime Video Sports WATCH LIVE"
+      "match_name": "New Zealand tour of Australia 2026-27 - 2nd Test - Australia vs New Zealand",
+      "status": "UNKNOWN",
+      "raw_text": "New Zealand tour of Australia 2026-27 - 2nd Test - Australia vs New Zealand"
     },
     {
       "stream_name": "Prime Sports",
       "source_page": "https://primesports.indiansserials.com/",
-      "match_name": "● LIVE NOW Panathinaikos Aktor vs. Crvena Zvezda Meridianbet Prime Video Sports WATCH LIVE",
+      "match_name": "New Zealand tour of Australia 2026-27 - 2nd Test - Australia vs New Zealand Prime Video Sports WATCH LIVE",
       "status": "LIVE",
-      "raw_text": "● LIVE NOW Panathinaikos Aktor vs. Crvena Zvezda Meridianbet Prime Video Sports WATCH LIVE"
+      "raw_text": "New Zealand tour of Australia 2026-27 - 2nd Test - Australia vs New Zealand Prime Video Sports WATCH LIVE"
+    },
+    {
+      "stream_name": "Prime Sports",
+      "source_page": "https://primesports.indiansserials.com/",
+      "match_name": "● LIVE NOW Australia vs. New Zealand Prime Video Sports WATCH LIVE",
+      "status": "LIVE",
+      "raw_text": "● LIVE NOW Australia vs. New Zealand Prime Video Sports WATCH LIVE"
+    },
+    {
+      "stream_name": "Prime Sports",
+      "source_page": "https://primesports.indiansserials.com/",
+      "match_name": "● LIVE NOW Duke vs. UCLA Prime Video Sports WATCH LIVE",
+      "status": "LIVE",
+      "raw_text": "● LIVE NOW Duke vs. UCLA Prime Video Sports WATCH LIVE"
+    },
+    {
+      "stream_name": "Prime Sports",
+      "source_page": "https://primesports.indiansserials.com/",
+      "match_name": "● LIVE NOW New Zealand tour of Australia 2026-27 - 2nd Test - Australia vs New Zealand Prime Video Sports WATCH LIVE",
+      "status": "LIVE",
+      "raw_text": "● LIVE NOW New Zealand tour of Australia 2026-27 - 2nd Test - Australia vs New Zealand Prime Video Sports WATCH LIVE"
     },
     {
       "stream_name": "SonyLIV",
@@ -225,6 +246,13 @@
     {
       "stream_name": "Willow TV",
       "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "CRICKET New Zealand tour of Australia 2026-27 - 2nd Test - Australia vs New Zealand WATCH LIVE",
+      "status": "LIVE",
+      "raw_text": "CRICKET New Zealand tour of Australia 2026-27 - 2nd Test - Australia vs New Zealand WATCH LIVE"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
       "match_name": "England tour of South Africa 2026-27 - 1st Test - South Africa vs England",
       "status": "UNKNOWN",
       "raw_text": "England tour of South Africa 2026-27 - 1st Test - South Africa vs England"
@@ -351,13 +379,6 @@
     {
       "stream_name": "Willow TV",
       "source_page": "https://willowtv.rangdhonu.live/",
-      "match_name": "LIVE SPORTS EVENT New Zealand tour of Australia 2026-27 - 2nd Test - Australia vs New Zealand VIEW INFO",
-      "status": "LIVE",
-      "raw_text": "LIVE SPORTS EVENT New Zealand tour of Australia 2026-27 - 2nd Test - Australia vs New Zealand VIEW INFO"
-    },
-    {
-      "stream_name": "Willow TV",
-      "source_page": "https://willowtv.rangdhonu.live/",
       "match_name": "LIVE SPORTS EVENT New Zealand tour of Australia 2026-27 - 3rd Test - Australia vs New Zealand VIEW INFO",
       "status": "LIVE",
       "raw_text": "LIVE SPORTS EVENT New Zealand tour of Australia 2026-27 - 3rd Test - Australia vs New Zealand VIEW INFO"
@@ -407,6 +428,13 @@
     {
       "stream_name": "Willow TV",
       "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "● LIVE NOW CRICKET New Zealand tour of Australia 2026-27 - 2nd Test - Australia vs New Zealand WATCH LIVE",
+      "status": "LIVE",
+      "raw_text": "● LIVE NOW CRICKET New Zealand tour of Australia 2026-27 - 2nd Test - Australia vs New Zealand WATCH LIVE"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
       "match_name": "◷ UPCOMING Live at 2 PM BDT LIVE SPORTS EVENT England tour of South Africa 2026-27 - 1st Test - South Africa vs England VIEW INFO",
       "status": "LIVE",
       "raw_text": "◷ UPCOMING Live at 2 PM BDT LIVE SPORTS EVENT England tour of South Africa 2026-27 - 1st Test - South Africa vs England VIEW INFO"
@@ -417,13 +445,6 @@
       "match_name": "◷ UPCOMING Live at 2:15 PM BDT LIVE SPORTS EVENT Big Bash League 2026-27 - 4th Match - Hobart Hurricanes vs Brisbane Heat VIEW INFO",
       "status": "LIVE",
       "raw_text": "◷ UPCOMING Live at 2:15 PM BDT LIVE SPORTS EVENT Big Bash League 2026-27 - 4th Match - Hobart Hurricanes vs Brisbane Heat VIEW INFO"
-    },
-    {
-      "stream_name": "Willow TV",
-      "source_page": "https://willowtv.rangdhonu.live/",
-      "match_name": "◷ UPCOMING Live at 6:30 AM BDT LIVE SPORTS EVENT New Zealand tour of Australia 2026-27 - 2nd Test - Australia vs New Zealand VIEW INFO",
-      "status": "LIVE",
-      "raw_text": "◷ UPCOMING Live at 6:30 AM BDT LIVE SPORTS EVENT New Zealand tour of Australia 2026-27 - 2nd Test - Australia vs New Zealand VIEW INFO"
     },
     {
       "stream_name": "Willow TV",
@@ -547,7 +568,119 @@
   ],
   "streams": [
     {
-      "url": "https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/jblnx1yys1/out/v1/bf6e46b82bb244049b044d9a9edc7110/cenc.mpd",
+      "url": "https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/yasl4j3yza/out/v1/2a2206caab404447b545828f3c4169bd/cenc.mpd",
+      "kind": "encrypted_dash_manifest",
+      "format": "DASH",
+      "drm": "CENC",
+      "status": 200,
+      "content_type": "application/dash+xml",
+      "source_page": "https://willowtv.rangdhonu.live/",
+      "stream_name": "Willow TV",
+      "page_title": "WILLOW LIVE - Match Center",
+      "detection_source": "automated_browser_observation",
+      "match_name": null,
+      "first_seen_utc": "2026-12-17T01:32:02.877060+00:00",
+      "last_seen_utc": "2026-12-17T01:32:02.877060+00:00",
+      "detection_count": 1
+    },
+    {
+      "url": "https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/yasl4j3yza/out/v1/2a2206caab404447b545828f3c4169bd/cenc_audio_7_0_2906.mp4?m=1797208305",
+      "kind": "encrypted_dash_segment",
+      "format": null,
+      "drm": null,
+      "status": 200,
+      "content_type": "video/mp4",
+      "source_page": "https://willowtv.rangdhonu.live/",
+      "stream_name": "Willow TV",
+      "page_title": "WILLOW LIVE - Match Center",
+      "detection_source": "automated_browser_observation",
+      "match_name": null,
+      "first_seen_utc": "2026-12-17T01:32:02.877060+00:00",
+      "last_seen_utc": "2026-12-17T01:32:02.877060+00:00",
+      "detection_count": 1
+    },
+    {
+      "url": "https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/yasl4j3yza/out/v1/2a2206caab404447b545828f3c4169bd/cenc_audio_7_0_2907.mp4?m=1797208305",
+      "kind": "encrypted_dash_segment",
+      "format": null,
+      "drm": null,
+      "status": 200,
+      "content_type": "video/mp4",
+      "source_page": "https://willowtv.rangdhonu.live/",
+      "stream_name": "Willow TV",
+      "page_title": "WILLOW LIVE - Match Center",
+      "detection_source": "automated_browser_observation",
+      "match_name": null,
+      "first_seen_utc": "2026-12-17T01:32:02.877060+00:00",
+      "last_seen_utc": "2026-12-17T01:32:02.877060+00:00",
+      "detection_count": 1
+    },
+    {
+      "url": "https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/yasl4j3yza/out/v1/2a2206caab404447b545828f3c4169bd/cenc_audio_7_0_init.mp4?m=1797208305",
+      "kind": "encrypted_dash_segment",
+      "format": null,
+      "drm": null,
+      "status": 200,
+      "content_type": "video/mp4",
+      "source_page": "https://willowtv.rangdhonu.live/",
+      "stream_name": "Willow TV",
+      "page_title": "WILLOW LIVE - Match Center",
+      "detection_source": "automated_browser_observation",
+      "match_name": null,
+      "first_seen_utc": "2026-12-17T01:32:02.877060+00:00",
+      "last_seen_utc": "2026-12-17T01:32:02.877060+00:00",
+      "detection_count": 1
+    },
+    {
+      "url": "https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/yasl4j3yza/out/v1/2a2206caab404447b545828f3c4169bd/cenc_video_6_0_2906.mp4?m=1797208305",
+      "kind": "encrypted_dash_segment",
+      "format": null,
+      "drm": null,
+      "status": 200,
+      "content_type": "video/mp4",
+      "source_page": "https://willowtv.rangdhonu.live/",
+      "stream_name": "Willow TV",
+      "page_title": "WILLOW LIVE - Match Center",
+      "detection_source": "automated_browser_observation",
+      "match_name": null,
+      "first_seen_utc": "2026-12-17T01:32:02.877060+00:00",
+      "last_seen_utc": "2026-12-17T01:32:02.877060+00:00",
+      "detection_count": 1
+    },
+    {
+      "url": "https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/yasl4j3yza/out/v1/2a2206caab404447b545828f3c4169bd/cenc_video_6_0_2907.mp4?m=1797208305",
+      "kind": "encrypted_dash_segment",
+      "format": null,
+      "drm": null,
+      "status": 200,
+      "content_type": "video/mp4",
+      "source_page": "https://willowtv.rangdhonu.live/",
+      "stream_name": "Willow TV",
+      "page_title": "WILLOW LIVE - Match Center",
+      "detection_source": "automated_browser_observation",
+      "match_name": null,
+      "first_seen_utc": "2026-12-17T01:32:02.877060+00:00",
+      "last_seen_utc": "2026-12-17T01:32:02.877060+00:00",
+      "detection_count": 1
+    },
+    {
+      "url": "https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/yasl4j3yza/out/v1/2a2206caab404447b545828f3c4169bd/cenc_video_6_0_init.mp4?m=1797208305",
+      "kind": "encrypted_dash_segment",
+      "format": null,
+      "drm": null,
+      "status": 200,
+      "content_type": "video/mp4",
+      "source_page": "https://willowtv.rangdhonu.live/",
+      "stream_name": "Willow TV",
+      "page_title": "WILLOW LIVE - Match Center",
+      "detection_source": "automated_browser_observation",
+      "match_name": null,
+      "first_seen_utc": "2026-12-17T01:32:02.877060+00:00",
+      "last_seen_utc": "2026-12-17T01:32:02.877060+00:00",
+      "detection_count": 1
+    },
+    {
+      "url": "https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/yasl4j3yza/out/v1/2a2206caab404447b545828f3c4169bd/cenc.mpd",
       "kind": "encrypted_dash_manifest",
       "format": "DASH",
       "drm": "CENC",
@@ -558,12 +691,12 @@
       "page_title": "PRIME SPORTS - Live Channels",
       "detection_source": "automated_browser_observation",
       "match_name": null,
-      "first_seen_utc": "2026-12-16T20:09:28.774987+00:00",
-      "last_seen_utc": "2026-12-16T20:09:28.774987+00:00",
+      "first_seen_utc": "2026-12-17T01:32:02.877060+00:00",
+      "last_seen_utc": "2026-12-17T01:32:02.877060+00:00",
       "detection_count": 1
     },
     {
-      "url": "https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/jblnx1yys1/out/v1/bf6e46b82bb244049b044d9a9edc7110/cenc_audio_8_0_21592526.mp4?m=1752605180",
+      "url": "https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/yasl4j3yza/out/v1/2a2206caab404447b545828f3c4169bd/cenc_audio_7_0_2920.mp4?m=1797208305",
       "kind": "encrypted_dash_segment",
       "format": null,
       "drm": null,
@@ -574,12 +707,12 @@
       "page_title": "PRIME SPORTS - Live Channels",
       "detection_source": "automated_browser_observation",
       "match_name": null,
-      "first_seen_utc": "2026-12-16T20:09:28.774987+00:00",
-      "last_seen_utc": "2026-12-16T20:09:28.774987+00:00",
+      "first_seen_utc": "2026-12-17T01:32:02.877060+00:00",
+      "last_seen_utc": "2026-12-17T01:32:02.877060+00:00",
       "detection_count": 1
     },
     {
-      "url": "https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/jblnx1yys1/out/v1/bf6e46b82bb244049b044d9a9edc7110/cenc_audio_8_0_21592527.mp4?m=1752605180",
+      "url": "https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/yasl4j3yza/out/v1/2a2206caab404447b545828f3c4169bd/cenc_audio_7_0_2921.mp4?m=1797208305",
       "kind": "encrypted_dash_segment",
       "format": null,
       "drm": null,
@@ -590,12 +723,12 @@
       "page_title": "PRIME SPORTS - Live Channels",
       "detection_source": "automated_browser_observation",
       "match_name": null,
-      "first_seen_utc": "2026-12-16T20:09:28.774987+00:00",
-      "last_seen_utc": "2026-12-16T20:09:28.774987+00:00",
+      "first_seen_utc": "2026-12-17T01:32:02.877060+00:00",
+      "last_seen_utc": "2026-12-17T01:32:02.877060+00:00",
       "detection_count": 1
     },
     {
-      "url": "https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/jblnx1yys1/out/v1/bf6e46b82bb244049b044d9a9edc7110/cenc_audio_8_0_init.mp4?m=1752605180",
+      "url": "https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/yasl4j3yza/out/v1/2a2206caab404447b545828f3c4169bd/cenc_audio_7_0_init.mp4?m=1797208305",
       "kind": "encrypted_dash_segment",
       "format": null,
       "drm": null,
@@ -606,12 +739,12 @@
       "page_title": "PRIME SPORTS - Live Channels",
       "detection_source": "automated_browser_observation",
       "match_name": null,
-      "first_seen_utc": "2026-12-16T20:09:28.774987+00:00",
-      "last_seen_utc": "2026-12-16T20:09:28.774987+00:00",
+      "first_seen_utc": "2026-12-17T01:32:02.877060+00:00",
+      "last_seen_utc": "2026-12-17T01:32:02.877060+00:00",
       "detection_count": 1
     },
     {
-      "url": "https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/jblnx1yys1/out/v1/bf6e46b82bb244049b044d9a9edc7110/cenc_video_6_0_21592526.mp4?m=1752605180",
+      "url": "https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/yasl4j3yza/out/v1/2a2206caab404447b545828f3c4169bd/cenc_video_6_0_2920.mp4?m=1797208305",
       "kind": "encrypted_dash_segment",
       "format": null,
       "drm": null,
@@ -622,12 +755,12 @@
       "page_title": "PRIME SPORTS - Live Channels",
       "detection_source": "automated_browser_observation",
       "match_name": null,
-      "first_seen_utc": "2026-12-16T20:09:28.774987+00:00",
-      "last_seen_utc": "2026-12-16T20:09:28.774987+00:00",
+      "first_seen_utc": "2026-12-17T01:32:02.877060+00:00",
+      "last_seen_utc": "2026-12-17T01:32:02.877060+00:00",
       "detection_count": 1
     },
     {
-      "url": "https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/jblnx1yys1/out/v1/bf6e46b82bb244049b044d9a9edc7110/cenc_video_6_0_21592527.mp4?m=1752605180",
+      "url": "https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/yasl4j3yza/out/v1/2a2206caab404447b545828f3c4169bd/cenc_video_6_0_2921.mp4?m=1797208305",
       "kind": "encrypted_dash_segment",
       "format": null,
       "drm": null,
@@ -638,12 +771,12 @@
       "page_title": "PRIME SPORTS - Live Channels",
       "detection_source": "automated_browser_observation",
       "match_name": null,
-      "first_seen_utc": "2026-12-16T20:09:28.774987+00:00",
-      "last_seen_utc": "2026-12-16T20:09:28.774987+00:00",
+      "first_seen_utc": "2026-12-17T01:32:02.877060+00:00",
+      "last_seen_utc": "2026-12-17T01:32:02.877060+00:00",
       "detection_count": 1
     },
     {
-      "url": "https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/jblnx1yys1/out/v1/bf6e46b82bb244049b044d9a9edc7110/cenc_video_6_0_init.mp4?m=1752605180",
+      "url": "https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/yasl4j3yza/out/v1/2a2206caab404447b545828f3c4169bd/cenc_video_6_0_init.mp4?m=1797208305",
       "kind": "encrypted_dash_segment",
       "format": null,
       "drm": null,
@@ -654,12 +787,12 @@
       "page_title": "PRIME SPORTS - Live Channels",
       "detection_source": "automated_browser_observation",
       "match_name": null,
-      "first_seen_utc": "2026-12-16T20:09:28.774987+00:00",
-      "last_seen_utc": "2026-12-16T20:09:28.774987+00:00",
+      "first_seen_utc": "2026-12-17T01:32:02.877060+00:00",
+      "last_seen_utc": "2026-12-17T01:32:02.877060+00:00",
       "detection_count": 1
     },
     {
-      "url": "https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc.mpd",
+      "url": "https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/evewsh19eb/out/v1/5ff67c8e84a148ac8407bbf1269b2049/cenc.mpd",
       "kind": "encrypted_dash_manifest",
       "format": "DASH",
       "drm": "CENC",
@@ -670,12 +803,12 @@
       "page_title": "PRIME SPORTS - Live Channels",
       "detection_source": "automated_browser_observation",
       "match_name": null,
-      "first_seen_utc": "2026-12-16T20:09:28.774987+00:00",
-      "last_seen_utc": "2026-12-16T20:09:28.774987+00:00",
+      "first_seen_utc": "2026-12-17T01:32:02.877060+00:00",
+      "last_seen_utc": "2026-12-17T01:32:02.877060+00:00",
       "detection_count": 1
     },
     {
-      "url": "https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc_audio_7_0_27554091.mp4?m=1742489763",
+      "url": "https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/evewsh19eb/out/v1/5ff67c8e84a148ac8407bbf1269b2049/cenc_audio_11_0_45091607.mp4?m=1707489736",
       "kind": "encrypted_dash_segment",
       "format": null,
       "drm": null,
@@ -686,12 +819,12 @@
       "page_title": "PRIME SPORTS - Live Channels",
       "detection_source": "automated_browser_observation",
       "match_name": null,
-      "first_seen_utc": "2026-12-16T20:09:28.774987+00:00",
-      "last_seen_utc": "2026-12-16T20:09:28.774987+00:00",
+      "first_seen_utc": "2026-12-17T01:32:02.877060+00:00",
+      "last_seen_utc": "2026-12-17T01:32:02.877060+00:00",
       "detection_count": 1
     },
     {
-      "url": "https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc_audio_7_0_27554092.mp4?m=1742489763",
+      "url": "https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/evewsh19eb/out/v1/5ff67c8e84a148ac8407bbf1269b2049/cenc_audio_11_0_45091608.mp4?m=1707489736",
       "kind": "encrypted_dash_segment",
       "format": null,
       "drm": null,
@@ -702,12 +835,12 @@
       "page_title": "PRIME SPORTS - Live Channels",
       "detection_source": "automated_browser_observation",
       "match_name": null,
-      "first_seen_utc": "2026-12-16T20:09:28.774987+00:00",
-      "last_seen_utc": "2026-12-16T20:09:28.774987+00:00",
+      "first_seen_utc": "2026-12-17T01:32:02.877060+00:00",
+      "last_seen_utc": "2026-12-17T01:32:02.877060+00:00",
       "detection_count": 1
     },
     {
-      "url": "https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc_audio_7_0_init.mp4?m=1742489763",
+      "url": "https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/evewsh19eb/out/v1/5ff67c8e84a148ac8407bbf1269b2049/cenc_audio_11_0_init.mp4?m=1707489736",
       "kind": "encrypted_dash_segment",
       "format": null,
       "drm": null,
@@ -718,12 +851,12 @@
       "page_title": "PRIME SPORTS - Live Channels",
       "detection_source": "automated_browser_observation",
       "match_name": null,
-      "first_seen_utc": "2026-12-16T20:09:28.774987+00:00",
-      "last_seen_utc": "2026-12-16T20:09:28.774987+00:00",
+      "first_seen_utc": "2026-12-17T01:32:02.877060+00:00",
+      "last_seen_utc": "2026-12-17T01:32:02.877060+00:00",
       "detection_count": 1
     },
     {
-      "url": "https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc_video_1_0_27554091.mp4?m=1742489763",
+      "url": "https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/evewsh19eb/out/v1/5ff67c8e84a148ac8407bbf1269b2049/cenc_video_10_0_45091607.mp4?m=1707489736",
       "kind": "encrypted_dash_segment",
       "format": null,
       "drm": null,
@@ -734,12 +867,12 @@
       "page_title": "PRIME SPORTS - Live Channels",
       "detection_source": "automated_browser_observation",
       "match_name": null,
-      "first_seen_utc": "2026-12-16T20:09:28.774987+00:00",
-      "last_seen_utc": "2026-12-16T20:09:28.774987+00:00",
+      "first_seen_utc": "2026-12-17T01:32:02.877060+00:00",
+      "last_seen_utc": "2026-12-17T01:32:02.877060+00:00",
       "detection_count": 1
     },
     {
-      "url": "https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc_video_1_0_27554092.mp4?m=1742489763",
+      "url": "https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/evewsh19eb/out/v1/5ff67c8e84a148ac8407bbf1269b2049/cenc_video_10_0_45091608.mp4?m=1707489736",
       "kind": "encrypted_dash_segment",
       "format": null,
       "drm": null,
@@ -750,12 +883,12 @@
       "page_title": "PRIME SPORTS - Live Channels",
       "detection_source": "automated_browser_observation",
       "match_name": null,
-      "first_seen_utc": "2026-12-16T20:09:28.774987+00:00",
-      "last_seen_utc": "2026-12-16T20:09:28.774987+00:00",
+      "first_seen_utc": "2026-12-17T01:32:02.877060+00:00",
+      "last_seen_utc": "2026-12-17T01:32:02.877060+00:00",
       "detection_count": 1
     },
     {
-      "url": "https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc_video_1_0_init.mp4?m=1742489763",
+      "url": "https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/evewsh19eb/out/v1/5ff67c8e84a148ac8407bbf1269b2049/cenc_video_10_0_init.mp4?m=1707489736",
       "kind": "encrypted_dash_segment",
       "format": null,
       "drm": null,
@@ -766,40 +899,8 @@
       "page_title": "PRIME SPORTS - Live Channels",
       "detection_source": "automated_browser_observation",
       "match_name": null,
-      "first_seen_utc": "2026-12-16T20:09:28.774987+00:00",
-      "last_seen_utc": "2026-12-16T20:09:28.774987+00:00",
-      "detection_count": 1
-    },
-    {
-      "url": "https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc_video_6_0_27554091.mp4?m=1742489763",
-      "kind": "encrypted_dash_segment",
-      "format": null,
-      "drm": null,
-      "status": 200,
-      "content_type": "video/mp4",
-      "source_page": "https://primesports.indiansserials.com/",
-      "stream_name": "Prime Sports",
-      "page_title": "PRIME SPORTS - Live Channels",
-      "detection_source": "automated_browser_observation",
-      "match_name": null,
-      "first_seen_utc": "2026-12-16T20:09:28.774987+00:00",
-      "last_seen_utc": "2026-12-16T20:09:28.774987+00:00",
-      "detection_count": 1
-    },
-    {
-      "url": "https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc_video_6_0_init.mp4?m=1742489763",
-      "kind": "encrypted_dash_segment",
-      "format": null,
-      "drm": null,
-      "status": 200,
-      "content_type": "application/octet-stream",
-      "source_page": "https://primesports.indiansserials.com/",
-      "stream_name": "Prime Sports",
-      "page_title": "PRIME SPORTS - Live Channels",
-      "detection_source": "automated_browser_observation",
-      "match_name": null,
-      "first_seen_utc": "2026-12-16T20:09:28.774987+00:00",
-      "last_seen_utc": "2026-12-16T20:09:28.774987+00:00",
+      "first_seen_utc": "2026-12-17T01:32:02.877060+00:00",
+      "last_seen_utc": "2026-12-17T01:32:02.877060+00:00",
       "detection_count": 1
     },
     {
@@ -817,6 +918,118 @@
       "first_seen_utc": "2026-11-30T19:35:20.752238+00:00",
       "last_seen_utc": "2026-11-30T20:11:38.829161+00:00",
       "detection_count": 2
+    },
+    {
+      "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd",
+      "kind": "encrypted_dash_manifest",
+      "format": "DASH",
+      "drm": "CENC",
+      "status": 200,
+      "content_type": "application/dash+xml",
+      "source_page": "https://primesports.indiansserials.com/",
+      "stream_name": "Prime Sports",
+      "page_title": "PRIME SPORTS - Live Channels",
+      "detection_source": "automated_browser_observation",
+      "match_name": null,
+      "first_seen_utc": "2026-12-17T01:32:02.877060+00:00",
+      "last_seen_utc": "2026-12-17T01:32:02.877060+00:00",
+      "detection_count": 1
+    },
+    {
+      "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc_audio_4_0_33811775.mp4?m=1770799669",
+      "kind": "encrypted_dash_segment",
+      "format": null,
+      "drm": null,
+      "status": 200,
+      "content_type": "video/mp4",
+      "source_page": "https://primesports.indiansserials.com/",
+      "stream_name": "Prime Sports",
+      "page_title": "PRIME SPORTS - Live Channels",
+      "detection_source": "automated_browser_observation",
+      "match_name": null,
+      "first_seen_utc": "2026-12-17T01:32:02.877060+00:00",
+      "last_seen_utc": "2026-12-17T01:32:02.877060+00:00",
+      "detection_count": 1
+    },
+    {
+      "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc_audio_4_0_33811776.mp4?m=1770799669",
+      "kind": "encrypted_dash_segment",
+      "format": null,
+      "drm": null,
+      "status": 200,
+      "content_type": "video/mp4",
+      "source_page": "https://primesports.indiansserials.com/",
+      "stream_name": "Prime Sports",
+      "page_title": "PRIME SPORTS - Live Channels",
+      "detection_source": "automated_browser_observation",
+      "match_name": null,
+      "first_seen_utc": "2026-12-17T01:32:02.877060+00:00",
+      "last_seen_utc": "2026-12-17T01:32:02.877060+00:00",
+      "detection_count": 1
+    },
+    {
+      "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc_audio_4_0_init.mp4?m=1770799669",
+      "kind": "encrypted_dash_segment",
+      "format": null,
+      "drm": null,
+      "status": 200,
+      "content_type": "application/octet-stream",
+      "source_page": "https://primesports.indiansserials.com/",
+      "stream_name": "Prime Sports",
+      "page_title": "PRIME SPORTS - Live Channels",
+      "detection_source": "automated_browser_observation",
+      "match_name": null,
+      "first_seen_utc": "2026-12-17T01:32:02.877060+00:00",
+      "last_seen_utc": "2026-12-17T01:32:02.877060+00:00",
+      "detection_count": 1
+    },
+    {
+      "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc_video_8_0_33811775.mp4?m=1770799669",
+      "kind": "encrypted_dash_segment",
+      "format": null,
+      "drm": null,
+      "status": 200,
+      "content_type": "video/mp4",
+      "source_page": "https://primesports.indiansserials.com/",
+      "stream_name": "Prime Sports",
+      "page_title": "PRIME SPORTS - Live Channels",
+      "detection_source": "automated_browser_observation",
+      "match_name": null,
+      "first_seen_utc": "2026-12-17T01:32:02.877060+00:00",
+      "last_seen_utc": "2026-12-17T01:32:02.877060+00:00",
+      "detection_count": 1
+    },
+    {
+      "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc_video_8_0_33811776.mp4?m=1770799669",
+      "kind": "encrypted_dash_segment",
+      "format": null,
+      "drm": null,
+      "status": 200,
+      "content_type": "video/mp4",
+      "source_page": "https://primesports.indiansserials.com/",
+      "stream_name": "Prime Sports",
+      "page_title": "PRIME SPORTS - Live Channels",
+      "detection_source": "automated_browser_observation",
+      "match_name": null,
+      "first_seen_utc": "2026-12-17T01:32:02.877060+00:00",
+      "last_seen_utc": "2026-12-17T01:32:02.877060+00:00",
+      "detection_count": 1
+    },
+    {
+      "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc_video_8_0_init.mp4?m=1770799669",
+      "kind": "encrypted_dash_segment",
+      "format": null,
+      "drm": null,
+      "status": 200,
+      "content_type": "application/octet-stream",
+      "source_page": "https://primesports.indiansserials.com/",
+      "stream_name": "Prime Sports",
+      "page_title": "PRIME SPORTS - Live Channels",
+      "detection_source": "automated_browser_observation",
+      "match_name": null,
+      "first_seen_utc": "2026-12-17T01:32:02.877060+00:00",
+      "last_seen_utc": "2026-12-17T01:32:02.877060+00:00",
+      "detection_count": 1
     }
   ]
 }
