@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-17T19:36:01.916401+00:00",
+  "checked_at_utc": "2026-12-17T23:00:46.231761+00:00",
   "manifest_count": 0,
   "encrypted_dash_manifest_count": 1,
   "segment_count": 0,
@@ -141,13 +141,6 @@
     {
       "stream_name": "Willow TV",
       "source_page": "https://willowtv.rangdhonu.live/",
-      "match_name": "Big Bash League 2026-27 - 14th Match - Sydney Thunder vs Melbourne Renegades",
-      "status": "UNKNOWN",
-      "raw_text": "Big Bash League 2026-27 - 14th Match - Sydney Thunder vs Melbourne Renegades"
-    },
-    {
-      "stream_name": "Willow TV",
-      "source_page": "https://willowtv.rangdhonu.live/",
       "match_name": "Big Bash League 2026-27 - 5th Match - Melbourne Stars vs Adelaide Strikers",
       "status": "UNKNOWN",
       "raw_text": "Big Bash League 2026-27 - 5th Match - Melbourne Stars vs Adelaide Strikers"
@@ -211,6 +204,13 @@
     {
       "stream_name": "Willow TV",
       "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "International League T20 2026 - Qualifier 2 - Gulf Giants vs Dubai Capitals",
+      "status": "UNKNOWN",
+      "raw_text": "International League T20 2026 - Qualifier 2 - Gulf Giants vs Dubai Capitals"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
       "match_name": "LIVE SPORTS EVENT Big Bash League 2026-27 - 10th Match - Adelaide Strikers vs Sydney Thunder VIEW INFO",
       "status": "LIVE",
       "raw_text": "LIVE SPORTS EVENT Big Bash League 2026-27 - 10th Match - Adelaide Strikers vs Sydney Thunder VIEW INFO"
@@ -235,13 +235,6 @@
       "match_name": "LIVE SPORTS EVENT Big Bash League 2026-27 - 13th Match - Perth Scorchers vs Melbourne Stars VIEW INFO",
       "status": "LIVE",
       "raw_text": "LIVE SPORTS EVENT Big Bash League 2026-27 - 13th Match - Perth Scorchers vs Melbourne Stars VIEW INFO"
-    },
-    {
-      "stream_name": "Willow TV",
-      "source_page": "https://willowtv.rangdhonu.live/",
-      "match_name": "LIVE SPORTS EVENT Big Bash League 2026-27 - 14th Match - Sydney Thunder vs Melbourne Renegades VIEW INFO",
-      "status": "LIVE",
-      "raw_text": "LIVE SPORTS EVENT Big Bash League 2026-27 - 14th Match - Sydney Thunder vs Melbourne Renegades VIEW INFO"
     },
     {
       "stream_name": "Willow TV",
@@ -305,6 +298,13 @@
       "match_name": "LIVE SPORTS EVENT India vs. Sri Lanka VIEW INFO",
       "status": "LIVE",
       "raw_text": "LIVE SPORTS EVENT India vs. Sri Lanka VIEW INFO"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "LIVE SPORTS EVENT International League T20 2026 - Qualifier 2 - Gulf Giants vs Dubai Capitals VIEW INFO",
+      "status": "LIVE",
+      "raw_text": "LIVE SPORTS EVENT International League T20 2026 - Qualifier 2 - Gulf Giants vs Dubai Capitals VIEW INFO"
     },
     {
       "stream_name": "Willow TV",
@@ -386,6 +386,13 @@
     {
       "stream_name": "Willow TV",
       "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "◷ UPCOMING Live at 8:30 PM BDT LIVE SPORTS EVENT International League T20 2026 - Qualifier 2 - Gulf Giants vs Dubai Capitals VIEW INFO",
+      "status": "LIVE",
+      "raw_text": "◷ UPCOMING Live at 8:30 PM BDT LIVE SPORTS EVENT International League T20 2026 - Qualifier 2 - Gulf Giants vs Dubai Capitals VIEW INFO"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
       "match_name": "◷ UPCOMING Mon, Dec 21 2:15 PM BDT LIVE SPORTS EVENT Big Bash League 2026-27 - 8th Match - Melbourne Stars vs Brisbane Heat VIEW INFO",
       "status": "LIVE",
       "raw_text": "◷ UPCOMING Mon, Dec 21 2:15 PM BDT LIVE SPORTS EVENT Big Bash League 2026-27 - 8th Match - Melbourne Stars vs Brisbane Heat VIEW INFO"
@@ -431,13 +438,6 @@
       "match_name": "◷ UPCOMING Sun, Dec 20 2:15 PM BDT LIVE SPORTS EVENT Big Bash League 2026-27 - 7th Match - Perth Scorchers vs Hobart Hurricanes VIEW INFO",
       "status": "LIVE",
       "raw_text": "◷ UPCOMING Sun, Dec 20 2:15 PM BDT LIVE SPORTS EVENT Big Bash League 2026-27 - 7th Match - Perth Scorchers vs Hobart Hurricanes VIEW INFO"
-    },
-    {
-      "stream_name": "Willow TV",
-      "source_page": "https://willowtv.rangdhonu.live/",
-      "match_name": "◷ UPCOMING Sun, Dec 27 2:15 PM BDT LIVE SPORTS EVENT Big Bash League 2026-27 - 14th Match - Sydney Thunder vs Melbourne Renegades VIEW INFO",
-      "status": "LIVE",
-      "raw_text": "◷ UPCOMING Sun, Dec 27 2:15 PM BDT LIVE SPORTS EVENT Big Bash League 2026-27 - 14th Match - Sydney Thunder vs Melbourne Renegades VIEW INFO"
     },
     {
       "stream_name": "Willow TV",
