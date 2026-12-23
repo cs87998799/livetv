@@ -1,31 +1,10 @@
 {
-  "checked_at_utc": "2026-12-23T01:00:30.867529+00:00",
+  "checked_at_utc": "2026-12-23T06:57:41.338779+00:00",
   "manifest_count": 0,
-  "encrypted_dash_manifest_count": 3,
-  "segment_count": 12,
-  "event_count": 71,
+  "encrypted_dash_manifest_count": 1,
+  "segment_count": 0,
+  "event_count": 68,
   "events": [
-    {
-      "stream_name": "Prime Sports",
-      "source_page": "https://primesports.indiansserials.com/",
-      "match_name": "South Florida vs. Charleston",
-      "status": "UNKNOWN",
-      "raw_text": "South Florida vs. Charleston"
-    },
-    {
-      "stream_name": "Prime Sports",
-      "source_page": "https://primesports.indiansserials.com/",
-      "match_name": "South Florida vs. Charleston Prime Video Sports WATCH LIVE",
-      "status": "LIVE",
-      "raw_text": "South Florida vs. Charleston Prime Video Sports WATCH LIVE"
-    },
-    {
-      "stream_name": "Prime Sports",
-      "source_page": "https://primesports.indiansserials.com/",
-      "match_name": "● LIVE NOW South Florida vs. Charleston Prime Video Sports WATCH LIVE",
-      "status": "LIVE",
-      "raw_text": "● LIVE NOW South Florida vs. Charleston Prime Video Sports WATCH LIVE"
-    },
     {
       "stream_name": "SonyLIV",
       "source_page": "https://sonylivbd.indiansserials.com/",
@@ -81,41 +60,6 @@
       "match_name": "◷ UPCOMING Wed, Dec 30 6:30 AM BDT SONYLIV SPORTS Northern Brave vs Central Hinds - 30 Dec 2026 VIEW INFO",
       "status": "SCHEDULED",
       "raw_text": "◷ UPCOMING Wed, Dec 30 6:30 AM BDT SONYLIV SPORTS Northern Brave vs Central Hinds - 30 Dec 2026 VIEW INFO"
-    },
-    {
-      "stream_name": "Willow TV",
-      "source_page": "https://willowtv.rangdhonu.live/",
-      "match_name": "Afghanistan Premier League T20 2026–27 - 1st Match - Akcel United Kabul vs Kandahar Warriors",
-      "status": "UNKNOWN",
-      "raw_text": "Afghanistan Premier League T20 2026–27 - 1st Match - Akcel United Kabul vs Kandahar Warriors"
-    },
-    {
-      "stream_name": "Willow TV",
-      "source_page": "https://willowtv.rangdhonu.live/",
-      "match_name": "Afghanistan Premier League T20 2026–27 - 2nd Match - Team Balkh vs Nangarhar Cosmic",
-      "status": "UNKNOWN",
-      "raw_text": "Afghanistan Premier League T20 2026–27 - 2nd Match - Team Balkh vs Nangarhar Cosmic"
-    },
-    {
-      "stream_name": "Willow TV",
-      "source_page": "https://willowtv.rangdhonu.live/",
-      "match_name": "Afghanistan Premier League T20 2026–27 - 3rd Match - Akcel United Kabul vs Team Paktia",
-      "status": "UNKNOWN",
-      "raw_text": "Afghanistan Premier League T20 2026–27 - 3rd Match - Akcel United Kabul vs Team Paktia"
-    },
-    {
-      "stream_name": "Willow TV",
-      "source_page": "https://willowtv.rangdhonu.live/",
-      "match_name": "Afghanistan Premier League T20 2026–27 - 4th Match - Kandahar Warriors vs Team Balkh",
-      "status": "UNKNOWN",
-      "raw_text": "Afghanistan Premier League T20 2026–27 - 4th Match - Kandahar Warriors vs Team Balkh"
-    },
-    {
-      "stream_name": "Willow TV",
-      "source_page": "https://willowtv.rangdhonu.live/",
-      "match_name": "Afghanistan Premier League T20 2026–27 - 5th Match - Akcel United Kabul vs Nangarhar Cosmic",
-      "status": "UNKNOWN",
-      "raw_text": "Afghanistan Premier League T20 2026–27 - 5th Match - Akcel United Kabul vs Nangarhar Cosmic"
     },
     {
       "stream_name": "Willow TV",
@@ -176,6 +120,41 @@
     {
       "stream_name": "Willow TV",
       "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "Big Bash League 2026-27 - 18th Match - Adelaide Strikers vs Melbourne Stars",
+      "status": "UNKNOWN",
+      "raw_text": "Big Bash League 2026-27 - 18th Match - Adelaide Strikers vs Melbourne Stars"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "Big Bash League 2026-27 - 19th Match - Melbourne Renegades vs Sydney Sixers",
+      "status": "UNKNOWN",
+      "raw_text": "Big Bash League 2026-27 - 19th Match - Melbourne Renegades vs Sydney Sixers"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "Big Bash League 2026-27 - 20th Match - Brisbane Heat vs Hobart Hurricanes",
+      "status": "UNKNOWN",
+      "raw_text": "Big Bash League 2026-27 - 20th Match - Brisbane Heat vs Hobart Hurricanes"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "Big Bash League 2026-27 - 21st Match - Sydney Thunder vs Perth Scorchers",
+      "status": "UNKNOWN",
+      "raw_text": "Big Bash League 2026-27 - 21st Match - Sydney Thunder vs Perth Scorchers"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "Big Bash League 2026-27 - 22nd Match - Sydney Sixers vs Adelaide Strikers",
+      "status": "UNKNOWN",
+      "raw_text": "Big Bash League 2026-27 - 22nd Match - Sydney Sixers vs Adelaide Strikers"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
       "match_name": "England tour of South Africa 2026-27 - 2nd Test - South Africa vs England",
       "status": "UNKNOWN",
       "raw_text": "England tour of South Africa 2026-27 - 2nd Test - South Africa vs England"
@@ -207,41 +186,6 @@
       "match_name": "India vs. Sri Lanka",
       "status": "UNKNOWN",
       "raw_text": "India vs. Sri Lanka"
-    },
-    {
-      "stream_name": "Willow TV",
-      "source_page": "https://willowtv.rangdhonu.live/",
-      "match_name": "LIVE SPORTS EVENT Afghanistan Premier League T20 2026–27 - 1st Match - Akcel United Kabul vs Kandahar Warriors VIEW INFO",
-      "status": "LIVE",
-      "raw_text": "LIVE SPORTS EVENT Afghanistan Premier League T20 2026–27 - 1st Match - Akcel United Kabul vs Kandahar Warriors VIEW INFO"
-    },
-    {
-      "stream_name": "Willow TV",
-      "source_page": "https://willowtv.rangdhonu.live/",
-      "match_name": "LIVE SPORTS EVENT Afghanistan Premier League T20 2026–27 - 2nd Match - Team Balkh vs Nangarhar Cosmic VIEW INFO",
-      "status": "LIVE",
-      "raw_text": "LIVE SPORTS EVENT Afghanistan Premier League T20 2026–27 - 2nd Match - Team Balkh vs Nangarhar Cosmic VIEW INFO"
-    },
-    {
-      "stream_name": "Willow TV",
-      "source_page": "https://willowtv.rangdhonu.live/",
-      "match_name": "LIVE SPORTS EVENT Afghanistan Premier League T20 2026–27 - 3rd Match - Akcel United Kabul vs Team Paktia VIEW INFO",
-      "status": "LIVE",
-      "raw_text": "LIVE SPORTS EVENT Afghanistan Premier League T20 2026–27 - 3rd Match - Akcel United Kabul vs Team Paktia VIEW INFO"
-    },
-    {
-      "stream_name": "Willow TV",
-      "source_page": "https://willowtv.rangdhonu.live/",
-      "match_name": "LIVE SPORTS EVENT Afghanistan Premier League T20 2026–27 - 4th Match - Kandahar Warriors vs Team Balkh VIEW INFO",
-      "status": "LIVE",
-      "raw_text": "LIVE SPORTS EVENT Afghanistan Premier League T20 2026–27 - 4th Match - Kandahar Warriors vs Team Balkh VIEW INFO"
-    },
-    {
-      "stream_name": "Willow TV",
-      "source_page": "https://willowtv.rangdhonu.live/",
-      "match_name": "LIVE SPORTS EVENT Afghanistan Premier League T20 2026–27 - 5th Match - Akcel United Kabul vs Nangarhar Cosmic VIEW INFO",
-      "status": "LIVE",
-      "raw_text": "LIVE SPORTS EVENT Afghanistan Premier League T20 2026–27 - 5th Match - Akcel United Kabul vs Nangarhar Cosmic VIEW INFO"
     },
     {
       "stream_name": "Willow TV",
@@ -298,6 +242,41 @@
       "match_name": "LIVE SPORTS EVENT Big Bash League 2026-27 - 17th Match - Perth Scorchers vs Sydney Thunder VIEW INFO",
       "status": "LIVE",
       "raw_text": "LIVE SPORTS EVENT Big Bash League 2026-27 - 17th Match - Perth Scorchers vs Sydney Thunder VIEW INFO"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "LIVE SPORTS EVENT Big Bash League 2026-27 - 18th Match - Adelaide Strikers vs Melbourne Stars VIEW INFO",
+      "status": "LIVE",
+      "raw_text": "LIVE SPORTS EVENT Big Bash League 2026-27 - 18th Match - Adelaide Strikers vs Melbourne Stars VIEW INFO"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "LIVE SPORTS EVENT Big Bash League 2026-27 - 19th Match - Melbourne Renegades vs Sydney Sixers VIEW INFO",
+      "status": "LIVE",
+      "raw_text": "LIVE SPORTS EVENT Big Bash League 2026-27 - 19th Match - Melbourne Renegades vs Sydney Sixers VIEW INFO"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "LIVE SPORTS EVENT Big Bash League 2026-27 - 20th Match - Brisbane Heat vs Hobart Hurricanes VIEW INFO",
+      "status": "LIVE",
+      "raw_text": "LIVE SPORTS EVENT Big Bash League 2026-27 - 20th Match - Brisbane Heat vs Hobart Hurricanes VIEW INFO"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "LIVE SPORTS EVENT Big Bash League 2026-27 - 21st Match - Sydney Thunder vs Perth Scorchers VIEW INFO",
+      "status": "LIVE",
+      "raw_text": "LIVE SPORTS EVENT Big Bash League 2026-27 - 21st Match - Sydney Thunder vs Perth Scorchers VIEW INFO"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "LIVE SPORTS EVENT Big Bash League 2026-27 - 22nd Match - Sydney Sixers vs Adelaide Strikers VIEW INFO",
+      "status": "LIVE",
+      "raw_text": "LIVE SPORTS EVENT Big Bash League 2026-27 - 22nd Match - Sydney Sixers vs Adelaide Strikers VIEW INFO"
     },
     {
       "stream_name": "Willow TV",
@@ -365,6 +344,20 @@
     {
       "stream_name": "Willow TV",
       "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "◷ UPCOMING Fri, Jan 1 11 AM BDT LIVE SPORTS EVENT Big Bash League 2026-27 - 19th Match - Melbourne Renegades vs Sydney Sixers VIEW INFO",
+      "status": "LIVE",
+      "raw_text": "◷ UPCOMING Fri, Jan 1 11 AM BDT LIVE SPORTS EVENT Big Bash League 2026-27 - 19th Match - Melbourne Renegades vs Sydney Sixers VIEW INFO"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "◷ UPCOMING Fri, Jan 1 2:15 PM BDT LIVE SPORTS EVENT Big Bash League 2026-27 - 20th Match - Brisbane Heat vs Hobart Hurricanes VIEW INFO",
+      "status": "LIVE",
+      "raw_text": "◷ UPCOMING Fri, Jan 1 2:15 PM BDT LIVE SPORTS EVENT Big Bash League 2026-27 - 20th Match - Brisbane Heat vs Hobart Hurricanes VIEW INFO"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
       "match_name": "◷ UPCOMING Live at 2:15 PM BDT LIVE SPORTS EVENT Big Bash League 2026-27 - 10th Match - Adelaide Strikers vs Sydney Thunder VIEW INFO",
       "status": "LIVE",
       "raw_text": "◷ UPCOMING Live at 2:15 PM BDT LIVE SPORTS EVENT Big Bash League 2026-27 - 10th Match - Adelaide Strikers vs Sydney Thunder VIEW INFO"
@@ -375,13 +368,6 @@
       "match_name": "◷ UPCOMING Mon, Dec 28 2:15 PM BDT LIVE SPORTS EVENT Big Bash League 2026-27 - 15th Match -Brisbane Heat vs Adelaide Strikers VIEW INFO",
       "status": "LIVE",
       "raw_text": "◷ UPCOMING Mon, Dec 28 2:15 PM BDT LIVE SPORTS EVENT Big Bash League 2026-27 - 15th Match -Brisbane Heat vs Adelaide Strikers VIEW INFO"
-    },
-    {
-      "stream_name": "Willow TV",
-      "source_page": "https://willowtv.rangdhonu.live/",
-      "match_name": "◷ UPCOMING Mon, Dec 28 9:30 PM BDT LIVE SPORTS EVENT Afghanistan Premier League T20 2026–27 - 2nd Match - Team Balkh vs Nangarhar Cosmic VIEW INFO",
-      "status": "LIVE",
-      "raw_text": "◷ UPCOMING Mon, Dec 28 9:30 PM BDT LIVE SPORTS EVENT Afghanistan Premier League T20 2026–27 - 2nd Match - Team Balkh vs Nangarhar Cosmic VIEW INFO"
     },
     {
       "stream_name": "Willow TV",
@@ -421,6 +407,13 @@
     {
       "stream_name": "Willow TV",
       "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "◷ UPCOMING Sat, Jan 2 2:15 PM BDT LIVE SPORTS EVENT Big Bash League 2026-27 - 21st Match - Sydney Thunder vs Perth Scorchers VIEW INFO",
+      "status": "LIVE",
+      "raw_text": "◷ UPCOMING Sat, Jan 2 2:15 PM BDT LIVE SPORTS EVENT Big Bash League 2026-27 - 21st Match - Sydney Thunder vs Perth Scorchers VIEW INFO"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
       "match_name": "◷ UPCOMING Sun, Dec 27 2:15 PM BDT LIVE SPORTS EVENT Big Bash League 2026-27 - 14th Match - Sydney Thunder vs Melbourne Renegades VIEW INFO",
       "status": "LIVE",
       "raw_text": "◷ UPCOMING Sun, Dec 27 2:15 PM BDT LIVE SPORTS EVENT Big Bash League 2026-27 - 14th Match - Sydney Thunder vs Melbourne Renegades VIEW INFO"
@@ -435,9 +428,16 @@
     {
       "stream_name": "Willow TV",
       "source_page": "https://willowtv.rangdhonu.live/",
-      "match_name": "◷ UPCOMING Sun, Dec 27 9:30 PM BDT LIVE SPORTS EVENT Afghanistan Premier League T20 2026–27 - 1st Match - Akcel United Kabul vs Kandahar Warriors VIEW INFO",
+      "match_name": "◷ UPCOMING Sun, Jan 3 2:15 PM BDT LIVE SPORTS EVENT Big Bash League 2026-27 - 22nd Match - Sydney Sixers vs Adelaide Strikers VIEW INFO",
       "status": "LIVE",
-      "raw_text": "◷ UPCOMING Sun, Dec 27 9:30 PM BDT LIVE SPORTS EVENT Afghanistan Premier League T20 2026–27 - 1st Match - Akcel United Kabul vs Kandahar Warriors VIEW INFO"
+      "raw_text": "◷ UPCOMING Sun, Jan 3 2:15 PM BDT LIVE SPORTS EVENT Big Bash League 2026-27 - 22nd Match - Sydney Sixers vs Adelaide Strikers VIEW INFO"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "◷ UPCOMING Thu, Dec 31 2:15 PM BDT LIVE SPORTS EVENT Big Bash League 2026-27 - 18th Match - Adelaide Strikers vs Melbourne Stars VIEW INFO",
+      "status": "LIVE",
+      "raw_text": "◷ UPCOMING Thu, Dec 31 2:15 PM BDT LIVE SPORTS EVENT Big Bash League 2026-27 - 18th Match - Adelaide Strikers vs Melbourne Stars VIEW INFO"
     },
     {
       "stream_name": "Willow TV",
@@ -470,13 +470,6 @@
     {
       "stream_name": "Willow TV",
       "source_page": "https://willowtv.rangdhonu.live/",
-      "match_name": "◷ UPCOMING Tue, Dec 29 9:30 PM BDT LIVE SPORTS EVENT Afghanistan Premier League T20 2026–27 - 3rd Match - Akcel United Kabul vs Team Paktia VIEW INFO",
-      "status": "LIVE",
-      "raw_text": "◷ UPCOMING Tue, Dec 29 9:30 PM BDT LIVE SPORTS EVENT Afghanistan Premier League T20 2026–27 - 3rd Match - Akcel United Kabul vs Team Paktia VIEW INFO"
-    },
-    {
-      "stream_name": "Willow TV",
-      "source_page": "https://willowtv.rangdhonu.live/",
       "match_name": "◷ UPCOMING Wed, Dec 30 10 PM BDT LIVE SPORTS EVENT India Women tour of South Africa 2026 - 3rd T20I - South Africa Women vs India Women VIEW INFO",
       "status": "LIVE",
       "raw_text": "◷ UPCOMING Wed, Dec 30 10 PM BDT LIVE SPORTS EVENT India Women tour of South Africa 2026 - 3rd T20I - South Africa Women vs India Women VIEW INFO"
@@ -487,135 +480,9 @@
       "match_name": "◷ UPCOMING Wed, Dec 30 2:15 PM BDT LIVE SPORTS EVENT Big Bash League 2026-27 - 17th Match - Perth Scorchers vs Sydney Thunder VIEW INFO",
       "status": "LIVE",
       "raw_text": "◷ UPCOMING Wed, Dec 30 2:15 PM BDT LIVE SPORTS EVENT Big Bash League 2026-27 - 17th Match - Perth Scorchers vs Sydney Thunder VIEW INFO"
-    },
-    {
-      "stream_name": "Willow TV",
-      "source_page": "https://willowtv.rangdhonu.live/",
-      "match_name": "◷ UPCOMING Wed, Dec 30 5 PM BDT LIVE SPORTS EVENT Afghanistan Premier League T20 2026–27 - 4th Match - Kandahar Warriors vs Team Balkh VIEW INFO",
-      "status": "LIVE",
-      "raw_text": "◷ UPCOMING Wed, Dec 30 5 PM BDT LIVE SPORTS EVENT Afghanistan Premier League T20 2026–27 - 4th Match - Kandahar Warriors vs Team Balkh VIEW INFO"
-    },
-    {
-      "stream_name": "Willow TV",
-      "source_page": "https://willowtv.rangdhonu.live/",
-      "match_name": "◷ UPCOMING Wed, Dec 30 9:30 PM BDT LIVE SPORTS EVENT Afghanistan Premier League T20 2026–27 - 5th Match - Akcel United Kabul vs Nangarhar Cosmic VIEW INFO",
-      "status": "LIVE",
-      "raw_text": "◷ UPCOMING Wed, Dec 30 9:30 PM BDT LIVE SPORTS EVENT Afghanistan Premier League T20 2026–27 - 5th Match - Akcel United Kabul vs Nangarhar Cosmic VIEW INFO"
     }
   ],
   "streams": [
-    {
-      "url": "https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/auyra4hogh/out/v1/8a65ca4206e84347882b0c14e59e1448/cenc.mpd",
-      "kind": "encrypted_dash_manifest",
-      "format": "DASH",
-      "drm": "CENC",
-      "status": 200,
-      "content_type": "application/dash+xml",
-      "source_page": "https://sonylivbd.indiansserials.com/",
-      "stream_name": "SonyLIV",
-      "page_title": "SONY LIV - Match Center",
-      "detection_source": "automated_browser_observation",
-      "match_name": null,
-      "first_seen_utc": "2026-12-23T01:00:30.867529+00:00",
-      "last_seen_utc": "2026-12-23T01:00:30.867529+00:00",
-      "detection_count": 1
-    },
-    {
-      "url": "https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/auyra4hogh/out/v1/8a65ca4206e84347882b0c14e59e1448/cenc_audio_4_0_11717.mp4?m=1797715889",
-      "kind": "encrypted_dash_segment",
-      "format": null,
-      "drm": null,
-      "status": 200,
-      "content_type": "video/mp4",
-      "source_page": "https://sonylivbd.indiansserials.com/",
-      "stream_name": "SonyLIV",
-      "page_title": "SONY LIV - Match Center",
-      "detection_source": "automated_browser_observation",
-      "match_name": null,
-      "first_seen_utc": "2026-12-23T01:00:30.867529+00:00",
-      "last_seen_utc": "2026-12-23T01:00:30.867529+00:00",
-      "detection_count": 1
-    },
-    {
-      "url": "https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/auyra4hogh/out/v1/8a65ca4206e84347882b0c14e59e1448/cenc_audio_4_0_11718.mp4?m=1797715889",
-      "kind": "encrypted_dash_segment",
-      "format": null,
-      "drm": null,
-      "status": 200,
-      "content_type": "video/mp4",
-      "source_page": "https://sonylivbd.indiansserials.com/",
-      "stream_name": "SonyLIV",
-      "page_title": "SONY LIV - Match Center",
-      "detection_source": "automated_browser_observation",
-      "match_name": null,
-      "first_seen_utc": "2026-12-23T01:00:30.867529+00:00",
-      "last_seen_utc": "2026-12-23T01:00:30.867529+00:00",
-      "detection_count": 1
-    },
-    {
-      "url": "https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/auyra4hogh/out/v1/8a65ca4206e84347882b0c14e59e1448/cenc_audio_4_0_init.mp4?m=1797715889",
-      "kind": "encrypted_dash_segment",
-      "format": null,
-      "drm": null,
-      "status": 200,
-      "content_type": "video/mp4",
-      "source_page": "https://sonylivbd.indiansserials.com/",
-      "stream_name": "SonyLIV",
-      "page_title": "SONY LIV - Match Center",
-      "detection_source": "automated_browser_observation",
-      "match_name": null,
-      "first_seen_utc": "2026-12-23T01:00:30.867529+00:00",
-      "last_seen_utc": "2026-12-23T01:00:30.867529+00:00",
-      "detection_count": 1
-    },
-    {
-      "url": "https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/auyra4hogh/out/v1/8a65ca4206e84347882b0c14e59e1448/cenc_video_7_0_11717.mp4?m=1797715889",
-      "kind": "encrypted_dash_segment",
-      "format": null,
-      "drm": null,
-      "status": 200,
-      "content_type": "video/mp4",
-      "source_page": "https://sonylivbd.indiansserials.com/",
-      "stream_name": "SonyLIV",
-      "page_title": "SONY LIV - Match Center",
-      "detection_source": "automated_browser_observation",
-      "match_name": null,
-      "first_seen_utc": "2026-12-23T01:00:30.867529+00:00",
-      "last_seen_utc": "2026-12-23T01:00:30.867529+00:00",
-      "detection_count": 1
-    },
-    {
-      "url": "https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/auyra4hogh/out/v1/8a65ca4206e84347882b0c14e59e1448/cenc_video_7_0_11718.mp4?m=1797715889",
-      "kind": "encrypted_dash_segment",
-      "format": null,
-      "drm": null,
-      "status": 200,
-      "content_type": "video/mp4",
-      "source_page": "https://sonylivbd.indiansserials.com/",
-      "stream_name": "SonyLIV",
-      "page_title": "SONY LIV - Match Center",
-      "detection_source": "automated_browser_observation",
-      "match_name": null,
-      "first_seen_utc": "2026-12-23T01:00:30.867529+00:00",
-      "last_seen_utc": "2026-12-23T01:00:30.867529+00:00",
-      "detection_count": 1
-    },
-    {
-      "url": "https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/auyra4hogh/out/v1/8a65ca4206e84347882b0c14e59e1448/cenc_video_7_0_init.mp4?m=1797715889",
-      "kind": "encrypted_dash_segment",
-      "format": null,
-      "drm": null,
-      "status": 200,
-      "content_type": "video/mp4",
-      "source_page": "https://sonylivbd.indiansserials.com/",
-      "stream_name": "SonyLIV",
-      "page_title": "SONY LIV - Match Center",
-      "detection_source": "automated_browser_observation",
-      "match_name": null,
-      "first_seen_utc": "2026-12-23T01:00:30.867529+00:00",
-      "last_seen_utc": "2026-12-23T01:00:30.867529+00:00",
-      "detection_count": 1
-    },
     {
       "url": "https://hls-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd",
       "kind": "encrypted_dash_manifest",
@@ -631,118 +498,6 @@
       "first_seen_utc": "2026-11-30T19:35:20.752238+00:00",
       "last_seen_utc": "2026-12-20T19:33:18.573842+00:00",
       "detection_count": 3
-    },
-    {
-      "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5sxp9uvyez/out/v1/4484a71af5204219a7881175306e68a9/cenc.mpd",
-      "kind": "encrypted_dash_manifest",
-      "format": "DASH",
-      "drm": "CENC",
-      "status": 200,
-      "content_type": "application/dash+xml",
-      "source_page": "https://primesports.indiansserials.com/",
-      "stream_name": "Prime Sports",
-      "page_title": "PRIME SPORTS - Live Channels",
-      "detection_source": "automated_browser_observation",
-      "match_name": null,
-      "first_seen_utc": "2026-12-23T01:00:30.867529+00:00",
-      "last_seen_utc": "2026-12-23T01:00:30.867529+00:00",
-      "detection_count": 1
-    },
-    {
-      "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5sxp9uvyez/out/v1/4484a71af5204219a7881175306e68a9/cenc_audio_7_0_7677863.mp4?m=1782396549",
-      "kind": "encrypted_dash_segment",
-      "format": null,
-      "drm": null,
-      "status": 200,
-      "content_type": "video/mp4",
-      "source_page": "https://primesports.indiansserials.com/",
-      "stream_name": "Prime Sports",
-      "page_title": "PRIME SPORTS - Live Channels",
-      "detection_source": "automated_browser_observation",
-      "match_name": null,
-      "first_seen_utc": "2026-12-23T01:00:30.867529+00:00",
-      "last_seen_utc": "2026-12-23T01:00:30.867529+00:00",
-      "detection_count": 1
-    },
-    {
-      "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5sxp9uvyez/out/v1/4484a71af5204219a7881175306e68a9/cenc_audio_7_0_7677864.mp4?m=1782396549",
-      "kind": "encrypted_dash_segment",
-      "format": null,
-      "drm": null,
-      "status": 200,
-      "content_type": "video/mp4",
-      "source_page": "https://primesports.indiansserials.com/",
-      "stream_name": "Prime Sports",
-      "page_title": "PRIME SPORTS - Live Channels",
-      "detection_source": "automated_browser_observation",
-      "match_name": null,
-      "first_seen_utc": "2026-12-23T01:00:30.867529+00:00",
-      "last_seen_utc": "2026-12-23T01:00:30.867529+00:00",
-      "detection_count": 1
-    },
-    {
-      "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5sxp9uvyez/out/v1/4484a71af5204219a7881175306e68a9/cenc_audio_7_0_init.mp4?m=1782396549",
-      "kind": "encrypted_dash_segment",
-      "format": null,
-      "drm": null,
-      "status": 200,
-      "content_type": "application/octet-stream",
-      "source_page": "https://primesports.indiansserials.com/",
-      "stream_name": "Prime Sports",
-      "page_title": "PRIME SPORTS - Live Channels",
-      "detection_source": "automated_browser_observation",
-      "match_name": null,
-      "first_seen_utc": "2026-12-23T01:00:30.867529+00:00",
-      "last_seen_utc": "2026-12-23T01:00:30.867529+00:00",
-      "detection_count": 1
-    },
-    {
-      "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5sxp9uvyez/out/v1/4484a71af5204219a7881175306e68a9/cenc_video_6_0_7677863.mp4?m=1782396549",
-      "kind": "encrypted_dash_segment",
-      "format": null,
-      "drm": null,
-      "status": 200,
-      "content_type": "video/mp4",
-      "source_page": "https://primesports.indiansserials.com/",
-      "stream_name": "Prime Sports",
-      "page_title": "PRIME SPORTS - Live Channels",
-      "detection_source": "automated_browser_observation",
-      "match_name": null,
-      "first_seen_utc": "2026-12-23T01:00:30.867529+00:00",
-      "last_seen_utc": "2026-12-23T01:00:30.867529+00:00",
-      "detection_count": 1
-    },
-    {
-      "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5sxp9uvyez/out/v1/4484a71af5204219a7881175306e68a9/cenc_video_6_0_7677864.mp4?m=1782396549",
-      "kind": "encrypted_dash_segment",
-      "format": null,
-      "drm": null,
-      "status": 200,
-      "content_type": "video/mp4",
-      "source_page": "https://primesports.indiansserials.com/",
-      "stream_name": "Prime Sports",
-      "page_title": "PRIME SPORTS - Live Channels",
-      "detection_source": "automated_browser_observation",
-      "match_name": null,
-      "first_seen_utc": "2026-12-23T01:00:30.867529+00:00",
-      "last_seen_utc": "2026-12-23T01:00:30.867529+00:00",
-      "detection_count": 1
-    },
-    {
-      "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5sxp9uvyez/out/v1/4484a71af5204219a7881175306e68a9/cenc_video_6_0_init.mp4?m=1782396549",
-      "kind": "encrypted_dash_segment",
-      "format": null,
-      "drm": null,
-      "status": 200,
-      "content_type": "application/octet-stream",
-      "source_page": "https://primesports.indiansserials.com/",
-      "stream_name": "Prime Sports",
-      "page_title": "PRIME SPORTS - Live Channels",
-      "detection_source": "automated_browser_observation",
-      "match_name": null,
-      "first_seen_utc": "2026-12-23T01:00:30.867529+00:00",
-      "last_seen_utc": "2026-12-23T01:00:30.867529+00:00",
-      "detection_count": 1
     }
   ]
 }
