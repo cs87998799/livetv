@@ -1,31 +1,10 @@
 {
-  "checked_at_utc": "2026-12-24T14:39:50.362467+00:00",
+  "checked_at_utc": "2026-12-24T20:27:10.592655+00:00",
   "manifest_count": 0,
-  "encrypted_dash_manifest_count": 2,
-  "segment_count": 10,
-  "event_count": 71,
+  "encrypted_dash_manifest_count": 1,
+  "segment_count": 0,
+  "event_count": 68,
   "events": [
-    {
-      "stream_name": "Prime Sports",
-      "source_page": "https://primesports.indiansserials.com/",
-      "match_name": "India vs. Sri Lanka",
-      "status": "UNKNOWN",
-      "raw_text": "India vs. Sri Lanka"
-    },
-    {
-      "stream_name": "Prime Sports",
-      "source_page": "https://primesports.indiansserials.com/",
-      "match_name": "India vs. Sri Lanka Prime Video Sports WATCH LIVE",
-      "status": "LIVE",
-      "raw_text": "India vs. Sri Lanka Prime Video Sports WATCH LIVE"
-    },
-    {
-      "stream_name": "Prime Sports",
-      "source_page": "https://primesports.indiansserials.com/",
-      "match_name": "● LIVE NOW India vs. Sri Lanka Prime Video Sports WATCH LIVE",
-      "status": "LIVE",
-      "raw_text": "● LIVE NOW India vs. Sri Lanka Prime Video Sports WATCH LIVE"
-    },
     {
       "stream_name": "SonyLIV",
       "source_page": "https://sonylivbd.indiansserials.com/",
@@ -162,13 +141,6 @@
     {
       "stream_name": "Willow TV",
       "source_page": "https://willowtv.rangdhonu.live/",
-      "match_name": "CRICKET India vs. Sri Lanka WATCH LIVE",
-      "status": "LIVE",
-      "raw_text": "CRICKET India vs. Sri Lanka WATCH LIVE"
-    },
-    {
-      "stream_name": "Willow TV",
-      "source_page": "https://willowtv.rangdhonu.live/",
       "match_name": "England tour of South Africa 2026-27 - 2nd Test - South Africa vs England",
       "status": "UNKNOWN",
       "raw_text": "England tour of South Africa 2026-27 - 2nd Test - South Africa vs England"
@@ -200,13 +172,6 @@
       "match_name": "India Women tour of South Africa 2026 - 3rd T20I - South Africa Women vs India Women",
       "status": "UNKNOWN",
       "raw_text": "India Women tour of South Africa 2026 - 3rd T20I - South Africa Women vs India Women"
-    },
-    {
-      "stream_name": "Willow TV",
-      "source_page": "https://willowtv.rangdhonu.live/",
-      "match_name": "India vs. Sri Lanka",
-      "status": "UNKNOWN",
-      "raw_text": "India vs. Sri Lanka"
     },
     {
       "stream_name": "Willow TV",
@@ -344,6 +309,13 @@
     {
       "stream_name": "Willow TV",
       "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "LIVE SPORTS EVENT New Zealand tour of Australia 2026-27 - 4th Test - Australia vs New Zealand VIEW INFO",
+      "status": "LIVE",
+      "raw_text": "LIVE SPORTS EVENT New Zealand tour of Australia 2026-27 - 4th Test - Australia vs New Zealand VIEW INFO"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
       "match_name": "LIVE SPORTS EVENT Sri Lanka tour of India 2026 - 3rd T20I - India vs Sri Lanka VIEW INFO",
       "status": "LIVE",
       "raw_text": "LIVE SPORTS EVENT Sri Lanka tour of India 2026 - 3rd T20I - India vs Sri Lanka VIEW INFO"
@@ -358,16 +330,16 @@
     {
       "stream_name": "Willow TV",
       "source_page": "https://willowtv.rangdhonu.live/",
-      "match_name": "Sri Lanka tour of India 2026 - 3rd T20I - India vs Sri Lanka",
+      "match_name": "New Zealand tour of Australia 2026-27 - 4th Test - Australia vs New Zealand",
       "status": "UNKNOWN",
-      "raw_text": "Sri Lanka tour of India 2026 - 3rd T20I - India vs Sri Lanka"
+      "raw_text": "New Zealand tour of Australia 2026-27 - 4th Test - Australia vs New Zealand"
     },
     {
       "stream_name": "Willow TV",
       "source_page": "https://willowtv.rangdhonu.live/",
-      "match_name": "● LIVE NOW CRICKET India vs. Sri Lanka WATCH LIVE",
-      "status": "LIVE",
-      "raw_text": "● LIVE NOW CRICKET India vs. Sri Lanka WATCH LIVE"
+      "match_name": "Sri Lanka tour of India 2026 - 3rd T20I - India vs Sri Lanka",
+      "status": "UNKNOWN",
+      "raw_text": "Sri Lanka tour of India 2026 - 3rd T20I - India vs Sri Lanka"
     },
     {
       "stream_name": "Willow TV",
@@ -393,37 +365,9 @@
     {
       "stream_name": "Willow TV",
       "source_page": "https://willowtv.rangdhonu.live/",
-      "match_name": "◷ UPCOMING Sat, Dec 26 1 PM BDT LIVE SPORTS EVENT Big Bash League 2026-27 - 12th Match - Sydney Sixers vs Brisbane Heat VIEW INFO",
+      "match_name": "◷ UPCOMING Mon, Jan 4 5:30 AM BDT LIVE SPORTS EVENT New Zealand tour of Australia 2026-27 - 4th Test - Australia vs New Zealand VIEW INFO",
       "status": "LIVE",
-      "raw_text": "◷ UPCOMING Sat, Dec 26 1 PM BDT LIVE SPORTS EVENT Big Bash League 2026-27 - 12th Match - Sydney Sixers vs Brisbane Heat VIEW INFO"
-    },
-    {
-      "stream_name": "Willow TV",
-      "source_page": "https://willowtv.rangdhonu.live/",
-      "match_name": "◷ UPCOMING Sat, Dec 26 10 PM BDT LIVE SPORTS EVENT India Women tour of South Africa 2026 - 1st T20I - South Africa Women vs India Women VIEW INFO",
-      "status": "LIVE",
-      "raw_text": "◷ UPCOMING Sat, Dec 26 10 PM BDT LIVE SPORTS EVENT India Women tour of South Africa 2026 - 1st T20I - South Africa Women vs India Women VIEW INFO"
-    },
-    {
-      "stream_name": "Willow TV",
-      "source_page": "https://willowtv.rangdhonu.live/",
-      "match_name": "◷ UPCOMING Sat, Dec 26 2 PM BDT LIVE SPORTS EVENT England tour of South Africa 2026-27 - 2nd Test - South Africa vs England VIEW INFO",
-      "status": "LIVE",
-      "raw_text": "◷ UPCOMING Sat, Dec 26 2 PM BDT LIVE SPORTS EVENT England tour of South Africa 2026-27 - 2nd Test - South Africa vs England VIEW INFO"
-    },
-    {
-      "stream_name": "Willow TV",
-      "source_page": "https://willowtv.rangdhonu.live/",
-      "match_name": "◷ UPCOMING Sat, Dec 26 4:15 PM BDT LIVE SPORTS EVENT Big Bash League 2026-27 - 13th Match - Perth Scorchers vs Melbourne Stars VIEW INFO",
-      "status": "LIVE",
-      "raw_text": "◷ UPCOMING Sat, Dec 26 4:15 PM BDT LIVE SPORTS EVENT Big Bash League 2026-27 - 13th Match - Perth Scorchers vs Melbourne Stars VIEW INFO"
-    },
-    {
-      "stream_name": "Willow TV",
-      "source_page": "https://willowtv.rangdhonu.live/",
-      "match_name": "◷ UPCOMING Sat, Dec 26 5:30 AM BDT LIVE SPORTS EVENT New Zealand tour of Australia 2026-27 - 3rd Test - Australia vs New Zealand VIEW INFO",
-      "status": "LIVE",
-      "raw_text": "◷ UPCOMING Sat, Dec 26 5:30 AM BDT LIVE SPORTS EVENT New Zealand tour of Australia 2026-27 - 3rd Test - Australia vs New Zealand VIEW INFO"
+      "raw_text": "◷ UPCOMING Mon, Jan 4 5:30 AM BDT LIVE SPORTS EVENT New Zealand tour of Australia 2026-27 - 4th Test - Australia vs New Zealand VIEW INFO"
     },
     {
       "stream_name": "Willow TV",
@@ -477,6 +421,41 @@
     {
       "stream_name": "Willow TV",
       "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "◷ UPCOMING Tomorrow 1 PM BDT LIVE SPORTS EVENT Big Bash League 2026-27 - 12th Match - Sydney Sixers vs Brisbane Heat VIEW INFO",
+      "status": "LIVE",
+      "raw_text": "◷ UPCOMING Tomorrow 1 PM BDT LIVE SPORTS EVENT Big Bash League 2026-27 - 12th Match - Sydney Sixers vs Brisbane Heat VIEW INFO"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "◷ UPCOMING Tomorrow 10 PM BDT LIVE SPORTS EVENT India Women tour of South Africa 2026 - 1st T20I - South Africa Women vs India Women VIEW INFO",
+      "status": "LIVE",
+      "raw_text": "◷ UPCOMING Tomorrow 10 PM BDT LIVE SPORTS EVENT India Women tour of South Africa 2026 - 1st T20I - South Africa Women vs India Women VIEW INFO"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "◷ UPCOMING Tomorrow 2 PM BDT LIVE SPORTS EVENT England tour of South Africa 2026-27 - 2nd Test - South Africa vs England VIEW INFO",
+      "status": "LIVE",
+      "raw_text": "◷ UPCOMING Tomorrow 2 PM BDT LIVE SPORTS EVENT England tour of South Africa 2026-27 - 2nd Test - South Africa vs England VIEW INFO"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "◷ UPCOMING Tomorrow 4:15 PM BDT LIVE SPORTS EVENT Big Bash League 2026-27 - 13th Match - Perth Scorchers vs Melbourne Stars VIEW INFO",
+      "status": "LIVE",
+      "raw_text": "◷ UPCOMING Tomorrow 4:15 PM BDT LIVE SPORTS EVENT Big Bash League 2026-27 - 13th Match - Perth Scorchers vs Melbourne Stars VIEW INFO"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "◷ UPCOMING Tomorrow 5:30 AM BDT LIVE SPORTS EVENT New Zealand tour of Australia 2026-27 - 3rd Test - Australia vs New Zealand VIEW INFO",
+      "status": "LIVE",
+      "raw_text": "◷ UPCOMING Tomorrow 5:30 AM BDT LIVE SPORTS EVENT New Zealand tour of Australia 2026-27 - 3rd Test - Australia vs New Zealand VIEW INFO"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
       "match_name": "◷ UPCOMING Tue, Dec 29 10 PM BDT LIVE SPORTS EVENT India Women tour of South Africa 2026 - 2nd T20I - South Africa Women vs India Women VIEW INFO",
       "status": "LIVE",
       "raw_text": "◷ UPCOMING Tue, Dec 29 10 PM BDT LIVE SPORTS EVENT India Women tour of South Africa 2026 - 2nd T20I - South Africa Women vs India Women VIEW INFO"
@@ -519,182 +498,6 @@
       "first_seen_utc": "2026-11-30T19:35:20.752238+00:00",
       "last_seen_utc": "2026-12-20T19:33:18.573842+00:00",
       "detection_count": 3
-    },
-    {
-      "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/1sdmi9lmmy/out/v1/079f8e0c6699442c9de4ad5c5bbd3f35/cenc.mpd",
-      "kind": "encrypted_dash_manifest",
-      "format": "DASH",
-      "drm": "CENC",
-      "status": 200,
-      "content_type": "application/dash+xml",
-      "source_page": "https://primesports.indiansserials.com/",
-      "stream_name": "Prime Sports",
-      "page_title": "PRIME SPORTS - Live Channels",
-      "detection_source": "automated_browser_observation",
-      "match_name": null,
-      "first_seen_utc": "2026-12-24T14:39:50.362467+00:00",
-      "last_seen_utc": "2026-12-24T14:39:50.362467+00:00",
-      "detection_count": 1
-    },
-    {
-      "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/1sdmi9lmmy/out/v1/079f8e0c6699442c9de4ad5c5bbd3f35/cenc_audio_7_0_7353.mp4?m=1797859897",
-      "kind": "encrypted_dash_segment",
-      "format": null,
-      "drm": null,
-      "status": 200,
-      "content_type": "video/mp4",
-      "source_page": "https://willowtv.rangdhonu.live/",
-      "stream_name": "Willow TV",
-      "page_title": "WILLOW LIVE - Match Center",
-      "detection_source": "automated_browser_observation",
-      "match_name": null,
-      "first_seen_utc": "2026-12-24T14:39:50.362467+00:00",
-      "last_seen_utc": "2026-12-24T14:39:50.362467+00:00",
-      "detection_count": 1
-    },
-    {
-      "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/1sdmi9lmmy/out/v1/079f8e0c6699442c9de4ad5c5bbd3f35/cenc_audio_7_0_7354.mp4?m=1797859897",
-      "kind": "encrypted_dash_segment",
-      "format": null,
-      "drm": null,
-      "status": 200,
-      "content_type": "video/mp4",
-      "source_page": "https://willowtv.rangdhonu.live/",
-      "stream_name": "Willow TV",
-      "page_title": "WILLOW LIVE - Match Center",
-      "detection_source": "automated_browser_observation",
-      "match_name": null,
-      "first_seen_utc": "2026-12-24T14:39:50.362467+00:00",
-      "last_seen_utc": "2026-12-24T14:39:50.362467+00:00",
-      "detection_count": 1
-    },
-    {
-      "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/1sdmi9lmmy/out/v1/079f8e0c6699442c9de4ad5c5bbd3f35/cenc_audio_7_0_7367.mp4?m=1797859897",
-      "kind": "encrypted_dash_segment",
-      "format": null,
-      "drm": null,
-      "status": 200,
-      "content_type": "video/mp4",
-      "source_page": "https://primesports.indiansserials.com/",
-      "stream_name": "Prime Sports",
-      "page_title": "PRIME SPORTS - Live Channels",
-      "detection_source": "automated_browser_observation",
-      "match_name": null,
-      "first_seen_utc": "2026-12-24T14:39:50.362467+00:00",
-      "last_seen_utc": "2026-12-24T14:39:50.362467+00:00",
-      "detection_count": 1
-    },
-    {
-      "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/1sdmi9lmmy/out/v1/079f8e0c6699442c9de4ad5c5bbd3f35/cenc_audio_7_0_7368.mp4?m=1797859897",
-      "kind": "encrypted_dash_segment",
-      "format": null,
-      "drm": null,
-      "status": 200,
-      "content_type": "video/mp4",
-      "source_page": "https://primesports.indiansserials.com/",
-      "stream_name": "Prime Sports",
-      "page_title": "PRIME SPORTS - Live Channels",
-      "detection_source": "automated_browser_observation",
-      "match_name": null,
-      "first_seen_utc": "2026-12-24T14:39:50.362467+00:00",
-      "last_seen_utc": "2026-12-24T14:39:50.362467+00:00",
-      "detection_count": 1
-    },
-    {
-      "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/1sdmi9lmmy/out/v1/079f8e0c6699442c9de4ad5c5bbd3f35/cenc_audio_7_0_init.mp4?m=1797859897",
-      "kind": "encrypted_dash_segment",
-      "format": null,
-      "drm": null,
-      "status": 200,
-      "content_type": "video/mp4",
-      "source_page": "https://primesports.indiansserials.com/",
-      "stream_name": "Prime Sports",
-      "page_title": "PRIME SPORTS - Live Channels",
-      "detection_source": "automated_browser_observation",
-      "match_name": null,
-      "first_seen_utc": "2026-12-24T14:39:50.362467+00:00",
-      "last_seen_utc": "2026-12-24T14:39:50.362467+00:00",
-      "detection_count": 1
-    },
-    {
-      "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/1sdmi9lmmy/out/v1/079f8e0c6699442c9de4ad5c5bbd3f35/cenc_video_6_0_7353.mp4?m=1797859897",
-      "kind": "encrypted_dash_segment",
-      "format": null,
-      "drm": null,
-      "status": 200,
-      "content_type": "video/mp4",
-      "source_page": "https://willowtv.rangdhonu.live/",
-      "stream_name": "Willow TV",
-      "page_title": "WILLOW LIVE - Match Center",
-      "detection_source": "automated_browser_observation",
-      "match_name": null,
-      "first_seen_utc": "2026-12-24T14:39:50.362467+00:00",
-      "last_seen_utc": "2026-12-24T14:39:50.362467+00:00",
-      "detection_count": 1
-    },
-    {
-      "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/1sdmi9lmmy/out/v1/079f8e0c6699442c9de4ad5c5bbd3f35/cenc_video_6_0_7354.mp4?m=1797859897",
-      "kind": "encrypted_dash_segment",
-      "format": null,
-      "drm": null,
-      "status": 200,
-      "content_type": "video/mp4",
-      "source_page": "https://willowtv.rangdhonu.live/",
-      "stream_name": "Willow TV",
-      "page_title": "WILLOW LIVE - Match Center",
-      "detection_source": "automated_browser_observation",
-      "match_name": null,
-      "first_seen_utc": "2026-12-24T14:39:50.362467+00:00",
-      "last_seen_utc": "2026-12-24T14:39:50.362467+00:00",
-      "detection_count": 1
-    },
-    {
-      "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/1sdmi9lmmy/out/v1/079f8e0c6699442c9de4ad5c5bbd3f35/cenc_video_6_0_7367.mp4?m=1797859897",
-      "kind": "encrypted_dash_segment",
-      "format": null,
-      "drm": null,
-      "status": 200,
-      "content_type": "video/mp4",
-      "source_page": "https://primesports.indiansserials.com/",
-      "stream_name": "Prime Sports",
-      "page_title": "PRIME SPORTS - Live Channels",
-      "detection_source": "automated_browser_observation",
-      "match_name": null,
-      "first_seen_utc": "2026-12-24T14:39:50.362467+00:00",
-      "last_seen_utc": "2026-12-24T14:39:50.362467+00:00",
-      "detection_count": 1
-    },
-    {
-      "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/1sdmi9lmmy/out/v1/079f8e0c6699442c9de4ad5c5bbd3f35/cenc_video_6_0_7368.mp4?m=1797859897",
-      "kind": "encrypted_dash_segment",
-      "format": null,
-      "drm": null,
-      "status": 200,
-      "content_type": "video/mp4",
-      "source_page": "https://primesports.indiansserials.com/",
-      "stream_name": "Prime Sports",
-      "page_title": "PRIME SPORTS - Live Channels",
-      "detection_source": "automated_browser_observation",
-      "match_name": null,
-      "first_seen_utc": "2026-12-24T14:39:50.362467+00:00",
-      "last_seen_utc": "2026-12-24T14:39:50.362467+00:00",
-      "detection_count": 1
-    },
-    {
-      "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/1sdmi9lmmy/out/v1/079f8e0c6699442c9de4ad5c5bbd3f35/cenc_video_6_0_init.mp4?m=1797859897",
-      "kind": "encrypted_dash_segment",
-      "format": null,
-      "drm": null,
-      "status": 200,
-      "content_type": "video/mp4",
-      "source_page": "https://primesports.indiansserials.com/",
-      "stream_name": "Prime Sports",
-      "page_title": "PRIME SPORTS - Live Channels",
-      "detection_source": "automated_browser_observation",
-      "match_name": null,
-      "first_seen_utc": "2026-12-24T14:39:50.362467+00:00",
-      "last_seen_utc": "2026-12-24T14:39:50.362467+00:00",
-      "detection_count": 1
     }
   ]
 }
