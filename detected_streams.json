@@ -1,9 +1,9 @@
 {
-  "checked_at_utc": "2026-12-25T20:01:54.101046+00:00",
+  "checked_at_utc": "2026-12-25T23:51:44.745512+00:00",
   "manifest_count": 0,
   "encrypted_dash_manifest_count": 1,
   "segment_count": 0,
-  "event_count": 68,
+  "event_count": 65,
   "events": [
     {
       "stream_name": "SonyLIV",
@@ -302,13 +302,6 @@
     {
       "stream_name": "Willow TV",
       "source_page": "https://willowtv.rangdhonu.live/",
-      "match_name": "LIVE SPORTS EVENT New Zealand tour of Australia 2026-27 - 3rd Test - Australia vs New Zealand VIEW INFO",
-      "status": "LIVE",
-      "raw_text": "LIVE SPORTS EVENT New Zealand tour of Australia 2026-27 - 3rd Test - Australia vs New Zealand VIEW INFO"
-    },
-    {
-      "stream_name": "Willow TV",
-      "source_page": "https://willowtv.rangdhonu.live/",
       "match_name": "LIVE SPORTS EVENT New Zealand tour of Australia 2026-27 - 4th Test - Australia vs New Zealand VIEW INFO",
       "status": "LIVE",
       "raw_text": "LIVE SPORTS EVENT New Zealand tour of Australia 2026-27 - 4th Test - Australia vs New Zealand VIEW INFO"
@@ -319,13 +312,6 @@
       "match_name": "LIVE SPORTS EVENT Sri Lanka tour of India 2026 - 3rd T20I - India vs Sri Lanka VIEW INFO",
       "status": "LIVE",
       "raw_text": "LIVE SPORTS EVENT Sri Lanka tour of India 2026 - 3rd T20I - India vs Sri Lanka VIEW INFO"
-    },
-    {
-      "stream_name": "Willow TV",
-      "source_page": "https://willowtv.rangdhonu.live/",
-      "match_name": "New Zealand tour of Australia 2026-27 - 3rd Test - Australia vs New Zealand",
-      "status": "UNKNOWN",
-      "raw_text": "New Zealand tour of Australia 2026-27 - 3rd Test - Australia vs New Zealand"
     },
     {
       "stream_name": "Willow TV",
@@ -382,13 +368,6 @@
       "match_name": "◷ UPCOMING Live at 4:15 PM BDT LIVE SPORTS EVENT Big Bash League 2026-27 - 13th Match - Perth Scorchers vs Melbourne Stars VIEW INFO",
       "status": "LIVE",
       "raw_text": "◷ UPCOMING Live at 4:15 PM BDT LIVE SPORTS EVENT Big Bash League 2026-27 - 13th Match - Perth Scorchers vs Melbourne Stars VIEW INFO"
-    },
-    {
-      "stream_name": "Willow TV",
-      "source_page": "https://willowtv.rangdhonu.live/",
-      "match_name": "◷ UPCOMING Live at 5:30 AM BDT LIVE SPORTS EVENT New Zealand tour of Australia 2026-27 - 3rd Test - Australia vs New Zealand VIEW INFO",
-      "status": "LIVE",
-      "raw_text": "◷ UPCOMING Live at 5:30 AM BDT LIVE SPORTS EVENT New Zealand tour of Australia 2026-27 - 3rd Test - Australia vs New Zealand VIEW INFO"
     },
     {
       "stream_name": "Willow TV",
