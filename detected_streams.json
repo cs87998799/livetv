@@ -1,9 +1,9 @@
 {
-  "checked_at_utc": "2026-12-26T04:05:09.628805+00:00",
+  "checked_at_utc": "2026-12-26T11:13:09.082108+00:00",
   "manifest_count": 0,
   "encrypted_dash_manifest_count": 1,
   "segment_count": 0,
-  "event_count": 65,
+  "event_count": 59,
   "events": [
     {
       "stream_name": "SonyLIV",
@@ -60,20 +60,6 @@
       "match_name": "◷ UPCOMING Wed, Dec 30 6:30 AM BDT SONYLIV SPORTS Northern Brave vs Central Hinds - 30 Dec 2026 VIEW INFO",
       "status": "SCHEDULED",
       "raw_text": "◷ UPCOMING Wed, Dec 30 6:30 AM BDT SONYLIV SPORTS Northern Brave vs Central Hinds - 30 Dec 2026 VIEW INFO"
-    },
-    {
-      "stream_name": "Willow TV",
-      "source_page": "https://willowtv.rangdhonu.live/",
-      "match_name": "Big Bash League 2026-27 - 12th Match - Sydney Sixers vs Brisbane Heat",
-      "status": "UNKNOWN",
-      "raw_text": "Big Bash League 2026-27 - 12th Match - Sydney Sixers vs Brisbane Heat"
-    },
-    {
-      "stream_name": "Willow TV",
-      "source_page": "https://willowtv.rangdhonu.live/",
-      "match_name": "Big Bash League 2026-27 - 13th Match - Perth Scorchers vs Melbourne Stars",
-      "status": "UNKNOWN",
-      "raw_text": "Big Bash League 2026-27 - 13th Match - Perth Scorchers vs Melbourne Stars"
     },
     {
       "stream_name": "Willow TV",
@@ -141,13 +127,6 @@
     {
       "stream_name": "Willow TV",
       "source_page": "https://willowtv.rangdhonu.live/",
-      "match_name": "England tour of South Africa 2026-27 - 2nd Test - South Africa vs England",
-      "status": "UNKNOWN",
-      "raw_text": "England tour of South Africa 2026-27 - 2nd Test - South Africa vs England"
-    },
-    {
-      "stream_name": "Willow TV",
-      "source_page": "https://willowtv.rangdhonu.live/",
       "match_name": "England tour of South Africa 2026-27 - 3rd Test - South Africa vs England",
       "status": "UNKNOWN",
       "raw_text": "England tour of South Africa 2026-27 - 3rd Test - South Africa vs England"
@@ -179,20 +158,6 @@
       "match_name": "India vs. Zimbabwe",
       "status": "UNKNOWN",
       "raw_text": "India vs. Zimbabwe"
-    },
-    {
-      "stream_name": "Willow TV",
-      "source_page": "https://willowtv.rangdhonu.live/",
-      "match_name": "LIVE SPORTS EVENT Big Bash League 2026-27 - 12th Match - Sydney Sixers vs Brisbane Heat VIEW INFO",
-      "status": "LIVE",
-      "raw_text": "LIVE SPORTS EVENT Big Bash League 2026-27 - 12th Match - Sydney Sixers vs Brisbane Heat VIEW INFO"
-    },
-    {
-      "stream_name": "Willow TV",
-      "source_page": "https://willowtv.rangdhonu.live/",
-      "match_name": "LIVE SPORTS EVENT Big Bash League 2026-27 - 13th Match - Perth Scorchers vs Melbourne Stars VIEW INFO",
-      "status": "LIVE",
-      "raw_text": "LIVE SPORTS EVENT Big Bash League 2026-27 - 13th Match - Perth Scorchers vs Melbourne Stars VIEW INFO"
     },
     {
       "stream_name": "Willow TV",
@@ -260,13 +225,6 @@
     {
       "stream_name": "Willow TV",
       "source_page": "https://willowtv.rangdhonu.live/",
-      "match_name": "LIVE SPORTS EVENT England tour of South Africa 2026-27 - 2nd Test - South Africa vs England VIEW INFO",
-      "status": "LIVE",
-      "raw_text": "LIVE SPORTS EVENT England tour of South Africa 2026-27 - 2nd Test - South Africa vs England VIEW INFO"
-    },
-    {
-      "stream_name": "Willow TV",
-      "source_page": "https://willowtv.rangdhonu.live/",
       "match_name": "LIVE SPORTS EVENT England tour of South Africa 2026-27 - 3rd Test - South Africa vs England VIEW INFO",
       "status": "LIVE",
       "raw_text": "LIVE SPORTS EVENT England tour of South Africa 2026-27 - 3rd Test - South Africa vs England VIEW INFO"
@@ -302,6 +260,13 @@
     {
       "stream_name": "Willow TV",
       "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "LIVE SPORTS EVENT New Zealand tour of Australia 2026-27 - 3rd Test - Australia vs New Zealand VIEW INFO",
+      "status": "LIVE",
+      "raw_text": "LIVE SPORTS EVENT New Zealand tour of Australia 2026-27 - 3rd Test - Australia vs New Zealand VIEW INFO"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
       "match_name": "LIVE SPORTS EVENT New Zealand tour of Australia 2026-27 - 4th Test - Australia vs New Zealand VIEW INFO",
       "status": "LIVE",
       "raw_text": "LIVE SPORTS EVENT New Zealand tour of Australia 2026-27 - 4th Test - Australia vs New Zealand VIEW INFO"
@@ -312,6 +277,13 @@
       "match_name": "LIVE SPORTS EVENT Sri Lanka tour of India 2026 - 3rd T20I - India vs Sri Lanka VIEW INFO",
       "status": "LIVE",
       "raw_text": "LIVE SPORTS EVENT Sri Lanka tour of India 2026 - 3rd T20I - India vs Sri Lanka VIEW INFO"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "New Zealand tour of Australia 2026-27 - 3rd Test - Australia vs New Zealand",
+      "status": "UNKNOWN",
+      "raw_text": "New Zealand tour of Australia 2026-27 - 3rd Test - Australia vs New Zealand"
     },
     {
       "stream_name": "Willow TV",
@@ -344,30 +316,9 @@
     {
       "stream_name": "Willow TV",
       "source_page": "https://willowtv.rangdhonu.live/",
-      "match_name": "◷ UPCOMING Live at 1 PM BDT LIVE SPORTS EVENT Big Bash League 2026-27 - 12th Match - Sydney Sixers vs Brisbane Heat VIEW INFO",
-      "status": "LIVE",
-      "raw_text": "◷ UPCOMING Live at 1 PM BDT LIVE SPORTS EVENT Big Bash League 2026-27 - 12th Match - Sydney Sixers vs Brisbane Heat VIEW INFO"
-    },
-    {
-      "stream_name": "Willow TV",
-      "source_page": "https://willowtv.rangdhonu.live/",
       "match_name": "◷ UPCOMING Live at 10 PM BDT LIVE SPORTS EVENT India Women tour of South Africa 2026 - 1st T20I - South Africa Women vs India Women VIEW INFO",
       "status": "LIVE",
       "raw_text": "◷ UPCOMING Live at 10 PM BDT LIVE SPORTS EVENT India Women tour of South Africa 2026 - 1st T20I - South Africa Women vs India Women VIEW INFO"
-    },
-    {
-      "stream_name": "Willow TV",
-      "source_page": "https://willowtv.rangdhonu.live/",
-      "match_name": "◷ UPCOMING Live at 2 PM BDT LIVE SPORTS EVENT England tour of South Africa 2026-27 - 2nd Test - South Africa vs England VIEW INFO",
-      "status": "LIVE",
-      "raw_text": "◷ UPCOMING Live at 2 PM BDT LIVE SPORTS EVENT England tour of South Africa 2026-27 - 2nd Test - South Africa vs England VIEW INFO"
-    },
-    {
-      "stream_name": "Willow TV",
-      "source_page": "https://willowtv.rangdhonu.live/",
-      "match_name": "◷ UPCOMING Live at 4:15 PM BDT LIVE SPORTS EVENT Big Bash League 2026-27 - 13th Match - Perth Scorchers vs Melbourne Stars VIEW INFO",
-      "status": "LIVE",
-      "raw_text": "◷ UPCOMING Live at 4:15 PM BDT LIVE SPORTS EVENT Big Bash League 2026-27 - 13th Match - Perth Scorchers vs Melbourne Stars VIEW INFO"
     },
     {
       "stream_name": "Willow TV",
@@ -424,6 +375,13 @@
       "match_name": "◷ UPCOMING Tomorrow 2:15 PM BDT LIVE SPORTS EVENT Big Bash League 2026-27 - 14th Match - Sydney Thunder vs Melbourne Renegades VIEW INFO",
       "status": "LIVE",
       "raw_text": "◷ UPCOMING Tomorrow 2:15 PM BDT LIVE SPORTS EVENT Big Bash League 2026-27 - 14th Match - Sydney Thunder vs Melbourne Renegades VIEW INFO"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "◷ UPCOMING Tomorrow 5:30 AM BDT LIVE SPORTS EVENT New Zealand tour of Australia 2026-27 - 3rd Test - Australia vs New Zealand VIEW INFO",
+      "status": "LIVE",
+      "raw_text": "◷ UPCOMING Tomorrow 5:30 AM BDT LIVE SPORTS EVENT New Zealand tour of Australia 2026-27 - 3rd Test - Australia vs New Zealand VIEW INFO"
     },
     {
       "stream_name": "Willow TV",
