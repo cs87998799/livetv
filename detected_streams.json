@@ -1,9 +1,9 @@
 {
-  "checked_at_utc": "2026-12-27T00:19:00.963452+00:00",
+  "checked_at_utc": "2026-12-27T06:16:00.875740+00:00",
   "manifest_count": 0,
   "encrypted_dash_manifest_count": 1,
   "segment_count": 0,
-  "event_count": 65,
+  "event_count": 63,
   "events": [
     {
       "stream_name": "SonyLIV",
@@ -60,6 +60,13 @@
       "match_name": "◷ UPCOMING Wed, Dec 30 6:30 AM BDT SONYLIV SPORTS Northern Brave vs Central Hinds - 30 Dec 2026 VIEW INFO",
       "status": "SCHEDULED",
       "raw_text": "◷ UPCOMING Wed, Dec 30 6:30 AM BDT SONYLIV SPORTS Northern Brave vs Central Hinds - 30 Dec 2026 VIEW INFO"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "Australia vs. New Zealand",
+      "status": "UNKNOWN",
+      "raw_text": "Australia vs. New Zealand"
     },
     {
       "stream_name": "Willow TV",
@@ -141,9 +148,9 @@
     {
       "stream_name": "Willow TV",
       "source_page": "https://willowtv.rangdhonu.live/",
-      "match_name": "England tour of South Africa 2026-27 - 3rd Test - South Africa vs England",
+      "match_name": "Big Bash League 2026-27 - 25th Match - Hobart Hurricanes vs Sydney Thunder",
       "status": "UNKNOWN",
-      "raw_text": "England tour of South Africa 2026-27 - 3rd Test - South Africa vs England"
+      "raw_text": "Big Bash League 2026-27 - 25th Match - Hobart Hurricanes vs Sydney Thunder"
     },
     {
       "stream_name": "Willow TV",
@@ -165,6 +172,13 @@
       "match_name": "India vs. Zimbabwe",
       "status": "UNKNOWN",
       "raw_text": "India vs. Zimbabwe"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "LIVE SPORTS EVENT Australia vs. New Zealand VIEW INFO",
+      "status": "LIVE",
+      "raw_text": "LIVE SPORTS EVENT Australia vs. New Zealand VIEW INFO"
     },
     {
       "stream_name": "Willow TV",
@@ -246,9 +260,9 @@
     {
       "stream_name": "Willow TV",
       "source_page": "https://willowtv.rangdhonu.live/",
-      "match_name": "LIVE SPORTS EVENT England tour of South Africa 2026-27 - 3rd Test - South Africa vs England VIEW INFO",
+      "match_name": "LIVE SPORTS EVENT Big Bash League 2026-27 - 25th Match - Hobart Hurricanes vs Sydney Thunder VIEW INFO",
       "status": "LIVE",
-      "raw_text": "LIVE SPORTS EVENT England tour of South Africa 2026-27 - 3rd Test - South Africa vs England VIEW INFO"
+      "raw_text": "LIVE SPORTS EVENT Big Bash League 2026-27 - 25th Match - Hobart Hurricanes vs Sydney Thunder VIEW INFO"
     },
     {
       "stream_name": "Willow TV",
@@ -274,20 +288,6 @@
     {
       "stream_name": "Willow TV",
       "source_page": "https://willowtv.rangdhonu.live/",
-      "match_name": "LIVE SPORTS EVENT New Zealand tour of Australia 2026-27 - 3rd Test - Australia vs New Zealand VIEW INFO",
-      "status": "LIVE",
-      "raw_text": "LIVE SPORTS EVENT New Zealand tour of Australia 2026-27 - 3rd Test - Australia vs New Zealand VIEW INFO"
-    },
-    {
-      "stream_name": "Willow TV",
-      "source_page": "https://willowtv.rangdhonu.live/",
-      "match_name": "LIVE SPORTS EVENT New Zealand tour of Australia 2026-27 - 4th Test - Australia vs New Zealand VIEW INFO",
-      "status": "LIVE",
-      "raw_text": "LIVE SPORTS EVENT New Zealand tour of Australia 2026-27 - 4th Test - Australia vs New Zealand VIEW INFO"
-    },
-    {
-      "stream_name": "Willow TV",
-      "source_page": "https://willowtv.rangdhonu.live/",
       "match_name": "LIVE SPORTS EVENT South Africa vs. England VIEW INFO",
       "status": "LIVE",
       "raw_text": "LIVE SPORTS EVENT South Africa vs. England VIEW INFO"
@@ -298,20 +298,6 @@
       "match_name": "LIVE SPORTS EVENT Sri Lanka tour of India 2026 - 3rd T20I - India vs Sri Lanka VIEW INFO",
       "status": "LIVE",
       "raw_text": "LIVE SPORTS EVENT Sri Lanka tour of India 2026 - 3rd T20I - India vs Sri Lanka VIEW INFO"
-    },
-    {
-      "stream_name": "Willow TV",
-      "source_page": "https://willowtv.rangdhonu.live/",
-      "match_name": "New Zealand tour of Australia 2026-27 - 3rd Test - Australia vs New Zealand",
-      "status": "UNKNOWN",
-      "raw_text": "New Zealand tour of Australia 2026-27 - 3rd Test - Australia vs New Zealand"
-    },
-    {
-      "stream_name": "Willow TV",
-      "source_page": "https://willowtv.rangdhonu.live/",
-      "match_name": "New Zealand tour of Australia 2026-27 - 4th Test - Australia vs New Zealand",
-      "status": "UNKNOWN",
-      "raw_text": "New Zealand tour of Australia 2026-27 - 4th Test - Australia vs New Zealand"
     },
     {
       "stream_name": "Willow TV",
@@ -358,13 +344,6 @@
     {
       "stream_name": "Willow TV",
       "source_page": "https://willowtv.rangdhonu.live/",
-      "match_name": "◷ UPCOMING Live at 5:30 AM BDT LIVE SPORTS EVENT New Zealand tour of Australia 2026-27 - 3rd Test - Australia vs New Zealand VIEW INFO",
-      "status": "LIVE",
-      "raw_text": "◷ UPCOMING Live at 5:30 AM BDT LIVE SPORTS EVENT New Zealand tour of Australia 2026-27 - 3rd Test - Australia vs New Zealand VIEW INFO"
-    },
-    {
-      "stream_name": "Willow TV",
-      "source_page": "https://willowtv.rangdhonu.live/",
       "match_name": "◷ UPCOMING Live at 7:30 PM BDT LIVE SPORTS EVENT Sri Lanka tour of India 2026 - 3rd T20I - India vs Sri Lanka VIEW INFO",
       "status": "LIVE",
       "raw_text": "◷ UPCOMING Live at 7:30 PM BDT LIVE SPORTS EVENT Sri Lanka tour of India 2026 - 3rd T20I - India vs Sri Lanka VIEW INFO"
@@ -386,9 +365,9 @@
     {
       "stream_name": "Willow TV",
       "source_page": "https://willowtv.rangdhonu.live/",
-      "match_name": "◷ UPCOMING Mon, Jan 4 5:30 AM BDT LIVE SPORTS EVENT New Zealand tour of Australia 2026-27 - 4th Test - Australia vs New Zealand VIEW INFO",
+      "match_name": "◷ UPCOMING Mon, Jan 4 5:30 AM BDT LIVE SPORTS EVENT Australia vs. New Zealand VIEW INFO",
       "status": "LIVE",
-      "raw_text": "◷ UPCOMING Mon, Jan 4 5:30 AM BDT LIVE SPORTS EVENT New Zealand tour of Australia 2026-27 - 4th Test - Australia vs New Zealand VIEW INFO"
+      "raw_text": "◷ UPCOMING Mon, Jan 4 5:30 AM BDT LIVE SPORTS EVENT Australia vs. New Zealand VIEW INFO"
     },
     {
       "stream_name": "Willow TV",
@@ -407,16 +386,16 @@
     {
       "stream_name": "Willow TV",
       "source_page": "https://willowtv.rangdhonu.live/",
-      "match_name": "◷ UPCOMING Sun, Jan 3 2:30 PM BDT LIVE SPORTS EVENT England tour of South Africa 2026-27 - 3rd Test - South Africa vs England VIEW INFO",
+      "match_name": "◷ UPCOMING Sun, Jan 3 2:30 PM BDT LIVE SPORTS EVENT India vs. Zimbabwe VIEW INFO",
       "status": "LIVE",
-      "raw_text": "◷ UPCOMING Sun, Jan 3 2:30 PM BDT LIVE SPORTS EVENT England tour of South Africa 2026-27 - 3rd Test - South Africa vs England VIEW INFO"
+      "raw_text": "◷ UPCOMING Sun, Jan 3 2:30 PM BDT LIVE SPORTS EVENT India vs. Zimbabwe VIEW INFO"
     },
     {
       "stream_name": "Willow TV",
       "source_page": "https://willowtv.rangdhonu.live/",
-      "match_name": "◷ UPCOMING Sun, Jan 3 2:30 PM BDT LIVE SPORTS EVENT India vs. Zimbabwe VIEW INFO",
+      "match_name": "◷ UPCOMING Sun, Jan 3 2:30 PM BDT LIVE SPORTS EVENT South Africa vs. England VIEW INFO",
       "status": "LIVE",
-      "raw_text": "◷ UPCOMING Sun, Jan 3 2:30 PM BDT LIVE SPORTS EVENT India vs. Zimbabwe VIEW INFO"
+      "raw_text": "◷ UPCOMING Sun, Jan 3 2:30 PM BDT LIVE SPORTS EVENT South Africa vs. England VIEW INFO"
     },
     {
       "stream_name": "Willow TV",
@@ -445,6 +424,13 @@
       "match_name": "◷ UPCOMING Tue, Dec 29 2:15 PM BDT LIVE SPORTS EVENT Big Bash League 2026-27 - 16th Match - Hobart Hurricanes vs Melbourne Stars VIEW INFO",
       "status": "LIVE",
       "raw_text": "◷ UPCOMING Tue, Dec 29 2:15 PM BDT LIVE SPORTS EVENT Big Bash League 2026-27 - 16th Match - Hobart Hurricanes vs Melbourne Stars VIEW INFO"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "◷ UPCOMING Tue, Jan 5 2:15 PM BDT LIVE SPORTS EVENT Big Bash League 2026-27 - 25th Match - Hobart Hurricanes vs Sydney Thunder VIEW INFO",
+      "status": "LIVE",
+      "raw_text": "◷ UPCOMING Tue, Jan 5 2:15 PM BDT LIVE SPORTS EVENT Big Bash League 2026-27 - 25th Match - Hobart Hurricanes vs Sydney Thunder VIEW INFO"
     },
     {
       "stream_name": "Willow TV",
