@@ -1,9 +1,9 @@
 {
-  "checked_at_utc": "2026-12-29T11:56:23.012945+00:00",
+  "checked_at_utc": "2026-12-29T19:31:04.094737+00:00",
   "manifest_count": 0,
   "encrypted_dash_manifest_count": 1,
   "segment_count": 0,
-  "event_count": 58,
+  "event_count": 56,
   "events": [
     {
       "stream_name": "SonyLIV",
@@ -39,20 +39,6 @@
       "match_name": "Australia vs. New Zealand",
       "status": "UNKNOWN",
       "raw_text": "Australia vs. New Zealand"
-    },
-    {
-      "stream_name": "Willow TV",
-      "source_page": "https://willowtv.rangdhonu.live/",
-      "match_name": "Big Bash League 2026-27 - 15th Match -Brisbane Heat vs Adelaide Strikers",
-      "status": "UNKNOWN",
-      "raw_text": "Big Bash League 2026-27 - 15th Match -Brisbane Heat vs Adelaide Strikers"
-    },
-    {
-      "stream_name": "Willow TV",
-      "source_page": "https://willowtv.rangdhonu.live/",
-      "match_name": "Big Bash League 2026-27 - 16th Match - Hobart Hurricanes vs Melbourne Stars",
-      "status": "UNKNOWN",
-      "raw_text": "Big Bash League 2026-27 - 16th Match - Hobart Hurricanes vs Melbourne Stars"
     },
     {
       "stream_name": "Willow TV",
@@ -127,6 +113,13 @@
     {
       "stream_name": "Willow TV",
       "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "Big Bash League 2026-27 - 27th Match - Melbourne Stars vs Sydney Sixers",
+      "status": "UNKNOWN",
+      "raw_text": "Big Bash League 2026-27 - 27th Match - Melbourne Stars vs Sydney Sixers"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
       "match_name": "India Women tour of South Africa 2026 - 2nd T20I - South Africa Women vs India Women",
       "status": "UNKNOWN",
       "raw_text": "India Women tour of South Africa 2026 - 2nd T20I - South Africa Women vs India Women"
@@ -151,20 +144,6 @@
       "match_name": "LIVE SPORTS EVENT Australia vs. New Zealand VIEW INFO",
       "status": "LIVE",
       "raw_text": "LIVE SPORTS EVENT Australia vs. New Zealand VIEW INFO"
-    },
-    {
-      "stream_name": "Willow TV",
-      "source_page": "https://willowtv.rangdhonu.live/",
-      "match_name": "LIVE SPORTS EVENT Big Bash League 2026-27 - 15th Match -Brisbane Heat vs Adelaide Strikers VIEW INFO",
-      "status": "LIVE",
-      "raw_text": "LIVE SPORTS EVENT Big Bash League 2026-27 - 15th Match -Brisbane Heat vs Adelaide Strikers VIEW INFO"
-    },
-    {
-      "stream_name": "Willow TV",
-      "source_page": "https://willowtv.rangdhonu.live/",
-      "match_name": "LIVE SPORTS EVENT Big Bash League 2026-27 - 16th Match - Hobart Hurricanes vs Melbourne Stars VIEW INFO",
-      "status": "LIVE",
-      "raw_text": "LIVE SPORTS EVENT Big Bash League 2026-27 - 16th Match - Hobart Hurricanes vs Melbourne Stars VIEW INFO"
     },
     {
       "stream_name": "Willow TV",
@@ -239,6 +218,13 @@
     {
       "stream_name": "Willow TV",
       "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "LIVE SPORTS EVENT Big Bash League 2026-27 - 27th Match - Melbourne Stars vs Sydney Sixers VIEW INFO",
+      "status": "LIVE",
+      "raw_text": "LIVE SPORTS EVENT Big Bash League 2026-27 - 27th Match - Melbourne Stars vs Sydney Sixers VIEW INFO"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
       "match_name": "LIVE SPORTS EVENT India Women tour of South Africa 2026 - 2nd T20I - South Africa Women vs India Women VIEW INFO",
       "status": "LIVE",
       "raw_text": "LIVE SPORTS EVENT India Women tour of South Africa 2026 - 2nd T20I - South Africa Women vs India Women VIEW INFO"
@@ -302,6 +288,13 @@
     {
       "stream_name": "Willow TV",
       "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "◷ UPCOMING Live at 10 PM BDT LIVE SPORTS EVENT India Women tour of South Africa 2026 - 2nd T20I - South Africa Women vs India Women VIEW INFO",
+      "status": "LIVE",
+      "raw_text": "◷ UPCOMING Live at 10 PM BDT LIVE SPORTS EVENT India Women tour of South Africa 2026 - 2nd T20I - South Africa Women vs India Women VIEW INFO"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
       "match_name": "◷ UPCOMING Mon, Jan 4 1:05 PM BDT LIVE SPORTS EVENT Big Bash League 2026-27 - 23rd Match - Melbourne Stars vs Melbourne Renegades VIEW INFO",
       "status": "LIVE",
       "raw_text": "◷ UPCOMING Mon, Jan 4 1:05 PM BDT LIVE SPORTS EVENT Big Bash League 2026-27 - 23rd Match - Melbourne Stars vs Melbourne Renegades VIEW INFO"
@@ -358,9 +351,23 @@
     {
       "stream_name": "Willow TV",
       "source_page": "https://willowtv.rangdhonu.live/",
-      "match_name": "◷ UPCOMING Tomorrow 2:15 PM BDT LIVE SPORTS EVENT Big Bash League 2026-27 - 15th Match -Brisbane Heat vs Adelaide Strikers VIEW INFO",
+      "match_name": "◷ UPCOMING Thu, Jan 7 2:15 PM BDT LIVE SPORTS EVENT Big Bash League 2026-27 - 27th Match - Melbourne Stars vs Sydney Sixers VIEW INFO",
       "status": "LIVE",
-      "raw_text": "◷ UPCOMING Tomorrow 2:15 PM BDT LIVE SPORTS EVENT Big Bash League 2026-27 - 15th Match -Brisbane Heat vs Adelaide Strikers VIEW INFO"
+      "raw_text": "◷ UPCOMING Thu, Jan 7 2:15 PM BDT LIVE SPORTS EVENT Big Bash League 2026-27 - 27th Match - Melbourne Stars vs Sydney Sixers VIEW INFO"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "◷ UPCOMING Tomorrow 10 PM BDT LIVE SPORTS EVENT India Women tour of South Africa 2026 - 3rd T20I - South Africa Women vs India Women VIEW INFO",
+      "status": "LIVE",
+      "raw_text": "◷ UPCOMING Tomorrow 10 PM BDT LIVE SPORTS EVENT India Women tour of South Africa 2026 - 3rd T20I - South Africa Women vs India Women VIEW INFO"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "◷ UPCOMING Tomorrow 2:15 PM BDT LIVE SPORTS EVENT Big Bash League 2026-27 - 17th Match - Perth Scorchers vs Sydney Thunder VIEW INFO",
+      "status": "LIVE",
+      "raw_text": "◷ UPCOMING Tomorrow 2:15 PM BDT LIVE SPORTS EVENT Big Bash League 2026-27 - 17th Match - Perth Scorchers vs Sydney Thunder VIEW INFO"
     },
     {
       "stream_name": "Willow TV",
@@ -372,20 +379,6 @@
     {
       "stream_name": "Willow TV",
       "source_page": "https://willowtv.rangdhonu.live/",
-      "match_name": "◷ UPCOMING Tue, Dec 29 10 PM BDT LIVE SPORTS EVENT India Women tour of South Africa 2026 - 2nd T20I - South Africa Women vs India Women VIEW INFO",
-      "status": "LIVE",
-      "raw_text": "◷ UPCOMING Tue, Dec 29 10 PM BDT LIVE SPORTS EVENT India Women tour of South Africa 2026 - 2nd T20I - South Africa Women vs India Women VIEW INFO"
-    },
-    {
-      "stream_name": "Willow TV",
-      "source_page": "https://willowtv.rangdhonu.live/",
-      "match_name": "◷ UPCOMING Tue, Dec 29 2:15 PM BDT LIVE SPORTS EVENT Big Bash League 2026-27 - 16th Match - Hobart Hurricanes vs Melbourne Stars VIEW INFO",
-      "status": "LIVE",
-      "raw_text": "◷ UPCOMING Tue, Dec 29 2:15 PM BDT LIVE SPORTS EVENT Big Bash League 2026-27 - 16th Match - Hobart Hurricanes vs Melbourne Stars VIEW INFO"
-    },
-    {
-      "stream_name": "Willow TV",
-      "source_page": "https://willowtv.rangdhonu.live/",
       "match_name": "◷ UPCOMING Tue, Jan 5 2:15 PM BDT LIVE SPORTS EVENT Big Bash League 2026-27 - 25th Match - Hobart Hurricanes vs Sydney Thunder VIEW INFO",
       "status": "LIVE",
       "raw_text": "◷ UPCOMING Tue, Jan 5 2:15 PM BDT LIVE SPORTS EVENT Big Bash League 2026-27 - 25th Match - Hobart Hurricanes vs Sydney Thunder VIEW INFO"
@@ -393,23 +386,16 @@
     {
       "stream_name": "Willow TV",
       "source_page": "https://willowtv.rangdhonu.live/",
-      "match_name": "◷ UPCOMING Wed, Dec 30 10 PM BDT LIVE SPORTS EVENT India Women tour of South Africa 2026 - 3rd T20I - South Africa Women vs India Women VIEW INFO",
-      "status": "LIVE",
-      "raw_text": "◷ UPCOMING Wed, Dec 30 10 PM BDT LIVE SPORTS EVENT India Women tour of South Africa 2026 - 3rd T20I - South Africa Women vs India Women VIEW INFO"
-    },
-    {
-      "stream_name": "Willow TV",
-      "source_page": "https://willowtv.rangdhonu.live/",
-      "match_name": "◷ UPCOMING Wed, Dec 30 2:15 PM BDT LIVE SPORTS EVENT Big Bash League 2026-27 - 17th Match - Perth Scorchers vs Sydney Thunder VIEW INFO",
-      "status": "LIVE",
-      "raw_text": "◷ UPCOMING Wed, Dec 30 2:15 PM BDT LIVE SPORTS EVENT Big Bash League 2026-27 - 17th Match - Perth Scorchers vs Sydney Thunder VIEW INFO"
-    },
-    {
-      "stream_name": "Willow TV",
-      "source_page": "https://willowtv.rangdhonu.live/",
       "match_name": "◷ UPCOMING Wed, Jan 6 2:15 PM BDT LIVE SPORTS EVENT Big Bash League 2026-27 - 26th Match - Adelaide Strikers vs Melbourne Renegades VIEW INFO",
       "status": "LIVE",
       "raw_text": "◷ UPCOMING Wed, Jan 6 2:15 PM BDT LIVE SPORTS EVENT Big Bash League 2026-27 - 26th Match - Adelaide Strikers vs Melbourne Renegades VIEW INFO"
+    },
+    {
+      "stream_name": "Willow TV",
+      "source_page": "https://willowtv.rangdhonu.live/",
+      "match_name": "◷ UPCOMING Wed, Jan 6 2:30 PM BDT LIVE SPORTS EVENT India vs. Zimbabwe VIEW INFO",
+      "status": "LIVE",
+      "raw_text": "◷ UPCOMING Wed, Jan 6 2:30 PM BDT LIVE SPORTS EVENT India vs. Zimbabwe VIEW INFO"
     }
   ],
   "streams": [
